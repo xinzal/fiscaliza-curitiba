@@ -16,81 +16,14 @@ jobs:
         run: |
           python -m pip install -r requirements-coleta.txt
           python -m playwright install --with-deps chromium
-      - name: Investigar filtros e formatos oficiais (sem publicar)
+      - name: Executar diagnostico
         run: |
-          mkdir -p reports
-          python - <<'PY'
-          import csv, io, json, re, unicodedata, zipfile
-          from pathlib import Path
-          from urllib.parse import urlsplit
-          from playwright.sync_api import sync_playwright
-
-          def norm(s):
-              return ' '.join(re.sub(r'[^a-z0-9]+',' ',unicodedata.normalize('NFKD',str(s).lower()).encode('ascii','ignore').decode()).split())
-          def clean(s):
-              # Rótulos estruturais apenas; não registrar identificadores pessoais ou tokens.
-              s = re.sub(r'\b\d{5,}\b|[\w.+-]+@[\w.-]+\.[a-zA-Z]+','[omitido]',str(s))
-              return s[:140]
-          def blocked(page):
-              return 'captcha' in page.url.lower() or bool(re.search(r'não sou um robô|verificação de acesso|access denied|verifique se você é humano|digite os caracteres',page.locator('body').inner_text(timeout=5000),re.I)) or bool(page.locator('iframe[src*="captcha"],iframe[src*="challenges.cloudflare.com"]').count())
-          def select_options(page):
-              return page.locator('select').evaluate_all('els => els.map((e,i)=>({index:i, id:e.id, name:e.name, options:Array.from(e.options).map(o=>({text:o.text.trim(),value:o.value}))}))')
-          def select_exact(page, text):
-              hits=[(s['index'],o['value']) for s in select_options(page) for o in s['options'] if norm(o['text'])==norm(text) and o['value']]
-              if len(hits)!=1: return False
-              page.locator('select').nth(hits[0][0]).select_option(value=hits[0][1],force=True,timeout=5000)
-              return True
-          def controls(page):
-              # Somente rótulos relacionados à consulta; sem valores dos campos.
-              raw=page.locator('button,a,input[type=submit],input[type=button],[role=button],[role=tab]').evaluate_all('els => els.filter(e=>e.getClientRects().length).map(e=>({text:(e.innerText||e.getAttribute("aria-label")||e.title||e.value||"").trim(),tag:e.tagName}))')
-              return list(dict.fromkeys(clean(x['text']) for x in raw if len(x['text'])<140 and re.search(r'export|baix|download|pesquis|consult|filtr|di[aá]ria|despesa|folha|remunera|dados abertos|pr[oó]xim|ano|munic[ií]pio|entidade',x['text'],re.I)))[:70]
-          def structure(page):
-              result=[]
-              for s in select_options(page):
-                  # Não registrar listas de pessoas, documentos ou outras opções.
-                  result.append({'index':s['index'],'id':clean(s['id']),'name':clean(s['name']),'count':len(s['options']),'curitiba':any(norm(o['text'])=='curitiba' for o in s['options']),'2025':any(norm(o['text'])=='2025' for o in s['options']),'2026':any(norm(o['text'])=='2026' for o in s['options'])})
-              return {'selects':result,'controls':controls(page),'tables':page.locator('table,[role=table],[role=grid]').count()}
-          def schemas(data):
-              # Somente cabeçalhos, extensões e tamanhos; nenhuma linha de remuneração/CPF.
-              out=[]
-              def inspect_head(buf):
-                  try: txt=buf.decode('utf-8-sig')
-                  except UnicodeDecodeError: txt=buf.decode('cp1252',errors='replace')
-                  lines=txt.splitlines()
-                  if not lines: return []
-                  try: dialect=csv.Sniffer().sniff('\n'.join(lines[:8]),delimiters=';,\t|')
-                  except csv.Error: return []
-                  try: row=next(csv.reader([lines[0]],dialect))
-                  except (csv.Error,StopIteration): return []
-                  # Se não houver cabeçalhos textuais inequívocos, não revelar a primeira linha.
-                  if len(row)<2 or not all(re.fullmatch(r'[\wÀ-ÿ ._()/\-]{1,80}',x.strip()) and re.search(r'[A-Za-zÀ-ÿ]',x) and not re.search(r'\d{4,}',x) for x in row): return []
-                  keywords=('valor','data','nome','municip','entidade','credor','empenho','diaria','codigo','exercicio','pagamento','cnpj','cpf','cargo','orgao','tipo','beneficiario')
-                  if not any(any(k in norm(x) for k in keywords) for x in row): return []
-                  return [clean(x) for x in row]
-              if zipfile.is_zipfile(data):
-                  with zipfile.ZipFile(data) as z:
-                      for i in z.infolist()[:80]:
-                          if i.is_dir(): continue
-                          suffix=Path(i.filename).suffix.lower()
-                          e={'extension':suffix,'bytes':i.file_size}
-                          if suffix in ('.csv','.txt','.tsv'):
-                              with z.open(i) as f: e['columns']=inspect_head(f.read(12000))
-                          out.append(e)
-              else:
-                  with open(data,'rb') as f: out.append({'extension':Path(data).suffix,'columns':inspect_head(f.read(12000))})
-              return out
-          report={}
-          sources={
-            'tce_download':'https://pit.tce.pr.gov.br/Dados/DadosConsulta/Consulta',
-            'tce_diarias':'https://pit.tce.pr.gov.br/Diarias',
-            'payroll':'https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores',
-            'betha':'https://transparencia.betha.cloud/',
-            'painel_2025':'https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0',
-            'painel_2026':'https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed'
-          }
-          allowed={urlsplit(u).hostname for u in sources.values()}|{'e.infogram.com','infogram.com','www.infogram.com'}
-          with sync_playwright() as p:
-              browser=p.chromium.launch()
-              for name,url in sources.items():
-                  page=browser.new_page(locale='pt-BR',accept_downloads=True)
-                  r={}; report[name]=r
+          python scripts/diagnosticar_fontes.py
+          python -c 'import json; d=json.load(open("reports/diagnostico.json")); assert len(d)==6 and all("state" in x for x in d.values()), "Relatorio incompleto"'
+      - name: Salvar relatorio
+        uses: actions/upload-artifact@v4
+        with:
+          name: diagnostico-fontes
+          path: reports/diagnostico.json
+          if-no-files-found: error
+          retention-days: 3
