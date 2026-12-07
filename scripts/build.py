@@ -6,7 +6,7 @@ from urllib.parse import urlparse
 ROOT=Path(__file__).resolve().parents[1]
 FIELDS={'cost','salary','staff','travel','travel_processes','projects','approved','attendance','information','city','other'}
 MONEY={'cost','salary','staff','travel'}
-PERIODS={'2025','2026-S1'}
+PERIODS={'2025','2026-S1','2026-JAN-NOV','2026'}
 
 def safe_url(s):
     u=urlparse(s); return u.scheme=='https' and bool(u.hostname) and not u.username and not u.password
@@ -50,7 +50,7 @@ def assemble(root=ROOT):
     if any(x['vereador_id'] not in ids or not safe_url(x['fonte']) or x['valor_reais'] is not None for x in audit):
         raise ValueError('Registro de diárias inválido')
     counts=Counter((x['vereador_id'],x['periodo']) for x in audit)
-    if any(records.get((pid,'travel_processes',period),{}).get('value')!=counts[pid,period] for pid in ids for period in PERIODS):
+    if any(records.get((pid,'travel_processes',period),{}).get('value')!=counts[pid,period] for pid in ids for period in {'2025','2026-S1'}):
         raise ValueError('Contagem de diárias não reconciliada')
     # A coleta automática tem proveniência própria e não equivale a revisão humana.
     # Registros manuais revisados têm precedência; a automação preenche lacunas.
@@ -66,6 +66,32 @@ def assemble(root=ROOT):
                 raise ValueError(f'Proveniência automática inválida: {key}')
             r['value']=number(str(r['value']),r['field']); auto_seen.add(key)
             if key not in records: records[key]=r
+    # Apenas projetos conciliados do coletor novo podem atualizar a fotografia revisada.
+    panel=root/'data/painel_automatico.json'
+    if panel.exists():
+        from refresh_panels import SOURCES
+        used=set()
+        for r in json.loads(panel.read_text()):
+            key=(r['id'],r['field'],r['period'])
+            if key in used or r['id'] not in ids or r['field']!='projects' or r['period'] not in {'2025','2026-JAN-NOV','2026'} or r['coverage']!='parcial' or r['source']!=SOURCES[r['period'][:4]] or not r['criterion'].strip() or not re.fullmatch(r'\d{4}-\d{2}-\d{2}',r['collected']):
+                raise ValueError(f'Registro de painel automático inválido: {key}')
+            r['value']=number(str(r['value']),'projects'); used.add(key)
+            if key in records and records[key]['value']>r['value']:
+                raise ValueError('Painel automático reduziria valor anterior')
+            records[key]=r
+        if used:
+            d['source_status']['activity']={'state':'extração parcial automatizada','note':'Projetos individuais conciliados com meses e período do painel; demais indicadores mantêm a cobertura declarada.'}
+    req=root/'data/requerimentos_automaticos.json'
+    if req.exists():
+        from refresh_requests import FIELDS as REQ_FIELDS
+        from refresh_panels import SOURCES
+        used=set()
+        for r in json.loads(req.read_text()):
+            k=(r['id'],r['field'],r['period'])
+            if k in used or r['id'] not in ids or r['field'] not in REQ_FIELDS or r['period'] not in {'2025','2026-JAN-NOV','2026'} or r['coverage']!='parcial' or r['source']!=SOURCES[r['period'][:4]] or not r['criterion'].strip() or not re.fullmatch(r'\d{4}-\d{2}-\d{2}',r['collected']):raise ValueError('Registro de requerimento inválido')
+            r['value']=number(str(r['value']),r['field']);used.add(k)
+            if k in records and records[k]['value']>r['value']:raise ValueError('Registro reduziria valor anterior')
+            records[k]=r
     d['records']=list(records.values())
     status=root/'data/source_status.json'
     if status.exists(): d['source_status'].update(json.loads(status.read_text()))
@@ -88,7 +114,7 @@ def build(root=ROOT):
         for r in d['records']:
             if r['id']==p['id']: stats.append(f'<li><b>{esc(labels[r["field"]])} · {esc(r["period"])}</b><br>{esc(r["value"])} ({esc(r["coverage"])})<br><small>{esc(r["criterion"])} · {lnk(r["source"])}</small></li>')
         for k,label in [('city','Requerimentos à Prefeitura'),('other','Requerimentos a outros órgãos')]:
-            if p.get(k) is not None: stats.append(f'<li><b>{label} · 2025</b><br>{p[k]} (destaque parcial) · {lnk(d["sources"]["requests"]["url"])}</li>')
+            if p.get(k) is not None and not any(r['id']==p['id'] and r['field']==k and r['period']=='2025' for r in d['records']): stats.append(f'<li><b>{label} · 2025</b><br>{p[k]} (destaque parcial) · {lnk(d["sources"]["requests"]["url"])}</li>')
         for r in sorted(d.get('frequencia_documental',[]),key=lambda r:r['periodo']):
             if r['vereador_id']==p['id']:
                 vals=[r.get(k) for k in ('presenca_mais_faltas_justificadas','faltas_descontadas','licenca')]

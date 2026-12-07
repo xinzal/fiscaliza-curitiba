@@ -1,3 +1,6 @@
+# Testes da versão 0.13
+30 testes locais passaram em `python -m unittest discover -s tests -v`. Incluem replay dos gráficos do relatório real #4, casos sintéticos de atualização de contagens e fechamento de período, rejeição de inconsistências, preservação de dados e modo sem escrita. Build gerou 44 perfis e 299 indicadores importados. YAML interpretado por PyYAML, Python validado por AST. A execução real da rotina integrada e o deploy por commit automatizado ainda não foram testados. Não há confirmação de novos valores financeiros.
+
 # Testes executados
 - Python unittest: 11 testes passaram (base, importação, zero explícito, duplicidade, revisão, ID desconhecido, valores negativos, NaN, presença >100, contagem fracionária, URL insegura).
 - Chromium via Playwright com conteúdo HTML carregado diretamente: 38 cards ativos, busca sem acento, modal e fechamento, 44 perfis no filtro geral, troca de período, balanço 2026-S1, comparador com quatro pessoas e download CSV.
@@ -22,3 +25,6 @@ Executados localmente: `python -m unittest discover -s tests -v` (11/11), `pytho
 - Rede local não resolve os domínios oficiais; o coletor não foi executado ao vivo e nenhum novo valor real foi incorporado. GitHub Actions e deploy externo não foram executados nesta conta. Fixtures de testes não entram na base de produção.
 
 - Chromium: fixture HTML inserida com set_content, extração DOM via Playwright e normalização de seis linhas sintéticas aprovadas. A tentativa de navegar até URL pública interceptada foi bloqueada pelo administrador do ambiente; não testou acesso externo.
+
+## 0.14
+39 testes unitários aprovados: 30 herdados, seis novos de pagamentos TCE (arquivos sintéticos) e três de requerimentos (replay do relatório real #4 e casos controlados). YAML interpretado e scripts compilados. Build: 44 perfis, 299 registros. O ambiente não resolveu o domínio pit.tce.pr.gov.br e a tentativa de obter o arquivo direto via ferramenta de download não foi bem-sucedida; não houve teste ao vivo desta revisão. Nenhuma nova informação financeira real incorporada. Aprovação, presença física, votos integrais, gastos totais e IDP não estão completos.

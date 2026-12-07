@@ -238,7 +238,7 @@ def betha_link(page):
 
 def main():
     from playwright.sync_api import sync_playwright
-    ap=argparse.ArgumentParser();ap.add_argument('--apply',action='store_true');args=ap.parse_args()
+    ap=argparse.ArgumentParser();ap.add_argument('--apply',action='store_true');ap.add_argument('--finance-only',action='store_true',help='Usar extrator de painéis validado em rotina separada');args=ap.parse_args()
     d=json.loads((ROOT/'data/base.json').read_text()); names={norm(p['name']):p['id'] for p in d['people']}; byid={p['id']:p['name'] for p in d['people']}; report={}; candidates=[]; paid=[]
     with sync_playwright() as p:
         browser=p.chromium.launch(headless=True); page=browser.new_page(locale='pt-BR',accept_downloads=True);page.set_default_timeout(7000)
@@ -252,7 +252,7 @@ def main():
                 print(key,{k:v for k,v in report[key].items() if k!='recognized_headers'},flush=True)
             except Exception as e:
                 report[key]={'state':'indisponível ou estrutura não reconhecida','error':str(e)[:220] if isinstance(e,ValueError) else type(e).__name__};print(key,report[key],flush=True)
-        for period,url in PANELS.items():
+        for period,url in ([] if args.finance_only else PANELS.items()):
             def activity(text,tables,period=period,url=url):
                 before=len(candidates); title=page.title(); labels=(title, '2025' if period=='2025' else '')
                 for rows in tables:candidates.extend(activity_table(rows,labels,period,url,names))
@@ -265,12 +265,34 @@ def main():
             attempt('painel_'+period,url,activity,3500)
         for key,url in [('payroll',d['sources']['payroll']['url']),('betha',betha_link(page))]:
             def payroll(text,tables,url=url):
-                before=len(candidates); candidates.extend(payroll_cells(tables+export_csv(page),url,names));return len(candidates)-before
+                before=len(candidates); all_tables=tables+export_csv(page)
+                if urlparse(url).hostname=='cmcuritiba.eloweb.net':
+                    for year in ('2025','2026'):
+                        try:
+                            snapshot(page,url,2500)
+                            selector=page.locator('select#ano[name=exercicio]')
+                            if selector.count()!=1:continue
+                            selector.select_option(label=year,timeout=5000)
+                            button=page.get_by_text(re.compile(r'^\s*PESQUISAR\s*$',re.I),exact=True)
+                            visible=[button.nth(i) for i in range(button.count()) if button.nth(i).is_visible()]
+                            if len(visible)!=1:continue
+                            visible[0].click(timeout=5000);page.wait_for_timeout(4000)
+                            body=page.locator('body').inner_text(timeout=5000)
+                            if re.search(r'não sou um robô|verificação de acesso|access denied|acesso negado',body,re.I):continue
+                            for fr in page.frames:
+                                if safe(fr.url):all_tables.extend(fr.evaluate(TABLE_JS))
+                            all_tables.extend(export_csv(page))
+                        except Exception:continue
+                candidates.extend(payroll_cells(all_tables,url,names));return len(candidates)-before
             attempt(key,url,payroll,4000)
         # Downloads e filtros do Power BI/TCE precisam de adaptador confirmado. A primeira execução
         # mede acessibilidade e estrutura, não usa valores sem filtro de município/órgão.
-        for key,url in [('tce_diarias',POWERBI),('tce_download',d['sources']['tce_download']['url'])]:attempt(key,url,lambda t,r:0,3500)
+        if not args.finance_only:
+            for key,url in [('tce_diarias',POWERBI),('tce_download',d['sources']['tce_download']['url'])]:attempt(key,url,lambda t,r:0,3500)
         for trip in d['diarias_auditadas']:
+            if args.finance_only and any('verificação de acesso' in x.get('error','') for k,x in report.items() if k.startswith('empenho_')):
+                report['empenho_'+trip['empenho']]={'state':'não consultado; verificação de acesso já detectada na fonte'}
+                continue
             try:url=expense_url(trip['empenho'])
             except ValueError:continue
             def trip_cb(text,tables,trip=trip,url=url):
@@ -285,6 +307,12 @@ def main():
         k=(trip['vereador_id'],trip['periodo']);totals[k]+=v;references[k].append(url);counts[k]+=1
     for (pid,per),v in totals.items():
         candidates.append(record(pid,'travel',per,v,references[pid,per][0],f'Mínimo documental: soma de {counts[pid,per]} empenho(s) auditado(s) com pagamentos reconciliados, no período. Não equivale ao total de diárias.'))
+    diag=ROOT/'reports/diagnostico.json'
+    if diag.exists():
+        from tce_finance import candidates_from_report
+        extracted=candidates_from_report(json.loads(diag.read_text()),d)
+        candidates.extend(extracted)
+        report['tce_pagamentos']={'state':'consultado','tables':0,'candidates':len(extracted)}
     candidates=merge_candidates(candidates)
     # Preserve resultados anteriores. Não substitua valores quando nova consulta não confirma o mesmo valor.
     from build import assemble

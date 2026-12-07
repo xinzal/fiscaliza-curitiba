@@ -1,0 +1,3885 @@
+{
+  "painel_2025": {
+    "http": 200,
+    "host": "infogram.com",
+    "before": {
+      "selects": [
+        {
+          "index": 0,
+          "id": "",
+          "name": "",
+          "count": 13,
+          "curitiba": false,
+          "2025": true,
+          "2026": false
+        },
+        {
+          "index": 1,
+          "id": "",
+          "name": "",
+          "count": 13,
+          "curitiba": false,
+          "2025": true,
+          "2026": false
+        }
+      ],
+      "controls": [],
+      "tables": 0
+    },
+    "frames": [
+      {
+        "svg": 28,
+        "canvas": 0,
+        "table": 0,
+        "infographicData": true,
+        "dataKeys": [
+          "id",
+          "type",
+          "block_id",
+          "theme_id",
+          "user_id",
+          "team_user_id",
+          "path",
+          "title",
+          "description",
+          "tags",
+          "public",
+          "publicAccess",
+          "private_link_enabled",
+          "thumb",
+          "previewImageUrl",
+          "width",
+          "copyright",
+          "properties",
+          "elements",
+          "publishedURLId",
+          "createdAt",
+          "updatedAt",
+          "isTemplateProject",
+          "theme",
+          "canUseLinks",
+          "embed",
+          "embedIframe",
+          "embedAMP",
+          "embedAMPImage",
+          "embedWordpress",
+          "embedWordpressImage",
+          "embedAsync",
+          "embedImageAsync",
+          "indexStatus"
+        ],
+        "scriptMarkers": [
+          "infographicData",
+          "chartData"
+        ]
+      }
+    ],
+    "legislative_evidence": [
+      {
+        "charts_with_roster": [
+          {
+            "path": "root.elements.content.content.entities.key.props.chartData.data[0]",
+            "orientation": "linhas",
+            "context": [
+              "Painel de Atividades Legislativas - 2025",
+              "Painel de atividades legislativas da Câmara Municipal de Curitiba - 2023",
+              "CHART"
+            ],
+            "headers": [
+              [
+                "Iniciativa",
+                "Requerimentos"
+              ]
+            ],
+            "name_column": 0,
+            "rows": [
+              {
+                "id": "andressa-bianchessi",
+                "values_by_column": {
+                  "1": 6
+                }
+              },
+              {
+                "id": "angelo-vanhoni",
+                "values_by_column": {
+                  "1": 21
+                }
+              },
+              {
+                "id": "beto-moraes",
+                "values_by_column": {
+                  "1": 7
+                }
+              },
+              {
+                "id": "bruno-rossi",
+                "values_by_column": {
+                  "1": 50
+                }
+              },
+              {
+                "id": "bruno-secco",
+                "values_by_column": {
+                  "1": 15
+                }
+              },
+              {
+                "id": "camilla-gonda",
+                "values_by_column": {
+                  "1": 430
+                }
+              },
+              {
+                "id": "carlise-kwiatkowski",
+                "values_by_column": {
+                  "1": 169
+                }
+              },
+              {
+                "id": "delegada-tathiana-guzella",
+                "values_by_column": {
+                  "1": 64
+                }
+              },
+              {
+                "id": "eder-borges",
+                "values_by_column": {
+                  "1": 44
+                }
+              },
+              {
+                "id": "giorgia-prates-mandata-preta",
+                "values_by_column": {
+                  "1": 98
+                }
+              },
+              {
+                "id": "guilherme-kilter",
+                "values_by_column": {
+                  "1": 37
+                }
+              },
+              {
+                "id": "indiara-barbosa",
+                "values_by_column": {
+                  "1": 35
+                }
+              },
+              {
+                "id": "jasson-goulart",
+                "values_by_column": {
+                  "1": 59
+                }
+              },
+              {
+                "id": "joao-bettega",
+                "values_by_column": {
+                  "1": 140
+                }
+              },
+              {
+                "id": "joao-da-5-irmaos",
+                "values_by_column": {
+                  "1": 47
+                }
+              },
+              {
+                "id": "lais-leao",
+                "values_by_column": {
+                  "1": 349
+                }
+              },
+              {
+                "id": "leonidas-dias",
+                "values_by_column": {
+                  "1": 3
+                }
+              },
+              {
+                "id": "lorens-nogueira",
+                "values_by_column": {
+                  "1": 14
+                }
+              },
+              {
+                "id": "marcos-vieira",
+                "values_by_column": {
+                  "1": 237
+                }
+              },
+              {
+                "id": "meri-martins",
+                "values_by_column": {
+                  "1": 9
+                }
+              },
+              {
+                "id": "nori-seto",
+                "values_by_column": {
+                  "1": 93
+                }
+              },
+              {
+                "id": "olimpio-araujo-junior",
+                "values_by_column": {
+                  "1": 4
+                }
+              },
+              {
+                "id": "pier-petruzziello",
+                "values_by_column": {
+                  "1": 3
+                }
+              },
+              {
+                "id": "professora-angela",
+                "values_by_column": {
+                  "1": 22
+                }
+              },
+              {
+                "id": "rafaela-lupion",
+                "values_by_column": {
+                  "1": 1
+                }
+              },
+              {
+                "id": "renan-ceschin",
+                "values_by_column": {
+                  "1": 3
+                }
+              },
+              {
+                "id": "rodrigo-marcial",
+                "values_by_column": {
+                  "1": 34
+                }
+              },
+              {
+                "id": "sargento-tania-guerreiro",
+                "values_by_column": {
+                  "1": 11
+                }
+              },
+              {
+                "id": "sidnei-toaldo",
+                "values_by_column": {
+                  "1": 3
+                }
+              },
+              {
+                "id": "tiago-zeglin",
+                "values_by_column": {
+                  "1": 6
+                }
+              },
+              {
+                "id": "tico-kuzma",
+                "values_by_column": {
+                  "1": 1
+                }
+              },
+              {
+                "id": "vanda-de-assis",
+                "values_by_column": {
+                  "1": 425
+                }
+              }
+            ]
+          },
+          {
+            "path": "root.elements.content.content.entities.key.props.chartData.data[0]",
+            "orientation": "linhas",
+            "context": [
+              "Painel de Atividades Legislativas - 2025",
+              "Painel de atividades legislativas da Câmara Municipal de Curitiba - 2023",
+              "CHART"
+            ],
+            "headers": [
+              [
+                "Vereador/Vereadora",
+                "JAN",
+                "FEV",
+                "MAR",
+                "ABR",
+                "MAIO",
+                "JUN",
+                "JUL",
+                "AGO",
+                "SET",
+                "OUT",
+                "NOV",
+                "DEZ",
+                "TOTAL"
+              ]
+            ],
+            "name_column": 0,
+            "rows": [
+              {
+                "id": "andressa-bianchessi",
+                "values_by_column": {
+                  "1": 10,
+                  "4": 1,
+                  "5": 1,
+                  "6": 1,
+                  "7": 0,
+                  "8": 0,
+                  "9": 0,
+                  "10": 2,
+                  "11": 0,
+                  "12": 0,
+                  "13": 15
+                }
+              },
+              {
+                "id": "angelo-vanhoni",
+                "values_by_column": {
+                  "2": 1,
+                  "3": 1,
+                  "4": 0,
+                  "5": 0,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 2,
+                  "10": 2,
+                  "11": 0,
+                  "12": 0,
+                  "13": 6
+                }
+              },
+              {
+                "id": "beto-moraes",
+                "values_by_column": {
+                  "4": 0,
+                  "5": 0,
+                  "6": 1,
+                  "7": 2,
+                  "8": 0,
+                  "9": 1,
+                  "10": 0,
+                  "11": 0,
+                  "12": 0,
+                  "13": 4
+                }
+              },
+              {
+                "id": "bruno-rossi",
+                "values_by_column": {
+                  "1": 3,
+                  "4": 1,
+                  "5": 1,
+                  "6": 2,
+                  "7": 3,
+                  "8": 0,
+                  "9": 3,
+                  "10": 0,
+                  "11": 4,
+                  "12": 1,
+                  "13": 18
+                }
+              },
+              {
+                "id": "bruno-secco",
+                "values_by_column": {
+                  "1": 4,
+                  "2": 2,
+                  "3": 1,
+                  "4": 2,
+                  "5": 0,
+                  "6": 0,
+                  "7": 1,
+                  "8": 1,
+                  "9": 0,
+                  "10": 3,
+                  "11": 2,
+                  "12": 3,
+                  "13": 19
+                }
+              },
+              {
+                "id": "camilla-gonda",
+                "values_by_column": {
+                  "1": 12,
+                  "2": 7,
+                  "3": 7,
+                  "4": 1,
+                  "5": 2,
+                  "6": 0,
+                  "7": 7,
+                  "8": 1,
+                  "9": 1,
+                  "10": 1,
+                  "11": 1,
+                  "12": 1,
+                  "13": 41
+                }
+              },
+              {
+                "id": "carlise-kwiatkowski",
+                "values_by_column": {
+                  "1": 3,
+                  "2": 1,
+                  "4": 2,
+                  "5": 1,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 2,
+                  "10": 0,
+                  "11": 0,
+                  "12": 0,
+                  "13": 9
+                }
+              },
+              {
+                "id": "da-costa",
+                "values_by_column": {
+                  "1": 11,
+                  "2": 4,
+                  "3": 2,
+                  "4": 1,
+                  "5": 0,
+                  "6": 0,
+                  "7": 1,
+                  "8": 2,
+                  "9": 0,
+                  "10": 1,
+                  "11": 0,
+                  "12": 0,
+                  "13": 22
+                }
+              },
+              {
+                "id": "delegada-tathiana-guzella",
+                "values_by_column": {
+                  "1": 7,
+                  "2": 10,
+                  "3": 16,
+                  "4": 20,
+                  "5": 16,
+                  "6": 7,
+                  "7": 14,
+                  "8": 22,
+                  "9": 10,
+                  "10": 9,
+                  "11": 1,
+                  "12": 0,
+                  "13": 132
+                }
+              },
+              {
+                "id": "eder-borges",
+                "values_by_column": {
+                  "1": 28,
+                  "2": 10,
+                  "3": 2,
+                  "4": 0,
+                  "5": 4,
+                  "6": 2,
+                  "7": 4,
+                  "8": 3,
+                  "9": 0,
+                  "10": 4,
+                  "11": 6,
+                  "12": 1,
+                  "13": 64
+                }
+              },
+              {
+                "id": "fernando-klinger",
+                "values_by_column": {
+                  "3": 2,
+                  "4": 1,
+                  "5": 2,
+                  "6": 0,
+                  "7": 2,
+                  "8": 1,
+                  "9": 0,
+                  "10": 1,
+                  "11": 0,
+                  "12": 1,
+                  "13": 10
+                }
+              },
+              {
+                "id": "giorgia-prates-mandata-preta",
+                "values_by_column": {
+                  "1": 24,
+                  "2": 2,
+                  "3": 2,
+                  "4": 0,
+                  "5": 2,
+                  "6": 1,
+                  "7": 1,
+                  "8": 0,
+                  "9": 4,
+                  "10": 13,
+                  "11": 2,
+                  "12": 0,
+                  "13": 51
+                }
+              },
+              {
+                "id": "guilherme-kilter",
+                "values_by_column": {
+                  "1": 3,
+                  "2": 2,
+                  "3": 3,
+                  "4": 1,
+                  "5": 1,
+                  "6": 2,
+                  "7": 2,
+                  "8": 1,
+                  "9": 1,
+                  "10": 2,
+                  "11": 2,
+                  "12": 1,
+                  "13": 21
+                }
+              },
+              {
+                "id": "hernani",
+                "values_by_column": {
+                  "4": 0,
+                  "5": 0,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 0,
+                  "10": 0,
+                  "11": 0,
+                  "12": 1,
+                  "13": 1
+                }
+              },
+              {
+                "id": "indiara-barbosa",
+                "values_by_column": {
+                  "4": 0,
+                  "5": 0,
+                  "6": 2,
+                  "7": 0,
+                  "8": 1,
+                  "9": 0,
+                  "10": 1,
+                  "11": 0,
+                  "12": 1,
+                  "13": 5
+                }
+              },
+              {
+                "id": "jasson-goulart",
+                "values_by_column": {
+                  "2": 1,
+                  "3": 1,
+                  "4": 1,
+                  "5": 1,
+                  "6": 4,
+                  "7": 1,
+                  "8": 0,
+                  "9": 1,
+                  "10": 0,
+                  "11": 3,
+                  "12": 0,
+                  "13": 13
+                }
+              },
+              {
+                "id": "joao-bettega",
+                "values_by_column": {
+                  "1": 7,
+                  "2": 4,
+                  "3": 4,
+                  "4": 2,
+                  "5": 2,
+                  "6": 7,
+                  "7": 0,
+                  "8": 2,
+                  "9": 1,
+                  "10": 1,
+                  "11": 0,
+                  "12": 0,
+                  "13": 30
+                }
+              },
+              {
+                "id": "lais-leao",
+                "values_by_column": {
+                  "1": 2,
+                  "3": 1,
+                  "4": 4,
+                  "5": 1,
+                  "6": 0,
+                  "7": 0,
+                  "8": 6,
+                  "9": 0,
+                  "10": 2,
+                  "11": 0,
+                  "12": 0,
+                  "13": 16
+                }
+              },
+              {
+                "id": "leonidas-dias",
+                "values_by_column": {
+                  "2": 2,
+                  "4": 3,
+                  "5": 0,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 0,
+                  "10": 0,
+                  "11": 0,
+                  "12": 0,
+                  "13": 5
+                }
+              },
+              {
+                "id": "lorens-nogueira",
+                "values_by_column": {
+                  "1": 2,
+                  "2": 5,
+                  "3": 2,
+                  "4": 3,
+                  "5": 4,
+                  "6": 2,
+                  "7": 3,
+                  "8": 1,
+                  "9": 0,
+                  "10": 2,
+                  "11": 0,
+                  "12": 0,
+                  "13": 24
+                }
+              },
+              {
+                "id": "marcos-vieira",
+                "values_by_column": {
+                  "1": 3,
+                  "2": 3,
+                  "3": 1,
+                  "4": 1,
+                  "5": 2,
+                  "6": 2,
+                  "7": 2,
+                  "8": 3,
+                  "9": 3,
+                  "10": 2,
+                  "11": 6,
+                  "12": 4,
+                  "13": 32
+                }
+              },
+              {
+                "id": "meri-martins",
+                "values_by_column": {
+                  "1": 3,
+                  "2": 6,
+                  "3": 3,
+                  "4": 1,
+                  "5": 3,
+                  "6": 0,
+                  "7": 1,
+                  "8": 3,
+                  "9": 0,
+                  "10": 4,
+                  "11": 3,
+                  "12": 2,
+                  "13": 29
+                }
+              },
+              {
+                "id": "nori-seto",
+                "values_by_column": {
+                  "3": 2,
+                  "4": 6,
+                  "5": 1,
+                  "6": 2,
+                  "7": 1,
+                  "8": 1,
+                  "9": 3,
+                  "10": 2,
+                  "11": 2,
+                  "12": 0,
+                  "13": 20
+                }
+              },
+              {
+                "id": "olimpio-araujo-junior",
+                "values_by_column": {
+                  "1": 5,
+                  "2": 2,
+                  "3": 3,
+                  "4": 1,
+                  "5": 5,
+                  "6": 1,
+                  "7": 2,
+                  "8": 2,
+                  "9": 0,
+                  "10": 0,
+                  "11": 0,
+                  "12": 1,
+                  "13": 22
+                }
+              },
+              {
+                "id": "pier-petruzziello",
+                "values_by_column": {
+                  "1": 1,
+                  "2": 4,
+                  "3": 4,
+                  "4": 6,
+                  "5": 5,
+                  "6": 2,
+                  "7": 2,
+                  "8": 0,
+                  "9": 1,
+                  "10": 2,
+                  "11": 0,
+                  "12": 1,
+                  "13": 28
+                }
+              },
+              {
+                "id": "professora-angela",
+                "values_by_column": {
+                  "1": 2,
+                  "2": 8,
+                  "3": 2,
+                  "4": 0,
+                  "5": 1,
+                  "6": 4,
+                  "7": 6,
+                  "8": 5,
+                  "9": 2,
+                  "10": 1,
+                  "11": 0,
+                  "12": 0,
+                  "13": 31
+                }
+              },
+              {
+                "id": "rafaela-lupion",
+                "values_by_column": {
+                  "4": 2,
+                  "5": 2,
+                  "6": 1,
+                  "7": 2,
+                  "8": 1,
+                  "9": 3,
+                  "10": 2,
+                  "11": 1,
+                  "12": 1,
+                  "13": 15
+                }
+              },
+              {
+                "id": "renan-ceschin",
+                "values_by_column": {
+                  "1": 4,
+                  "2": 5,
+                  "3": 4,
+                  "4": 10,
+                  "5": 3,
+                  "6": 3,
+                  "7": 4,
+                  "8": 3,
+                  "9": 4,
+                  "10": 2,
+                  "11": 2,
+                  "12": 2,
+                  "13": 46
+                }
+              },
+              {
+                "id": "rodrigo-marcial",
+                "values_by_column": {
+                  "2": 1,
+                  "3": 2,
+                  "4": 4,
+                  "5": 1,
+                  "6": 3,
+                  "7": 0,
+                  "8": 1,
+                  "9": 3,
+                  "10": 2,
+                  "11": 0,
+                  "12": 1,
+                  "13": 18
+                }
+              },
+              {
+                "id": "sargento-tania-guerreiro",
+                "values_by_column": {
+                  "4": 1,
+                  "5": 0,
+                  "6": 1,
+                  "7": 0,
+                  "8": 1,
+                  "9": 0,
+                  "10": 1,
+                  "11": 1,
+                  "12": 2,
+                  "13": 7
+                }
+              },
+              {
+                "id": "serginho-do-posto",
+                "values_by_column": {
+                  "4": 0,
+                  "5": 1,
+                  "6": 0,
+                  "7": 1,
+                  "8": 3,
+                  "9": 0,
+                  "10": 1,
+                  "11": 1,
+                  "12": 0,
+                  "13": 7
+                }
+              },
+              {
+                "id": "sidnei-toaldo",
+                "values_by_column": {
+                  "1": 1,
+                  "4": 1,
+                  "5": 0,
+                  "6": 1,
+                  "7": 3,
+                  "8": 1,
+                  "9": 1,
+                  "10": 1,
+                  "11": 1,
+                  "12": 1,
+                  "13": 11
+                }
+              },
+              {
+                "id": "tiago-zeglin",
+                "values_by_column": {
+                  "1": 2,
+                  "2": 1,
+                  "3": 1,
+                  "4": 1,
+                  "5": 3,
+                  "6": 4,
+                  "7": 1,
+                  "8": 3,
+                  "9": 0,
+                  "10": 2,
+                  "11": 0,
+                  "12": 0,
+                  "13": 18
+                }
+              },
+              {
+                "id": "tico-kuzma",
+                "values_by_column": {
+                  "3": 4,
+                  "4": 1,
+                  "5": 6,
+                  "6": 2,
+                  "7": 3,
+                  "8": 1,
+                  "9": 1,
+                  "10": 2,
+                  "11": 2,
+                  "12": 4,
+                  "13": 26
+                }
+              },
+              {
+                "id": "toninho-da-farmacia",
+                "values_by_column": {
+                  "1": 1,
+                  "3": 2,
+                  "4": 0,
+                  "5": 0,
+                  "6": 1,
+                  "7": 0,
+                  "8": 2,
+                  "9": 1,
+                  "10": 4,
+                  "11": 1,
+                  "12": 0,
+                  "13": 12
+                }
+              },
+              {
+                "id": "vanda-de-assis",
+                "values_by_column": {
+                  "1": 12,
+                  "2": 1,
+                  "3": 2,
+                  "4": 0,
+                  "5": 4,
+                  "6": 0,
+                  "7": 0,
+                  "8": 4,
+                  "9": 0,
+                  "10": 1,
+                  "11": 0,
+                  "12": 0,
+                  "13": 24
+                }
+              },
+              {
+                "id": "zezinho-sabara",
+                "values_by_column": {
+                  "1": 2,
+                  "4": 1,
+                  "5": 1,
+                  "6": 0,
+                  "7": 0,
+                  "8": 1,
+                  "9": 0,
+                  "10": 1,
+                  "11": 0,
+                  "12": 0,
+                  "13": 6
+                }
+              }
+            ]
+          },
+          {
+            "path": "root.elements.content.content.entities.key.props.chartData.data[0]",
+            "orientation": "linhas",
+            "context": [
+              "Painel de Atividades Legislativas - 2025",
+              "Painel de atividades legislativas da Câmara Municipal de Curitiba - 2023",
+              "CHART"
+            ],
+            "headers": [
+              [
+                "Vereador/Vereadora",
+                "Acessibilidade e Direitos da Pessoa com Deficiência",
+                "Constituição e Justiça",
+                "Direitos Humanos, Defesa da Cidadania, Segurança Pública e Minorias",
+                "Economia, Finanças e Fiscalização",
+                "Educação, Turismo, Cultura, Esporte e Lazer",
+                "Meio Ambiente, Desenvolvimento Sustentável e Assuntos Metropolitanos",
+                "Participação Legislativa",
+                "Saúde e Bem-Estar Social",
+                "Serviço Público",
+                "Urbanismo, Obras Públicas e TI",
+                "Total"
+              ]
+            ],
+            "name_column": 0,
+            "rows": [
+              {
+                "id": "andressa-bianchessi",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 0,
+                  "3": 0,
+                  "4": 0,
+                  "5": 0,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 0,
+                  "10": 0,
+                  "11": 0
+                }
+              },
+              {
+                "id": "angelo-vanhoni",
+                "values_by_column": {
+                  "1": 5,
+                  "2": 0,
+                  "3": 0,
+                  "4": 0,
+                  "5": 0,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 0,
+                  "10": 0,
+                  "11": 5
+                }
+              },
+              {
+                "id": "beto-moraes",
+                "values_by_column": {
+                  "1": 5,
+                  "2": 0,
+                  "3": 0,
+                  "4": 0,
+                  "5": 0,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 0,
+                  "10": 0,
+                  "11": 5
+                }
+              },
+              {
+                "id": "bruno-rossi",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 0,
+                  "3": 0,
+                  "4": 0,
+                  "5": 0,
+                  "6": 0,
+                  "7": 1,
+                  "8": 0,
+                  "9": 0,
+                  "10": 0,
+                  "11": 1
+                }
+              },
+              {
+                "id": "bruno-secco",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 0,
+                  "3": 14,
+                  "4": 0,
+                  "5": 98,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 0,
+                  "10": 0,
+                  "11": 112
+                }
+              },
+              {
+                "id": "camilla-gonda",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 137,
+                  "3": 0,
+                  "4": 0,
+                  "5": 0,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 0,
+                  "10": 0,
+                  "11": 137
+                }
+              },
+              {
+                "id": "carlise-kwiatkowski",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 0,
+                  "3": 0,
+                  "4": 0,
+                  "5": 0,
+                  "6": 0,
+                  "7": 0,
+                  "8": 25,
+                  "9": 0,
+                  "10": 0,
+                  "11": 25
+                }
+              },
+              {
+                "id": "da-costa",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 135,
+                  "3": 0,
+                  "4": 0,
+                  "5": 0,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 0,
+                  "10": 11,
+                  "11": 146
+                }
+              },
+              {
+                "id": "delegada-tathiana-guzella",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 0,
+                  "3": 14,
+                  "4": 0,
+                  "5": 0,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 0,
+                  "10": 0,
+                  "11": 14
+                }
+              },
+              {
+                "id": "eder-borges",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 0,
+                  "3": 0,
+                  "4": 0,
+                  "5": 0,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 0,
+                  "10": 0,
+                  "11": 0
+                }
+              },
+              {
+                "id": "fernando-klinger",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 144,
+                  "3": 0,
+                  "4": 0,
+                  "5": 0,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 0,
+                  "10": 0,
+                  "11": 144
+                }
+              },
+              {
+                "id": "giorgia-prates-mandata-preta",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 0,
+                  "3": 0,
+                  "4": 15,
+                  "5": 0,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 0,
+                  "10": 0,
+                  "11": 15
+                }
+              },
+              {
+                "id": "guilherme-kilter",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 0,
+                  "3": 0,
+                  "4": 0,
+                  "5": 98,
+                  "6": 10,
+                  "7": 0,
+                  "8": 0,
+                  "9": 0,
+                  "10": 0,
+                  "11": 108
+                }
+              },
+              {
+                "id": "hernani",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 0,
+                  "3": 0,
+                  "4": 16,
+                  "5": 0,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 0,
+                  "10": 0,
+                  "11": 16
+                }
+              },
+              {
+                "id": "indiara-barbosa",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 0,
+                  "3": 0,
+                  "4": 22,
+                  "5": 0,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 0,
+                  "10": 15,
+                  "11": 37
+                }
+              },
+              {
+                "id": "jasson-goulart",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 131,
+                  "3": 14,
+                  "4": 0,
+                  "5": 0,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 0,
+                  "10": 0,
+                  "11": 145
+                }
+              },
+              {
+                "id": "joao-bettega",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 0,
+                  "3": 0,
+                  "4": 14,
+                  "5": 0,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 24,
+                  "10": 0,
+                  "11": 38
+                }
+              },
+              {
+                "id": "lais-leao",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 0,
+                  "3": 0,
+                  "4": 0,
+                  "5": 0,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 0,
+                  "10": 13,
+                  "11": 13
+                }
+              },
+              {
+                "id": "leonidas-dias",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 0,
+                  "3": 0,
+                  "4": 17,
+                  "5": 0,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 24,
+                  "10": 0,
+                  "11": 41
+                }
+              },
+              {
+                "id": "lorens-nogueira",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 141,
+                  "3": 0,
+                  "4": 0,
+                  "5": 0,
+                  "6": 0,
+                  "7": 0,
+                  "8": 23,
+                  "9": 0,
+                  "10": 0,
+                  "11": 164
+                }
+              },
+              {
+                "id": "marcos-vieira",
+                "values_by_column": {
+                  "1": 7,
+                  "2": 0,
+                  "3": 0,
+                  "4": 0,
+                  "5": 0,
+                  "6": 10,
+                  "7": 0,
+                  "8": 0,
+                  "9": 0,
+                  "10": 0,
+                  "11": 17
+                }
+              },
+              {
+                "id": "meri-martins",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 0,
+                  "3": 0,
+                  "4": 0,
+                  "5": 93,
+                  "6": 0,
+                  "7": 0,
+                  "8": 27,
+                  "9": 0,
+                  "10": 0,
+                  "11": 120
+                }
+              },
+              {
+                "id": "nori-seto",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 0,
+                  "3": 0,
+                  "4": 0,
+                  "5": 0,
+                  "6": 9,
+                  "7": 0,
+                  "8": 0,
+                  "9": 0,
+                  "10": 0,
+                  "11": 9
+                }
+              },
+              {
+                "id": "olimpio-araujo-junior",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 0,
+                  "3": 0,
+                  "4": 16,
+                  "5": 0,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 0,
+                  "10": 0,
+                  "11": 16
+                }
+              },
+              {
+                "id": "pier-petruzziello",
+                "values_by_column": {
+                  "1": 5,
+                  "2": 0,
+                  "3": 0,
+                  "4": 0,
+                  "5": 0,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 0,
+                  "10": 14,
+                  "11": 19
+                }
+              },
+              {
+                "id": "professora-angela",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 0,
+                  "3": 0,
+                  "4": 0,
+                  "5": 94,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 0,
+                  "10": 0,
+                  "11": 94
+                }
+              },
+              {
+                "id": "rafaela-lupion",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 133,
+                  "3": 0,
+                  "4": 0,
+                  "5": 0,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 0,
+                  "10": 16,
+                  "11": 149
+                }
+              },
+              {
+                "id": "renan-ceschin",
+                "values_by_column": {
+                  "1": 4,
+                  "2": 0,
+                  "3": 0,
+                  "4": 0,
+                  "5": 100,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 0,
+                  "10": 0,
+                  "11": 104
+                }
+              },
+              {
+                "id": "rodrigo-marcial",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 138,
+                  "3": 13,
+                  "4": 0,
+                  "5": 0,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 23,
+                  "10": 0,
+                  "11": 174
+                }
+              },
+              {
+                "id": "sargento-tania-guerreiro",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 0,
+                  "3": 13,
+                  "4": 0,
+                  "5": 0,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 0,
+                  "10": 0,
+                  "11": 13
+                }
+              },
+              {
+                "id": "serginho-do-posto",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 0,
+                  "3": 0,
+                  "4": 33,
+                  "5": 0,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 0,
+                  "10": 0,
+                  "11": 33
+                }
+              },
+              {
+                "id": "sidnei-toaldo",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 0,
+                  "3": 0,
+                  "4": 0,
+                  "5": 0,
+                  "6": 8,
+                  "7": 0,
+                  "8": 27,
+                  "9": 0,
+                  "10": 0,
+                  "11": 35
+                }
+              },
+              {
+                "id": "tiago-zeglin",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 136,
+                  "3": 0,
+                  "4": 0,
+                  "5": 0,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 0,
+                  "10": 0,
+                  "11": 136
+                }
+              },
+              {
+                "id": "tico-kuzma",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 0,
+                  "3": 0,
+                  "4": 0,
+                  "5": 0,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 0,
+                  "10": 0,
+                  "11": 0
+                }
+              },
+              {
+                "id": "toninho-da-farmacia",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 134,
+                  "3": 0,
+                  "4": 0,
+                  "5": 0,
+                  "6": 0,
+                  "7": 0,
+                  "8": 26,
+                  "9": 0,
+                  "10": 0,
+                  "11": 160
+                }
+              },
+              {
+                "id": "vanda-de-assis",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 0,
+                  "3": 0,
+                  "4": 0,
+                  "5": 0,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 23,
+                  "10": 0,
+                  "11": 23
+                }
+              },
+              {
+                "id": "zezinho-sabara",
+                "values_by_column": {
+                  "1": 0,
+                  "2": 0,
+                  "3": 0,
+                  "4": 13,
+                  "5": 0,
+                  "6": 0,
+                  "7": 0,
+                  "8": 0,
+                  "9": 23,
+                  "10": 0,
+                  "11": 36
+                }
+              }
+            ]
+          },
+          {
+            "path": "root.elements.content.content.entities.key.props.chartData.data[0]",
+            "orientation": "linhas",
+            "context": [
+              "Painel de Atividades Legislativas - 2025",
+              "Painel de atividades legislativas da Câmara Municipal de Curitiba - 2023",
+              "CHART"
+            ],
+            "headers": [
+              [
+                "Iniciativa",
+                "Requerimentos"
+              ]
+            ],
+            "name_column": 0,
+            "rows": [
+              {
+                "id": "amalia-tortato",
+                "values_by_column": {
+                  "1": 3
+                }
+              },
+              {
+                "id": "andressa-bianchessi",
+                "values_by_column": {
+                  "1": 104
+                }
+              },
+              {
+                "id": "angelo-vanhoni",
+                "values_by_column": {
+                  "1": 56
+                }
+              },
+              {
+                "id": "beto-moraes",
+                "values_by_column": {
+                  "1": 1002
+                }
+              },
+              {
+                "id": "bruno-rossi",
+                "values_by_column": {
+                  "1": 318
+                }
+              },
+              {
+                "id": "bruno-secco",
+                "values_by_column": {
+                  "1": 9177
+                }
+              },
+              {
+                "id": "camilla-gonda",
+                "values_by_column": {
+                  "1": 593
+                }
+              },
+              {
+                "id": "carlise-kwiatkowski",
+                "values_by_column": {
+                  "1": 862
+                }
+              },
+              {
+                "id": "delegada-tathiana-guzella",
+                "values_by_column": {
+                  "1": 829
+                }
+              },
+              {
+                "id": "eder-borges",
+                "values_by_column": {
+                  "1": 4881
+                }
+              },
+              {
+                "id": "fernando-klinger",
+                "values_by_column": {
+                  "1": 363
+                }
+              },
+              {
+                "id": "giorgia-prates-mandata-preta",
+                "values_by_column": {
+                  "1": 583
+                }
+              },
+              {
+                "id": "guilherme-kilter",
+                "values_by_column": {
+                  "1": 914
+                }
+              },
+              {
+                "id": "hernani",
+                "values_by_column": {
+                  "1": 820
+                }
+              },
+              {
+                "id": "indiara-barbosa",
+                "values_by_column": {
+                  "1": 119
+                }
+              },
+              {
+                "id": "jasson-goulart",
+                "values_by_column": {
+                  "1": 632
+                }
+              },
+              {
+                "id": "joao-bettega",
+                "values_by_column": {
+                  "1": 686
+                }
+              },
+              {
+                "id": "joao-da-5-irmaos",
+                "values_by_column": {
+                  "1": 670
+                }
+              },
+              {
+                "id": "lais-leao",
+                "values_by_column": {
+                  "1": 664
+                }
+              },
+              {
+                "id": "leonidas-dias",
+                "values_by_column": {
+                  "1": 2018
+                }
+              },
+              {
+                "id": "lorens-nogueira",
+                "values_by_column": {
+                  "1": 2632
+                }
+              },
+              {
+                "id": "marcos-vieira",
+                "values_by_column": {
+                  "1": 1705
+                }
+              },
+              {
+                "id": "meri-martins",
+                "values_by_column": {
+                  "1": 401
+                }
+              },
+              {
+                "id": "nori-seto",
+                "values_by_column": {
+                  "1": 622
+                }
+              },
+              {
+                "id": "olimpio-araujo-junior",
+                "values_by_column": {
+                  "1": 1082
+                }
+              },
+              {
+                "id": "pier-petruzziello",
+                "values_by_column": {
+                  "1": 537
+                }
+              },
+              {
+                "id": "professora-angela",
+                "values_by_column": {
+                  "1": 43
+                }
+              },
+              {
+                "id": "rafaela-lupion",
+                "values_by_column": {
+                  "1": 471
+                }
+              },
+              {
+                "id": "renan-ceschin",
+                "values_by_column": {
+                  "1": 1037
+                }
+              },
+              {
+                "id": "rodrigo-marcial",
+                "values_by_column": {
+                  "1": 271
+                }
+              },
+              {
+                "id": "sargento-tania-guerreiro",
+                "values_by_column": {
+                  "1": 1182
+                }
+              },
+              {
+                "id": "serginho-do-posto",
+                "values_by_column": {
+                  "1": 587
+                }
+              },
+              {
+                "id": "sidnei-toaldo",
+                "values_by_column": {
+                  "1": 279
+                }
+              },
+              {
+                "id": "tiago-zeglin",
+                "values_by_column": {
+                  "1": 276
+                }
+              },
+              {
+                "id": "tico-kuzma",
+                "values_by_column": {
+                  "1": 1085
+                }
+              },
+              {
+                "id": "toninho-da-farmacia",
+                "values_by_column": {
+                  "1": 498
+                }
+              },
+              {
+                "id": "vanda-de-assis",
+                "values_by_column": {
+                  "1": 221
+                }
+              },
+              {
+                "id": "zezinho-sabara",
+                "values_by_column": {
+                  "1": 122
+                }
+              }
+            ]
+          },
+          {
+            "path": "root.elements.content.content.entities.key.props.chartData.data[0]",
+            "orientation": "linhas",
+            "context": [
+              "Painel de Atividades Legislativas - 2025",
+              "Painel de atividades legislativas da Câmara Municipal de Curitiba - 2023",
+              "CHART"
+            ],
+            "headers": [
+              [
+                "Iniciativa",
+                "Requerimentos"
+              ]
+            ],
+            "name_column": 0,
+            "rows": [
+              {
+                "id": "andressa-bianchessi",
+                "values_by_column": {
+                  "1": 8
+                }
+              },
+              {
+                "id": "angelo-vanhoni",
+                "values_by_column": {
+                  "1": 2
+                }
+              },
+              {
+                "id": "beto-moraes",
+                "values_by_column": {
+                  "1": 12
+                }
+              },
+              {
+                "id": "bruno-rossi",
+                "values_by_column": {
+                  "1": 2
+                }
+              },
+              {
+                "id": "bruno-secco",
+                "values_by_column": {
+                  "1": 14
+                }
+              },
+              {
+                "id": "camilla-gonda",
+                "values_by_column": {
+                  "1": 217
+                }
+              },
+              {
+                "id": "carlise-kwiatkowski",
+                "values_by_column": {
+                  "1": 4
+                }
+              },
+              {
+                "id": "delegada-tathiana-guzella",
+                "values_by_column": {
+                  "1": 108
+                }
+              },
+              {
+                "id": "eder-borges",
+                "values_by_column": {
+                  "1": 51
+                }
+              },
+              {
+                "id": "fernando-klinger",
+                "values_by_column": {
+                  "1": 4
+                }
+              },
+              {
+                "id": "giorgia-prates-mandata-preta",
+                "values_by_column": {
+                  "1": 29
+                }
+              },
+              {
+                "id": "guilherme-kilter",
+                "values_by_column": {
+                  "1": 33
+                }
+              },
+              {
+                "id": "hernani",
+                "values_by_column": {
+                  "1": 2
+                }
+              },
+              {
+                "id": "indiara-barbosa",
+                "values_by_column": {
+                  "1": 29
+                }
+              },
+              {
+                "id": "jasson-goulart",
+                "values_by_column": {
+                  "1": 86
+                }
+              },
+              {
+                "id": "joao-bettega",
+                "values_by_column": {
+                  "1": 8
+                }
+              },
+              {
+                "id": "joao-da-5-irmaos",
+                "values_by_column": {
+                  "1": 87
+                }
+              },
+              {
+                "id": "lais-leao",
+                "values_by_column": {
+                  "1": 116
+                }
+              },
+              {
+                "id": "leonidas-dias",
+                "values_by_column": {
+                  "1": 60
+                }
+              },
+              {
+                "id": "lorens-nogueira",
+                "values_by_column": {
+                  "1": 75
+                }
+              },
+              {
+                "id": "marcos-vieira",
+                "values_by_column": {
+                  "1": 72
+                }
+              },
+              {
+                "id": "meri-martins",
+                "values_by_column": {
+                  "1": 33
+                }
+              },
+              {
+                "id": "nori-seto",
+                "values_by_column": {
+                  "1": 35
+                }
+              },
+              {
+                "id": "olimpio-araujo-junior",
+                "values_by_column": {
+                  "1": 17
+                }
+              },
+              {
+                "id": "pier-petruzziello",
+                "values_by_column": {
+                  "1": 24
+                }
+              },
+              {
+                "id": "professora-angela",
+                "values_by_column": {
+                  "1": 12
+                }
+              },
+              {
+                "id": "rafaela-lupion",
+                "values_by_column": {
+                  "1": 7
+                }
+              },
+              {
+                "id": "renan-ceschin",
+                "values_by_column": {
+                  "1": 26
+                }
+              },
+              {
+                "id": "rodrigo-marcial",
+                "values_by_column": {
+                  "1": 25
+                }
+              },
+              {
+                "id": "serginho-do-posto",
+                "values_by_column": {
+                  "1": 3
+                }
+              },
+              {
+                "id": "sidnei-toaldo",
+                "values_by_column": {
+                  "1": 49
+                }
+              },
+              {
+                "id": "tiago-zeglin",
+                "values_by_column": {
+                  "1": 3
+                }
+              },
+              {
+                "id": "tico-kuzma",
+                "values_by_column": {
+                  "1": 7
+                }
+              },
+              {
+                "id": "toninho-da-farmacia",
+                "values_by_column": {
+                  "1": 6
+                }
+              },
+              {
+                "id": "vanda-de-assis",
+                "values_by_column": {
+                  "1": 22
+                }
+              }
+            ]
+          },
+          {
+            "path": "root.elements.content.content.entities.key.props.chartData.data[0]",
+            "orientation": "linhas",
+            "context": [
+              "Painel de Atividades Legislativas - 2025",
+              "Painel de atividades legislativas da Câmara Municipal de Curitiba - 2023",
+              "CHART"
+            ],
+            "headers": [
+              [
+                "Iniciativa",
+                "Requerimentos"
+              ]
+            ],
+            "name_column": 0,
+            "rows": [
+              {
+                "id": "andressa-bianchessi",
+                "values_by_column": {
+                  "1": 6
+                }
+              },
+              {
+                "id": "angelo-vanhoni",
+                "values_by_column": {
+                  "1": 4
+                }
+              },
+              {
+                "id": "beto-moraes",
+                "values_by_column": {
+                  "1": 16
+                }
+              },
+              {
+                "id": "bruno-rossi",
+                "values_by_column": {
+                  "1": 1
+                }
+              },
+              {
+                "id": "bruno-secco",
+                "values_by_column": {
+                  "1": 11
+                }
+              },
+              {
+                "id": "camilla-gonda",
+                "values_by_column": {
+                  "1": 42
+                }
+              },
+              {
+                "id": "carlise-kwiatkowski",
+                "values_by_column": {
+                  "1": 3
+                }
+              },
+              {
+                "id": "delegada-tathiana-guzella",
+                "values_by_column": {
+                  "1": 67
+                }
+              },
+              {
+                "id": "eder-borges",
+                "values_by_column": {
+                  "1": 1256
+                }
+              },
+              {
+                "id": "fernando-klinger",
+                "values_by_column": {
+                  "1": 14
+                }
+              },
+              {
+                "id": "giorgia-prates-mandata-preta",
+                "values_by_column": {
+                  "1": 12
+                }
+              },
+              {
+                "id": "guilherme-kilter",
+                "values_by_column": {
+                  "1": 32
+                }
+              },
+              {
+                "id": "hernani",
+                "values_by_column": {
+                  "1": 8
+                }
+              },
+              {
+                "id": "indiara-barbosa",
+                "values_by_column": {
+                  "1": 3
+                }
+              },
+              {
+                "id": "jasson-goulart",
+                "values_by_column": {
+                  "1": 30
+                }
+              },
+              {
+                "id": "joao-bettega",
+                "values_by_column": {
+                  "1": 29
+                }
+              },
+              {
+                "id": "joao-da-5-irmaos",
+                "values_by_column": {
+                  "1": 18
+                }
+              },
+              {
+                "id": "lais-leao",
+                "values_by_column": {
+                  "1": 23
+                }
+              },
+              {
+                "id": "leonidas-dias",
+                "values_by_column": {
+                  "1": 1
+                }
+              },
+              {
+                "id": "lorens-nogueira",
+                "values_by_column": {
+                  "1": 18
+                }
+              },
+              {
+                "id": "marcos-vieira",
+                "values_by_column": {
+                  "1": 16
+                }
+              },
+              {
+                "id": "meri-martins",
+                "values_by_column": {
+                  "1": 3
+                }
+              },
+              {
+                "id": "nori-seto",
+                "values_by_column": {
+                  "1": 69
+                }
+              },
+              {
+                "id": "olimpio-araujo-junior",
+                "values_by_column": {
+                  "1": 7
+                }
+              },
+              {
+                "id": "pier-petruzziello",
+                "values_by_column": {
+                  "1": 10
+                }
+              },
+              {
+                "id": "professora-angela",
+                "values_by_column": {
+                  "1": 11
+                }
+              },
+              {
+                "id": "rafaela-lupion",
+                "values_by_column": {
+                  "1": 9
+                }
+              },
+              {
+                "id": "renan-ceschin",
+                "values_by_column": {
+                  "1": 16
+                }
+              },
+              {
+                "id": "rodrigo-marcial",
+                "values_by_column": {
+                  "1": 11
+                }
+              },
+              {
+                "id": "sargento-tania-guerreiro",
+                "values_by_column": {
+                  "1": 34
+                }
+              },
+              {
+                "id": "sidnei-toaldo",
+                "values_by_column": {
+                  "1": 1
+                }
+              },
+              {
+                "id": "tiago-zeglin",
+                "values_by_column": {
+                  "1": 1
+                }
+              },
+              {
+                "id": "tico-kuzma",
+                "values_by_column": {
+                  "1": 6
+                }
+              },
+              {
+                "id": "toninho-da-farmacia",
+                "values_by_column": {
+                  "1": 48
+                }
+              },
+              {
+                "id": "vanda-de-assis",
+                "values_by_column": {
+                  "1": 11
+                }
+              }
+            ]
+          }
+        ],
+        "matched_chart_count": 6,
+        "matched_people": 39,
+        "public_context_labels": [
+          "Painel de Atividades Legislativas - 2025",
+          "Requerimentos a outros órgãos",
+          "Projetos por autor",
+          "Projetos apresentados",
+          "Requerimentos",
+          "Requerimentos à Prefeitura",
+          "Projetos apresentados - individual",
+          "Projetos por tipo",
+          "Painel de requerimentos",
+          "» Com informações do período entre 01/01/2025 e 31/12/2025",
+          "informação à Prefeitura",
+          "Pedidos de informação à Prefeitura"
+        ],
+        "structure_counts": {
+          "objects": 2763,
+          "arrays": 569
+        }
+      }
+    ],
+    "matched_charts": 6,
+    "state": "inspecionado"
+  },
+  "painel_2026": {
+    "http": 200,
+    "host": "e.infogram.com",
+    "before": {
+      "selects": [
+        {
+          "index": 0,
+          "id": "",
+          "name": "",
+          "count": 12,
+          "curitiba": false,
+          "2025": false,
+          "2026": true
+        },
+        {
+          "index": 1,
+          "id": "",
+          "name": "",
+          "count": 12,
+          "curitiba": false,
+          "2025": false,
+          "2026": true
+        }
+      ],
+      "controls": [],
+      "tables": 0
+    },
+    "frames": [
+      {
+        "svg": 20,
+        "canvas": 0,
+        "table": 0,
+        "infographicData": true,
+        "dataKeys": [
+          "id",
+          "type",
+          "block_id",
+          "theme_id",
+          "user_id",
+          "team_user_id",
+          "path",
+          "title",
+          "description",
+          "tags",
+          "public",
+          "publicAccess",
+          "private_link_enabled",
+          "thumb",
+          "embedImageUrl",
+          "previewImageUrl",
+          "width",
+          "copyright",
+          "properties",
+          "elements",
+          "publishedURLId",
+          "createdAt",
+          "updatedAt",
+          "isTemplateProject",
+          "theme",
+          "canUseLinks",
+          "embed",
+          "embedIframe",
+          "embedImageResponsive",
+          "embedImageIframe",
+          "embedAMP",
+          "embedAMPImage",
+          "embedWordpress",
+          "embedWordpressImage",
+          "embedAsync",
+          "embedImageAsync",
+          "indexStatus"
+        ],
+        "scriptMarkers": [
+          "infographicData",
+          "chartData"
+        ]
+      }
+    ],
+    "legislative_evidence": [
+      {
+        "charts_with_roster": [
+          {
+            "path": "root.elements.content.content.entities.key.props.chartData.data[0]",
+            "orientation": "linhas",
+            "context": [
+              "Painel de Atividades Legislativas - 2026",
+              "CHART"
+            ],
+            "headers": [
+              [
+                "Iniciativa",
+                "Requerimentos"
+              ],
+              [
+                "Comissão Especial para a Superação da Situação de Rua",
+                "2"
+              ],
+              [
+                "Comissão de Direitos Humanos, Defesa da Cidadania, Segurança Pública e Minorias",
+                "1"
+              ],
+              [
+                "Comissão de Meio Ambiente, Desenvolvimento Sustentável e Assuntos Metropolitanos",
+                "2"
+              ]
+            ],
+            "name_column": 0,
+            "rows": [
+              {
+                "id": "amalia-tortato",
+                "values_by_column": {
+                  "1": 12
+                }
+              },
+              {
+                "id": "andressa-bianchessi",
+                "values_by_column": {
+                  "1": 3
+                }
+              },
+              {
+                "id": "angelo-vanhoni",
+                "values_by_column": {
+                  "1": 10
+                }
+              },
+              {
+                "id": "beto-moraes",
+                "values_by_column": {
+                  "1": 6
+                }
+              },
+              {
+                "id": "bruno-rossi",
+                "values_by_column": {
+                  "1": 32
+                }
+              },
+              {
+                "id": "bruno-secco",
+                "values_by_column": {
+                  "1": 8
+                }
+              },
+              {
+                "id": "camilla-gonda",
+                "values_by_column": {
+                  "1": 453
+                }
+              },
+              {
+                "id": "carlise-kwiatkowski",
+                "values_by_column": {
+                  "1": 3
+                }
+              },
+              {
+                "id": "delegada-tathiana-guzella",
+                "values_by_column": {
+                  "1": 30
+                }
+              },
+              {
+                "id": "eder-borges",
+                "values_by_column": {
+                  "1": 23
+                }
+              },
+              {
+                "id": "giorgia-prates-mandata-preta",
+                "values_by_column": {
+                  "1": 54
+                }
+              },
+              {
+                "id": "guilherme-kilter",
+                "values_by_column": {
+                  "1": 20
+                }
+              },
+              {
+                "id": "hernani",
+                "values_by_column": {
+                  "1": 5
+                }
+              },
+              {
+                "id": "indiara-barbosa",
+                "values_by_column": {
+                  "1": 19
+                }
+              },
+              {
+                "id": "jasson-goulart",
+                "values_by_column": {
+                  "1": 72
+                }
+              },
+              {
+                "id": "joao-bettega",
+                "values_by_column": {
+                  "1": 27
+                }
+              },
+              {
+                "id": "joao-da-5-irmaos",
+                "values_by_column": {
+                  "1": 9
+                }
+              },
+              {
+                "id": "lais-leao",
+                "values_by_column": {
+                  "1": 396
+                }
+              },
+              {
+                "id": "leonidas-dias",
+                "values_by_column": {
+                  "1": 7
+                }
+              },
+              {
+                "id": "lorens-nogueira",
+                "values_by_column": {
+                  "1": 4
+                }
+              },
+              {
+                "id": "marcos-vieira",
+                "values_by_column": {
+                  "1": 300
+                }
+              },
+              {
+                "id": "matteus-henrique",
+                "values_by_column": {
+                  "1": 105
+                }
+              },
+              {
+                "id": "mauro-bobato",
+                "values_by_column": {
+                  "1": 12
+                }
+              },
+              {
+                "id": "meri-martins",
+                "values_by_column": {
+                  "1": 3
+                }
+              },
+              {
+                "id": "nori-seto",
+                "values_by_column": {
+                  "1": 94
+                }
+              },
+              {
+                "id": "olimpio-araujo-junior",
+                "values_by_column": {
+                  "1": 23
+                }
+              },
+              {
+                "id": "pier-petruzziello",
+                "values_by_column": {
+                  "1": 1
+                }
+              },
+              {
+                "id": "professor-euler",
+                "values_by_column": {
+                  "1": 5
+                }
+              },
+              {
+                "id": "professora-angela",
+                "values_by_column": {
+                  "1": 39
+                }
+              },
+              {
+                "id": "rafaela-lupion",
+                "values_by_column": {
+                  "1": 1
+                }
+              },
+              {
+                "id": "renan-ceschin",
+                "values_by_column": {
+                  "1": 15
+                }
+              },
+              {
+                "id": "rodrigo-marcial",
+                "values_by_column": {
+                  "1": 13
+                }
+              },
+              {
+                "id": "sargento-tania-guerreiro",
+                "values_by_column": {
+                  "1": 25
+                }
+              },
+              {
+                "id": "serginho-do-posto",
+                "values_by_column": {
+                  "1": 3
+                }
+              },
+              {
+                "id": "sidnei-toaldo",
+                "values_by_column": {
+                  "1": 1
+                }
+              },
+              {
+                "id": "tiago-zeglin",
+                "values_by_column": {
+                  "1": 11
+                }
+              },
+              {
+                "id": "vanda-de-assis",
+                "values_by_column": {
+                  "1": 170
+                }
+              }
+            ]
+          },
+          {
+            "path": "root.elements.content.content.entities.key.props.chartData.data[0]",
+            "orientation": "linhas",
+            "context": [
+              "Painel de Atividades Legislativas - 2026",
+              "CHART"
+            ],
+            "headers": [
+              [
+                "Vereador/Vereadora",
+                "JAN",
+                "FEV",
+                "MAR",
+                "ABR",
+                "MAIO",
+                "JUN",
+                "JUL",
+                "AGO",
+                "SET",
+                "OUT",
+                "NOV",
+                "DEZ",
+                "TOTAL"
+              ],
+              [
+                "Alexandre Leprevost",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "2",
+                null,
+                "2"
+              ]
+            ],
+            "name_column": 0,
+            "rows": [
+              {
+                "id": "amalia-tortato",
+                "values_by_column": {
+                  "6": 1,
+                  "13": 1
+                }
+              },
+              {
+                "id": "andressa-bianchessi",
+                "values_by_column": {
+                  "2": 8,
+                  "3": 1,
+                  "5": 1,
+                  "13": 10
+                }
+              },
+              {
+                "id": "angelo-vanhoni",
+                "values_by_column": {
+                  "3": 2,
+                  "4": 2,
+                  "6": 1,
+                  "7": 1,
+                  "13": 6
+                }
+              },
+              {
+                "id": "beto-moraes",
+                "values_by_column": {
+                  "8": 1,
+                  "13": 1
+                }
+              },
+              {
+                "id": "bruno-rossi",
+                "values_by_column": {
+                  "1": 1,
+                  "2": 1,
+                  "3": 2,
+                  "4": 1,
+                  "5": 2,
+                  "6": 1,
+                  "7": 4,
+                  "8": 1,
+                  "13": 13
+                }
+              },
+              {
+                "id": "bruno-secco",
+                "values_by_column": {
+                  "1": 1,
+                  "3": 2,
+                  "5": 2,
+                  "7": 1,
+                  "13": 6
+                }
+              },
+              {
+                "id": "camilla-gonda",
+                "values_by_column": {
+                  "3": 1,
+                  "7": 1,
+                  "13": 2
+                }
+              },
+              {
+                "id": "carlise-kwiatkowski",
+                "values_by_column": {
+                  "5": 4,
+                  "6": 1,
+                  "13": 5
+                }
+              },
+              {
+                "id": "delegada-tathiana-guzella",
+                "values_by_column": {
+                  "2": 2,
+                  "3": 8,
+                  "4": 6,
+                  "5": 10,
+                  "6": 1,
+                  "7": 2,
+                  "11": 2,
+                  "13": 31
+                }
+              },
+              {
+                "id": "eder-borges",
+                "values_by_column": {
+                  "1": 10,
+                  "2": 1,
+                  "3": 1,
+                  "4": 2,
+                  "5": 1,
+                  "6": 1,
+                  "7": 1,
+                  "8": 4,
+                  "11": 1,
+                  "13": 22
+                }
+              },
+              {
+                "id": "fernando-klinger",
+                "values_by_column": {
+                  "2": 1,
+                  "4": 2,
+                  "11": 2,
+                  "13": 5
+                }
+              },
+              {
+                "id": "giorgia-prates-mandata-preta",
+                "values_by_column": {
+                  "2": 2,
+                  "3": 2,
+                  "4": 3,
+                  "5": 1,
+                  "6": 22,
+                  "7": 7,
+                  "10": 2,
+                  "13": 39
+                }
+              },
+              {
+                "id": "guilherme-kilter",
+                "values_by_column": {
+                  "1": 1,
+                  "2": 1,
+                  "4": 2,
+                  "6": 1,
+                  "8": 1,
+                  "13": 6
+                }
+              },
+              {
+                "id": "indiara-barbosa",
+                "values_by_column": {
+                  "2": 1,
+                  "10": 1,
+                  "13": 2
+                }
+              },
+              {
+                "id": "jasson-goulart",
+                "values_by_column": {
+                  "4": 2,
+                  "5": 3,
+                  "6": 1,
+                  "8": 1,
+                  "13": 7
+                }
+              },
+              {
+                "id": "joao-bettega",
+                "values_by_column": {
+                  "4": 1,
+                  "11": 3,
+                  "13": 4
+                }
+              },
+              {
+                "id": "joao-da-5-irmaos",
+                "values_by_column": {
+                  "3": 2,
+                  "13": 2
+                }
+              },
+              {
+                "id": "lais-leao",
+                "values_by_column": {
+                  "3": 3,
+                  "4": 6,
+                  "5": 5,
+                  "9": 2,
+                  "11": 1,
+                  "13": 17
+                }
+              },
+              {
+                "id": "leonidas-dias",
+                "values_by_column": {
+                  "3": 4,
+                  "5": 1,
+                  "6": 2,
+                  "8": 2,
+                  "9": 5,
+                  "13": 14
+                }
+              },
+              {
+                "id": "lorens-nogueira",
+                "values_by_column": {
+                  "1": 2,
+                  "2": 4,
+                  "3": 3,
+                  "4": 1,
+                  "5": 2,
+                  "7": 2,
+                  "13": 14
+                }
+              },
+              {
+                "id": "marcos-vieira",
+                "values_by_column": {
+                  "1": 3,
+                  "2": 4,
+                  "3": 3,
+                  "4": 5,
+                  "5": 4,
+                  "6": 1,
+                  "7": 4,
+                  "8": 4,
+                  "13": 28
+                }
+              },
+              {
+                "id": "matteus-henrique",
+                "values_by_column": {
+                  "8": 3,
+                  "9": 3,
+                  "11": 3,
+                  "13": 9
+                }
+              },
+              {
+                "id": "mauro-bobato",
+                "values_by_column": {
+                  "9": 1,
+                  "10": 1,
+                  "11": 2,
+                  "13": 4
+                }
+              },
+              {
+                "id": "meri-martins",
+                "values_by_column": {
+                  "2": 4,
+                  "3": 4,
+                  "4": 2,
+                  "5": 1,
+                  "6": 3,
+                  "9": 2,
+                  "10": 1,
+                  "11": 1,
+                  "13": 18
+                }
+              },
+              {
+                "id": "nori-seto",
+                "values_by_column": {
+                  "1": 3,
+                  "2": 2,
+                  "3": 8,
+                  "4": 5,
+                  "5": 4,
+                  "6": 2,
+                  "7": 1,
+                  "8": 1,
+                  "9": 1,
+                  "13": 27
+                }
+              },
+              {
+                "id": "olimpio-araujo-junior",
+                "values_by_column": {
+                  "2": 4,
+                  "3": 3,
+                  "4": 1,
+                  "7": 1,
+                  "10": 1,
+                  "11": 1,
+                  "13": 11
+                }
+              },
+              {
+                "id": "pier-petruzziello",
+                "values_by_column": {
+                  "1": 1,
+                  "2": 6,
+                  "3": 3,
+                  "4": 4,
+                  "5": 2,
+                  "6": 2,
+                  "8": 2,
+                  "10": 1,
+                  "13": 21
+                }
+              },
+              {
+                "id": "professor-euler",
+                "values_by_column": {
+                  "4": 1,
+                  "5": 1,
+                  "6": 1,
+                  "7": 1,
+                  "8": 3,
+                  "11": 1,
+                  "13": 8
+                }
+              },
+              {
+                "id": "professora-angela",
+                "values_by_column": {
+                  "2": 5,
+                  "3": 2,
+                  "4": 1,
+                  "5": 2,
+                  "6": 1,
+                  "7": 1,
+                  "9": 2,
+                  "13": 14
+                }
+              },
+              {
+                "id": "rafaela-lupion",
+                "values_by_column": {
+                  "1": 1,
+                  "2": 1,
+                  "3": 3,
+                  "4": 3,
+                  "5": 1,
+                  "6": 2,
+                  "9": 1,
+                  "10": 1,
+                  "13": 13
+                }
+              },
+              {
+                "id": "renan-ceschin",
+                "values_by_column": {
+                  "1": 3,
+                  "3": 4,
+                  "4": 2,
+                  "5": 1,
+                  "6": 1,
+                  "8": 2,
+                  "10": 4,
+                  "13": 17
+                }
+              },
+              {
+                "id": "sargento-tania-guerreiro",
+                "values_by_column": {
+                  "2": 2,
+                  "3": 2,
+                  "4": 1,
+                  "6": 2,
+                  "8": 1,
+                  "13": 8
+                }
+              },
+              {
+                "id": "sidnei-toaldo",
+                "values_by_column": {
+                  "2": 2,
+                  "13": 2
+                }
+              },
+              {
+                "id": "tiago-zeglin",
+                "values_by_column": {
+                  "2": 3,
+                  "3": 1,
+                  "5": 4,
+                  "6": 2,
+                  "8": 1,
+                  "13": 11
+                }
+              },
+              {
+                "id": "tico-kuzma",
+                "values_by_column": {
+                  "1": 1,
+                  "2": 2,
+                  "3": 2,
+                  "6": 2,
+                  "7": 1,
+                  "10": 1,
+                  "11": 2,
+                  "13": 11
+                }
+              },
+              {
+                "id": "toninho-da-farmacia",
+                "values_by_column": {
+                  "1": 1,
+                  "2": 1,
+                  "3": 3,
+                  "4": 1,
+                  "13": 6
+                }
+              },
+              {
+                "id": "vanda-de-assis",
+                "values_by_column": {
+                  "2": 1,
+                  "3": 14,
+                  "4": 13,
+                  "5": 2,
+                  "6": 2,
+                  "8": 2,
+                  "10": 3,
+                  "11": 4,
+                  "13": 41
+                }
+              },
+              {
+                "id": "zezinho-sabara",
+                "values_by_column": {
+                  "1": 1,
+                  "9": 1,
+                  "13": 2
+                }
+              }
+            ]
+          },
+          {
+            "path": "root.elements.content.content.entities.key.props.chartData.data[0]",
+            "orientation": "linhas",
+            "context": [
+              "Painel de Atividades Legislativas - 2026",
+              "CHART"
+            ],
+            "headers": [
+              [
+                "Iniciativa",
+                "Requerimentos"
+              ],
+              [
+                "Comissão de Urbanismo, Obras Públicas e TI",
+                "2"
+              ],
+              [
+                "Alexandre Leprevost",
+                "16"
+              ]
+            ],
+            "name_column": 0,
+            "rows": [
+              {
+                "id": "amalia-tortato",
+                "values_by_column": {
+                  "1": 120
+                }
+              },
+              {
+                "id": "andressa-bianchessi",
+                "values_by_column": {
+                  "1": 88
+                }
+              },
+              {
+                "id": "angelo-vanhoni",
+                "values_by_column": {
+                  "1": 40
+                }
+              },
+              {
+                "id": "beto-moraes",
+                "values_by_column": {
+                  "1": 643
+                }
+              },
+              {
+                "id": "bruno-rossi",
+                "values_by_column": {
+                  "1": 403
+                }
+              },
+              {
+                "id": "bruno-secco",
+                "values_by_column": {
+                  "1": 6094
+                }
+              },
+              {
+                "id": "camilla-gonda",
+                "values_by_column": {
+                  "1": 1014
+                }
+              },
+              {
+                "id": "carlise-kwiatkowski",
+                "values_by_column": {
+                  "1": 83
+                }
+              },
+              {
+                "id": "dalton-borba",
+                "values_by_column": {
+                  "1": 1
+                }
+              },
+              {
+                "id": "delegada-tathiana-guzella",
+                "values_by_column": {
+                  "1": 1034
+                }
+              },
+              {
+                "id": "eder-borges",
+                "values_by_column": {
+                  "1": 3088
+                }
+              },
+              {
+                "id": "fernando-klinger",
+                "values_by_column": {
+                  "1": 86
+                }
+              },
+              {
+                "id": "giorgia-prates-mandata-preta",
+                "values_by_column": {
+                  "1": 42
+                }
+              },
+              {
+                "id": "guilherme-kilter",
+                "values_by_column": {
+                  "1": 1700
+                }
+              },
+              {
+                "id": "hernani",
+                "values_by_column": {
+                  "1": 1180
+                }
+              },
+              {
+                "id": "indiara-barbosa",
+                "values_by_column": {
+                  "1": 213
+                }
+              },
+              {
+                "id": "jasson-goulart",
+                "values_by_column": {
+                  "1": 595
+                }
+              },
+              {
+                "id": "joao-bettega",
+                "values_by_column": {
+                  "1": 849
+                }
+              },
+              {
+                "id": "joao-da-5-irmaos",
+                "values_by_column": {
+                  "1": 189
+                }
+              },
+              {
+                "id": "lais-leao",
+                "values_by_column": {
+                  "1": 893
+                }
+              },
+              {
+                "id": "leonidas-dias",
+                "values_by_column": {
+                  "1": 1814
+                }
+              },
+              {
+                "id": "lorens-nogueira",
+                "values_by_column": {
+                  "1": 7631
+                }
+              },
+              {
+                "id": "marcos-vieira",
+                "values_by_column": {
+                  "1": 2195
+                }
+              },
+              {
+                "id": "mauro-bobato",
+                "values_by_column": {
+                  "1": 220
+                }
+              },
+              {
+                "id": "meri-martins",
+                "values_by_column": {
+                  "1": 351
+                }
+              },
+              {
+                "id": "nori-seto",
+                "values_by_column": {
+                  "1": 542
+                }
+              },
+              {
+                "id": "olimpio-araujo-junior",
+                "values_by_column": {
+                  "1": 616
+                }
+              },
+              {
+                "id": "pier-petruzziello",
+                "values_by_column": {
+                  "1": 153
+                }
+              },
+              {
+                "id": "professor-euler",
+                "values_by_column": {
+                  "1": 35
+                }
+              },
+              {
+                "id": "professora-angela",
+                "values_by_column": {
+                  "1": 1
+                }
+              },
+              {
+                "id": "rafaela-lupion",
+                "values_by_column": {
+                  "1": 399
+                }
+              },
+              {
+                "id": "renan-ceschin",
+                "values_by_column": {
+                  "1": 604
+                }
+              },
+              {
+                "id": "rodrigo-marcial",
+                "values_by_column": {
+                  "1": 65
+                }
+              },
+              {
+                "id": "sargento-tania-guerreiro",
+                "values_by_column": {
+                  "1": 448
+                }
+              },
+              {
+                "id": "serginho-do-posto",
+                "values_by_column": {
+                  "1": 719
+                }
+              },
+              {
+                "id": "sidnei-toaldo",
+                "values_by_column": {
+                  "1": 195
+                }
+              },
+              {
+                "id": "tiago-zeglin",
+                "values_by_column": {
+                  "1": 233
+                }
+              },
+              {
+                "id": "tico-kuzma",
+                "values_by_column": {
+                  "1": 809
+                }
+              },
+              {
+                "id": "toninho-da-farmacia",
+                "values_by_column": {
+                  "1": 206
+                }
+              },
+              {
+                "id": "vanda-de-assis",
+                "values_by_column": {
+                  "1": 146
+                }
+              },
+              {
+                "id": "zezinho-sabara",
+                "values_by_column": {
+                  "1": 217
+                }
+              }
+            ]
+          },
+          {
+            "path": "root.elements.content.content.entities.key.props.chartData.data[0]",
+            "orientation": "linhas",
+            "context": [
+              "Painel de Atividades Legislativas - 2026",
+              "CHART"
+            ],
+            "headers": [
+              [
+                "Iniciativa",
+                "Requerimentos"
+              ],
+              [
+                "Comissão de Educação, Turismo, Cultura, Esporte e Lazer",
+                "1"
+              ],
+              [
+                "Comissão de Meio Ambiente, Desenvolvimento Sustentável e Assuntos Metropolitanos",
+                "1"
+              ],
+              [
+                "Comissão de Serviço Público",
+                "1"
+              ]
+            ],
+            "name_column": 0,
+            "rows": [
+              {
+                "id": "amalia-tortato",
+                "values_by_column": {
+                  "1": 6
+                }
+              },
+              {
+                "id": "andressa-bianchessi",
+                "values_by_column": {
+                  "1": 3
+                }
+              },
+              {
+                "id": "angelo-vanhoni",
+                "values_by_column": {
+                  "1": 3
+                }
+              },
+              {
+                "id": "beto-moraes",
+                "values_by_column": {
+                  "1": 9
+                }
+              },
+              {
+                "id": "bruno-rossi",
+                "values_by_column": {
+                  "1": 2
+                }
+              },
+              {
+                "id": "bruno-secco",
+                "values_by_column": {
+                  "1": 4
+                }
+              },
+              {
+                "id": "camilla-gonda",
+                "values_by_column": {
+                  "1": 76
+                }
+              },
+              {
+                "id": "carlise-kwiatkowski",
+                "values_by_column": {
+                  "1": 2
+                }
+              },
+              {
+                "id": "dalton-borba",
+                "values_by_column": {
+                  "1": 2
+                }
+              },
+              {
+                "id": "delegada-tathiana-guzella",
+                "values_by_column": {
+                  "1": 21
+                }
+              },
+              {
+                "id": "eder-borges",
+                "values_by_column": {
+                  "1": 18
+                }
+              },
+              {
+                "id": "fernando-klinger",
+                "values_by_column": {
+                  "1": 3
+                }
+              },
+              {
+                "id": "giorgia-prates-mandata-preta",
+                "values_by_column": {
+                  "1": 13
+                }
+              },
+              {
+                "id": "guilherme-kilter",
+                "values_by_column": {
+                  "1": 37
+                }
+              },
+              {
+                "id": "hernani",
+                "values_by_column": {
+                  "1": 2
+                }
+              },
+              {
+                "id": "indiara-barbosa",
+                "values_by_column": {
+                  "1": 34
+                }
+              },
+              {
+                "id": "jasson-goulart",
+                "values_by_column": {
+                  "1": 26
+                }
+              },
+              {
+                "id": "joao-bettega",
+                "values_by_column": {
+                  "1": 1
+                }
+              },
+              {
+                "id": "joao-da-5-irmaos",
+                "values_by_column": {
+                  "1": 10
+                }
+              },
+              {
+                "id": "lais-leao",
+                "values_by_column": {
+                  "1": 81
+                }
+              },
+              {
+                "id": "leonidas-dias",
+                "values_by_column": {
+                  "1": 36
+                }
+              },
+              {
+                "id": "lorens-nogueira",
+                "values_by_column": {
+                  "1": 1
+                }
+              },
+              {
+                "id": "marcos-vieira",
+                "values_by_column": {
+                  "1": 120
+                }
+              },
+              {
+                "id": "matteus-henrique",
+                "values_by_column": {
+                  "1": 3
+                }
+              },
+              {
+                "id": "mauro-bobato",
+                "values_by_column": {
+                  "1": 1
+                }
+              },
+              {
+                "id": "meri-martins",
+                "values_by_column": {
+                  "1": 11
+                }
+              },
+              {
+                "id": "nori-seto",
+                "values_by_column": {
+                  "1": 30
+                }
+              },
+              {
+                "id": "olimpio-araujo-junior",
+                "values_by_column": {
+                  "1": 9
+                }
+              },
+              {
+                "id": "pier-petruzziello",
+                "values_by_column": {
+                  "1": 21
+                }
+              },
+              {
+                "id": "professor-euler",
+                "values_by_column": {
+                  "1": 10
+                }
+              },
+              {
+                "id": "professora-angela",
+                "values_by_column": {
+                  "1": 6
+                }
+              },
+              {
+                "id": "rafaela-lupion",
+                "values_by_column": {
+                  "1": 4
+                }
+              },
+              {
+                "id": "renan-ceschin",
+                "values_by_column": {
+                  "1": 7
+                }
+              },
+              {
+                "id": "rodrigo-marcial",
+                "values_by_column": {
+                  "1": 1
+                }
+              },
+              {
+                "id": "sargento-tania-guerreiro",
+                "values_by_column": {
+                  "1": 1
+                }
+              },
+              {
+                "id": "serginho-do-posto",
+                "values_by_column": {
+                  "1": 1
+                }
+              },
+              {
+                "id": "sidnei-toaldo",
+                "values_by_column": {
+                  "1": 10
+                }
+              },
+              {
+                "id": "tiago-zeglin",
+                "values_by_column": {
+                  "1": 3
+                }
+              },
+              {
+                "id": "tico-kuzma",
+                "values_by_column": {
+                  "1": 4
+                }
+              },
+              {
+                "id": "toninho-da-farmacia",
+                "values_by_column": {
+                  "1": 1
+                }
+              },
+              {
+                "id": "vanda-de-assis",
+                "values_by_column": {
+                  "1": 37
+                }
+              }
+            ]
+          },
+          {
+            "path": "root.elements.content.content.entities.key.props.chartData.data[0]",
+            "orientation": "linhas",
+            "context": [
+              "Painel de Atividades Legislativas - 2026",
+              "CHART"
+            ],
+            "headers": [
+              [
+                "Iniciativa",
+                "Requerimentos"
+              ]
+            ],
+            "name_column": 0,
+            "rows": [
+              {
+                "id": "amalia-tortato",
+                "values_by_column": {
+                  "1": 7
+                }
+              },
+              {
+                "id": "angelo-vanhoni",
+                "values_by_column": {
+                  "1": 1
+                }
+              },
+              {
+                "id": "beto-moraes",
+                "values_by_column": {
+                  "1": 18
+                }
+              },
+              {
+                "id": "bruno-rossi",
+                "values_by_column": {
+                  "1": 3
+                }
+              },
+              {
+                "id": "bruno-secco",
+                "values_by_column": {
+                  "1": 2
+                }
+              },
+              {
+                "id": "camilla-gonda",
+                "values_by_column": {
+                  "1": 27
+                }
+              },
+              {
+                "id": "carlise-kwiatkowski",
+                "values_by_column": {
+                  "1": 1
+                }
+              },
+              {
+                "id": "delegada-tathiana-guzella",
+                "values_by_column": {
+                  "1": 14
+                }
+              },
+              {
+                "id": "eder-borges",
+                "values_by_column": {
+                  "1": 105
+                }
+              },
+              {
+                "id": "fernando-klinger",
+                "values_by_column": {
+                  "1": 3
+                }
+              },
+              {
+                "id": "giorgia-prates-mandata-preta",
+                "values_by_column": {
+                  "1": 6
+                }
+              },
+              {
+                "id": "guilherme-kilter",
+                "values_by_column": {
+                  "1": 63
+                }
+              },
+              {
+                "id": "hernani",
+                "values_by_column": {
+                  "1": 42
+                }
+              },
+              {
+                "id": "indiara-barbosa",
+                "values_by_column": {
+                  "1": 8
+                }
+              },
+              {
+                "id": "jasson-goulart",
+                "values_by_column": {
+                  "1": 51
+                }
+              },
+              {
+                "id": "joao-bettega",
+                "values_by_column": {
+                  "1": 36
+                }
+              },
+              {
+                "id": "joao-da-5-irmaos",
+                "values_by_column": {
+                  "1": 6
+                }
+              },
+              {
+                "id": "lais-leao",
+                "values_by_column": {
+                  "1": 66
+                }
+              },
+              {
+                "id": "leonidas-dias",
+                "values_by_column": {
+                  "1": 2
+                }
+              },
+              {
+                "id": "lorens-nogueira",
+                "values_by_column": {
+                  "1": 4
+                }
+              },
+              {
+                "id": "marcos-vieira",
+                "values_by_column": {
+                  "1": 13
+                }
+              },
+              {
+                "id": "mauro-bobato",
+                "values_by_column": {
+                  "1": 7
+                }
+              },
+              {
+                "id": "meri-martins",
+                "values_by_column": {
+                  "1": 4
+                }
+              },
+              {
+                "id": "nori-seto",
+                "values_by_column": {
+                  "1": 67
+                }
+              },
+              {
+                "id": "pier-petruzziello",
+                "values_by_column": {
+                  "1": 3
+                }
+              },
+              {
+                "id": "professor-euler",
+                "values_by_column": {
+                  "1": 3
+                }
+              },
+              {
+                "id": "professora-angela",
+                "values_by_column": {
+                  "1": 4
+                }
+              },
+              {
+                "id": "rafaela-lupion",
+                "values_by_column": {
+                  "1": 11
+                }
+              },
+              {
+                "id": "rodrigo-marcial",
+                "values_by_column": {
+                  "1": 3
+                }
+              },
+              {
+                "id": "sargento-tania-guerreiro",
+                "values_by_column": {
+                  "1": 9
+                }
+              },
+              {
+                "id": "serginho-do-posto",
+                "values_by_column": {
+                  "1": 2
+                }
+              },
+              {
+                "id": "sidnei-toaldo",
+                "values_by_column": {
+                  "1": 2
+                }
+              },
+              {
+                "id": "tico-kuzma",
+                "values_by_column": {
+                  "1": 3
+                }
+              },
+              {
+                "id": "toninho-da-farmacia",
+                "values_by_column": {
+                  "1": 15
+                }
+              },
+              {
+                "id": "vanda-de-assis",
+                "values_by_column": {
+                  "1": 13
+                }
+              }
+            ]
+          }
+        ],
+        "matched_chart_count": 5,
+        "matched_people": 42,
+        "public_context_labels": [
+          "Painel de Atividades Legislativas - 2026",
+          "Requerimentos a outros órgãos",
+          "Projetos por autor",
+          "Projetos apresentados",
+          "Requerimentos",
+          "Projetos por tipo",
+          "Projetos apresentados pelos vereadores - individual",
+          "Projetos apresentados pelos vereadores - coletivos",
+          "Requerimentos à Prefeitura",
+          "Painel de requerimentos",
+          "» Com informações do período entre 01/01/2026 e 30/11/2026",
+          "informação à Prefeitura",
+          "Pedidos de informação à Prefeitura"
+        ],
+        "structure_counts": {
+          "objects": 2375,
+          "arrays": 622
+        }
+      }
+    ],
+    "matched_charts": 5,
+    "state": "inspecionado"
+  }
+}

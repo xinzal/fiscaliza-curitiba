@@ -1,3 +1,7 @@
+# 0.13 — atualização integrada
+- Workflow diário com Ubuntu 24.04, diagnóstico Infogram/TCE, atualização validada de projetos, tentativa de coleta financeira, reconstrução e publicação condicional.
+- Requerimentos e registros anteriores preservados; dados financeiros ainda dependem de validação real.
+
 # 0.5 — 07/12/2026
 - Mantido design 0.4 e cadastro anterior.
 - Totais financeiros da Câmara 2025 e indicadores consolidados 2025/2026-S1.
@@ -37,3 +41,10 @@ Subsídios legais de 2026 confirmados no Ato da Mesa nº 1/2026 (R$ 21.398,56; p
 - Fonte Betha adicional, diagnóstico do TCE e Power BI, relatório por execução.
 - Validação estrutural de agregados parciais, preservação dos dados anteriores, commit apenas se houver campos novos, modo diagnóstico.
 - Nenhum novo pagamento ou total real foi obtido nesta execução local (rede indisponível). A coleta ao vivo é pendente.
+
+## 0.14
+- Importador de pagamentos de diárias TCE, com checagens de identidade, órgão, período, referência e valor efetivamente pago.
+- Consulta de exercício na folha EloWeb e tentativa de leitura dos dados públicos filtrados.
+- Validação automatizada de requerimentos e aprovações com identificação inequívoca do gráfico.
+- Relatório de cobertura por indicador integrado ao workflow principal.
+- Sem novos valores financeiros reais confirmados. Mantidas as limitações de cobertura e do IDP.

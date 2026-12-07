@@ -171,6 +171,82 @@ def chart_evidence(obj, roster):
     walk(obj)
     return {'charts_with_roster':out,'matched_chart_count':len(out),'matched_people':len({r['id'] for c in out for r in c['rows']}),'public_context_labels':titles,'structure_counts':dict(stats)}
 
+# Extração diagnóstica de arquivos oficiais de download, sem publicar dados brutos.
+import tempfile, urllib.request, time
+
+def tce_schema_and_candidates(path, roster):
+    """Lê cabeçalhos e projeta apenas datas/valores/referências numéricas de vereadores
+    identificados por nome exato e órgão explícito. Não exporta documentos, CPF ou HTML."""
+    if not zipfile.is_zipfile(path): return {'state':'arquivo nao ZIP'}
+    result=[]
+    with zipfile.ZipFile(path) as z:
+        infos=[i for i in z.infolist() if not i.is_dir()]
+        if len(infos)>100 or sum(i.file_size for i in infos)>350_000_000:return {'state':'limite de seguranca de descompactacao','entries':len(infos)}
+        for i in infos:
+            suffix=Path(i.filename).suffix.lower(); e={'extension':suffix,'bytes':i.file_size};result.append(e)
+            if suffix not in ('.csv','.txt','.tsv') or i.file_size>200_000_000:continue
+            with z.open(i) as raw: sample=raw.read(65536)
+            try: sample.decode('utf-8-sig'); enc='utf-8-sig'
+            except UnicodeDecodeError:enc='cp1252'
+            text=sample.decode(enc,errors='replace')
+            try: dialect=csv.Sniffer().sniff('\n'.join(text.splitlines()[:12]),delimiters=';,\t|')
+            except csv.Error: e['state']='delimitador nao reconhecido';continue
+            with z.open(i) as raw:
+                rd=csv.reader(io.TextIOWrapper(raw,encoding=enc,errors='replace',newline=''),dialect)
+                head=next(rd,[]); nh=[norm(x) for x in head]
+                if not head or len(head)>200 or not all(re.fullmatch(r'[\wÀ-ÿ ._()/\-]{1,100}',s.strip()) and not re.search(r'\d{4,}',s) for s in head):e['state']='cabecalho nao reconhecido';continue
+                e['columns']=[clean(h) for h in head]
+                # Só valores numéricos monetários, datas e referências de empenho. Não guardar texto de terceiros.
+                indexes=[j for j,h in enumerate(nh) if re.search(r'valor|\bvl\b|^vl|data|^dt|empenho|exercicio|^ano$',h) and not re.search(r'cpf|cnpj|documento|endereco|telefone|conta|banco|agencia|nascimento',h)]
+                selected=[]; seen=0; total=0; name_hits=0; deadline=time.monotonic()+45
+                for row in rd:
+                    total+=1
+                    if time.monotonic()>deadline or total>2_000_000:e['scan_partial']=True;break
+                    if len(row)!=len(head):continue
+                    nr=[norm(x) for x in row]; matches={roster[x] for x in nr if x in roster}
+                    if len(matches)!=1:continue
+                    name_hits+=1
+                    if 'camara municipal de curitiba' not in nr and 'camara municipal curitiba' not in nr:continue
+                    seen+=1
+                    if len(selected)>=5000:continue
+                    values={head[j]:row[j].strip() for j in indexes if re.fullmatch(r'[R$\d,. /:\-]{1,35}',row[j].strip()) and not re.fullmatch(r'\d{11,}',row[j].strip())}
+                    if values:selected.append({'id':next(iter(matches)), 'orgao':'Câmara Municipal de Curitiba','values':values})
+                e.update({'scanned_rows':total,'roster_matches':name_hits,'chamber_matches':seen,'candidate_rows':selected,'candidate_truncated':seen>5000})
+    return {'state':'inspecionado','members':result}
+
+class TceRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self,req,fp,code,msg,headers,newurl):
+        p=urlsplit(newurl)
+        if p.scheme!='https' or p.hostname!='pit.tce.pr.gov.br':raise ValueError('redirecionamento fora da fonte')
+        return super().redirect_request(req,fp,code,msg,headers,newurl)
+
+def download_public_tce(url,roster,base=None):
+    p=urlsplit(url)
+    if p.scheme!='https' or p.hostname!='pit.tce.pr.gov.br' or not re.fullmatch(r'/Arquivos/(2025|2026)/\1_410690_(Diarias|Despesa|Relacionamentos)\.zip',p.path):return {'state':'link nao validado'}
+    limit=120_000_000; deadline=time.monotonic()+90
+    try:
+        opener=urllib.request.build_opener(TceRedirect())
+        with tempfile.TemporaryDirectory() as temp:
+            dst=Path(temp)/'export.zip'
+            with opener.open(urllib.request.Request(url,headers={'User-Agent':'FiscalizaCuritiba/0.12 (consulta de arquivo publico)'}),timeout=25) as response, dst.open('wb') as f:
+                if int(response.headers.get('Content-Length') or 0)>limit:return {'state':'arquivo acima do limite'}
+                n=0
+                while True:
+                    if time.monotonic()>deadline:return {'state':'tempo limite de download'}
+                    b=response.read(65536)
+                    if not b:break
+                    n+=len(b)
+                    if n>limit:return {'state':'arquivo acima do limite'}
+                    f.write(b)
+            result={'bytes':n,**tce_schema_and_candidates(dst,roster)}
+            m=re.fullmatch(r'/Arquivos/(2025|2026)/\1_410690_(Diarias|Despesa)\.zip',p.path)
+            if base and m and result.get('state')=='inspecionado':
+                from tce_finance import archive_payments
+                try:result['validated_payments']=archive_payments(dst,int(m[1]),m[2],base)
+                except (ValueError,UnicodeError,csv.Error,zipfile.BadZipFile) as e:result['payment_error']=type(e).__name__
+            return result
+    except Exception as e:return {'state':'erro de download','error_type':type(e).__name__}
+
 Path("reports").mkdir(parents=True, exist_ok=True)
 print("DIAGNOSTICO_INICIADO", flush=True)
 report={}
@@ -229,6 +305,18 @@ with sync_playwright() as p:
                                     finally: dl.delete()
                                 except Exception as e: r['download_status']=type(e).__name__
                     else: r['search_status']='botao pesquisar nao identificado unicamente'
+            if name=='tce_download' and r.get('selected_curitiba'):
+                try:
+                    if select_exact(page,'2026'):
+                        loc=page.get_by_text(re.compile(r'^\s*Pesquisar\s*$',re.I),exact=True)
+                        visible=[loc.nth(i) for i in range(loc.count()) if loc.nth(i).is_visible()]
+                        if len(visible)==1:
+                            visible[0].click(timeout=6000);page.wait_for_timeout(6500)
+                            if not blocked(page):
+                                paths=page.locator('a').evaluate_all("els => els.map(e=>{try{return new URL(e.href).pathname}catch{return ''}})")
+                                for path in paths:
+                                    if re.fullmatch(r'/Arquivos/2026/2026_410690_(Diarias|Despesa|Relacionamentos)\.zip',path):r.setdefault('result_links',[]).append({'text':'Arquivo público 2026','path':path})
+                except Exception as e:r['search_2026_status']=type(e).__name__
             if name.startswith('painel'):
                 r['frames']=[]
                 r['legislative_evidence']=[]
@@ -253,6 +341,13 @@ with sync_playwright() as p:
             page.close()
             print(name, r.get('state'), 'matched_charts=',r.get('matched_charts',0),flush=True)
     browser.close()
+# Links públicos já observados no relatório #4; a busca atual deve confirmar cada um.
+found=report.get('tce_download',{}); found['direct_downloads']={}
+for link in found.get('result_links',[]):
+    path=link.get('path','')
+    if re.fullmatch(r'/Arquivos/(2025|2026)/\1_410690_(Diarias|Despesa|Relacionamentos)\.zip',path):
+        print('TCE: baixando exportacao publica',path,flush=True)
+        found['direct_downloads'][path]=download_public_tce('https://pit.tce.pr.gov.br'+path,roster,base)
 Path('reports/diagnostico.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
 assert set(report) == set(sources), "Diagnostico incompleto"
 print("EXTRACAO_LEGISLATIVA_CONCLUIDA: " + str(sum(r.get("matched_charts",0) for r in report.values())) + " matrizes reconhecidas", flush=True)

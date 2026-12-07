@@ -1,5 +1,5 @@
 {
-  "version": "0.11",
+  "version": "0.13",
   "roster_checked": "2026-12-07",
   "period": "2025",
   "people": [
@@ -837,12 +837,12 @@
     "activity2025": {
       "title": "Painel legislativo de 2025",
       "url": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
-      "description": "Consulta individual no painel oficial; exportação integral não confirmada."
+      "description": "Contagens individuais extraídas do painel oficial; categorias identificadas por cruzamento com balanço anual."
     },
     "activity2026": {
       "title": "Painel legislativo de 2026",
       "url": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
-      "description": "Consulta individual no painel oficial; exportação integral não confirmada."
+      "description": "Painel de janeiro a novembro de 2026, conforme extração de 07/12/2026; tabela mensal de projetos."
     },
     "diarias_auditadas": {
       "title": "Controladoria: relatório anual de atividades 2025",
@@ -985,8 +985,8 @@
       "note": "Verificação documental em 07/12/2026; não equivale a coleta automática."
     },
     "activity": {
-      "state": "painel interativo; exportação não confirmada",
-      "note": "Verificação documental em 07/12/2026; não equivale a coleta automática."
+      "state": "extração parcial validada",
+      "note": "07/12/2026: tabelas individuais de 2025 e projetos jan–nov/2026; nomes ausentes não tratados como zero."
     },
     "finance": {
       "state": "consulta documental",
@@ -1047,7 +1047,8 @@
   },
   "coverage": {
     "evidencias": "Amostra documental, não inventário completo; votos não registrados não são inferidos.",
-    "diarias_auditadas": "25 processos de vereadores no relatório anual de 2025, universo documental completo; não representa valor monetário, quantidade de diárias ou viagens sem diárias. No primeiro semestre de 2026: cinco processos de três vereadores no Anexo II, universo documental completo."
+    "diarias_auditadas": "25 processos de vereadores no relatório anual de 2025, universo documental completo; não representa valor monetário, quantidade de diárias ou viagens sem diárias. No primeiro semestre de 2026: cinco processos de três vereadores no Anexo II, universo documental completo.",
+    "painel_legislativo": "Contagens oficiais do painel, não amostra de notícias; cobertura do cadastro parcial e coautorias conforme categoria. Não calcular ranking geral."
   },
   "records": [],
   "frequencia_documental": [
@@ -6390,6 +6391,12 @@
       "criterio": "Lei 16.449/2024, art. 1º. Valor bruto mensal legal, não pagamento individual."
     },
     "2026-S1": {
+      "vereador": 21398.56,
+      "presidente": 25086.36,
+      "fonte": "https://mid-transparencia.curitiba.pr.gov.br/contratos/licitacoes/2025/CMC_2025_PE_12_225089_68335.pdf#page=3",
+      "criterio": "Ato da Mesa nº 1, de 09/01/2026, arts. 3º e 4º, publicado no Diário Oficial de 12/01/2026, p. 27. Valores brutos mensais a partir de 01/01/2026; não pagamento individual."
+    },
+    "2026-JAN-NOV": {
       "vereador": 21398.56,
       "presidente": 25086.36,
       "fonte": "https://mid-transparencia.curitiba.pr.gov.br/contratos/licitacoes/2025/CMC_2025_PE_12_225089_68335.pdf#page=3",

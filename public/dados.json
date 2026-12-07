@@ -1,5 +1,5 @@
 {
-  "version": "0.11",
+  "version": "0.13",
   "roster_checked": "2026-12-07",
   "period": "2025",
   "people": [
@@ -837,12 +837,12 @@
     "activity2025": {
       "title": "Painel legislativo de 2025",
       "url": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
-      "description": "Consulta individual no painel oficial; exportação integral não confirmada."
+      "description": "Contagens individuais extraídas do painel oficial; categorias identificadas por cruzamento com balanço anual."
     },
     "activity2026": {
       "title": "Painel legislativo de 2026",
       "url": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
-      "description": "Consulta individual no painel oficial; exportação integral não confirmada."
+      "description": "Painel de janeiro a novembro de 2026, conforme extração de 07/12/2026; tabela mensal de projetos."
     },
     "diarias_auditadas": {
       "title": "Controladoria: relatório anual de atividades 2025",
@@ -985,8 +985,8 @@
       "note": "Verificação documental em 07/12/2026; não equivale a coleta automática."
     },
     "activity": {
-      "state": "painel interativo; exportação não confirmada",
-      "note": "Verificação documental em 07/12/2026; não equivale a coleta automática."
+      "state": "extração parcial validada",
+      "note": "07/12/2026: tabelas individuais de 2025 e projetos jan–nov/2026; nomes ausentes não tratados como zero."
     },
     "finance": {
       "state": "consulta documental",
@@ -1047,7 +1047,8 @@
   },
   "coverage": {
     "evidencias": "Amostra documental, não inventário completo; votos não registrados não são inferidos.",
-    "diarias_auditadas": "25 processos de vereadores no relatório anual de 2025, universo documental completo; não representa valor monetário, quantidade de diárias ou viagens sem diárias. No primeiro semestre de 2026: cinco processos de três vereadores no Anexo II, universo documental completo."
+    "diarias_auditadas": "25 processos de vereadores no relatório anual de 2025, universo documental completo; não representa valor monetário, quantidade de diárias ou viagens sem diárias. No primeiro semestre de 2026: cinco processos de três vereadores no Anexo II, universo documental completo.",
+    "painel_legislativo": "Contagens oficiais do painel, não amostra de notícias; cobertura do cadastro parcial e coautorias conforme categoria. Não calcular ranking geral."
   },
   "records": [
     {
@@ -1942,40 +1943,10 @@
     },
     {
       "id": "angelo-vanhoni",
-      "field": "information",
-      "period": "2025",
-      "value": 2,
-      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/notas-da-cmc-13-destaques-29-de-outubro-camara-curitiba",
-      "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
-      "collected": "2026-12-07",
-      "coverage": "parcial"
-    },
-    {
-      "id": "angelo-vanhoni",
-      "field": "projects",
-      "period": "2025",
-      "value": 3,
-      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/programa-curitiba-cinema-tem-voto-contrario-da-comissao-de-educacao",
-      "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
-      "collected": "2026-12-07",
-      "coverage": "parcial"
-    },
-    {
-      "id": "angelo-vanhoni",
       "field": "projects",
       "period": "2026-S1",
       "value": 3,
       "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/vereadores-registram-50-pedidos-de-informacao-na-ultima-semana-de-janeiro",
-      "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
-      "collected": "2026-12-07",
-      "coverage": "parcial"
-    },
-    {
-      "id": "beto-moraes",
-      "field": "information",
-      "period": "2025",
-      "value": 1,
-      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/notas-da-cmc-20-temas-em-alta-na-camara-de-curitiba-neste-13-de-outubro",
       "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
       "collected": "2026-12-07",
       "coverage": "parcial"
@@ -1991,41 +1962,11 @@
       "coverage": "parcial"
     },
     {
-      "id": "bruno-secco",
-      "field": "projects",
-      "period": "2025",
-      "value": 1,
-      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/curitiba-ccj-acata-abordagem-de-dependentes-quimicos-com-presenca-de-medicos",
-      "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
-      "collected": "2026-12-07",
-      "coverage": "parcial"
-    },
-    {
-      "id": "camilla-gonda",
-      "field": "information",
-      "period": "2025",
-      "value": 5,
-      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/notas-da-cmc-13-destaques-29-de-outubro-camara-curitiba",
-      "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
-      "collected": "2026-12-07",
-      "coverage": "parcial"
-    },
-    {
       "id": "camilla-gonda",
       "field": "information",
       "period": "2026-S1",
       "value": 1,
       "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/notas-da-cmc-14-informes-da-camara-de-curitiba-neste-6-de-maio",
-      "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
-      "collected": "2026-12-07",
-      "coverage": "parcial"
-    },
-    {
-      "id": "camilla-gonda",
-      "field": "projects",
-      "period": "2025",
-      "value": 2,
-      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/concursos-publicos-ccj-admite-proposta-para-ampliar-acessibilidade-para-pcds",
       "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
       "collected": "2026-12-07",
       "coverage": "parcial"
@@ -2037,16 +1978,6 @@
       "value": 1,
       "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/homenagens-a-michelle-bolsonaro-e-max-conradt-junior-confirmadas",
       "criterion": "Mínimo documental de projetos com aprovação final ou transformação em lei confirmada no período. Não é total.",
-      "collected": "2026-12-07",
-      "coverage": "parcial"
-    },
-    {
-      "id": "carlise-kwiatkowski",
-      "field": "projects",
-      "period": "2025",
-      "value": 1,
-      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/homenagens-a-michelle-bolsonaro-e-max-conradt-junior-confirmadas",
-      "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
       "collected": "2026-12-07",
       "coverage": "parcial"
     },
@@ -2062,26 +1993,6 @@
     },
     {
       "id": "delegada-tathiana-guzella",
-      "field": "information",
-      "period": "2025",
-      "value": 1,
-      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/notas-da-cmc-13-destaques-29-de-outubro-camara-curitiba",
-      "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
-      "collected": "2026-12-07",
-      "coverage": "parcial"
-    },
-    {
-      "id": "delegada-tathiana-guzella",
-      "field": "projects",
-      "period": "2025",
-      "value": 4,
-      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/notas-da-cmc-10-assuntos-levantados-na-camara-de-curitiba-neste-3-de-setembro",
-      "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
-      "collected": "2026-12-07",
-      "coverage": "parcial"
-    },
-    {
-      "id": "delegada-tathiana-guzella",
       "field": "projects",
       "period": "2026-S1",
       "value": 2,
@@ -2101,40 +2012,10 @@
       "coverage": "parcial"
     },
     {
-      "id": "eder-borges",
-      "field": "projects",
-      "period": "2025",
-      "value": 1,
-      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/bertrand-de-orleans-braganca-sera-cidadao-honorario-de-curitiba",
-      "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
-      "collected": "2026-12-07",
-      "coverage": "parcial"
-    },
-    {
-      "id": "fernando-klinger",
-      "field": "projects",
-      "period": "2025",
-      "value": 1,
-      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/ccj-da-camara-de-curitiba-aprova-iniciativa-para-criar-o-polo-gastronomico-do-boqueirao",
-      "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
-      "collected": "2026-12-07",
-      "coverage": "parcial"
-    },
-    {
       "id": "fernando-klinger",
       "field": "projects",
       "period": "2026-S1",
       "value": 1,
-      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/curitiba-ccj-acata-abordagem-de-dependentes-quimicos-com-presenca-de-medicos",
-      "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
-      "collected": "2026-12-07",
-      "coverage": "parcial"
-    },
-    {
-      "id": "giorgia-prates-mandata-preta",
-      "field": "projects",
-      "period": "2025",
-      "value": 2,
       "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/curitiba-ccj-acata-abordagem-de-dependentes-quimicos-com-presenca-de-medicos",
       "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
       "collected": "2026-12-07",
@@ -2153,28 +2034,8 @@
     {
       "id": "guilherme-kilter",
       "field": "projects",
-      "period": "2025",
-      "value": 2,
-      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/notas-da-cmc-10-assuntos-levantados-na-camara-de-curitiba-neste-3-de-setembro",
-      "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
-      "collected": "2026-12-07",
-      "coverage": "parcial"
-    },
-    {
-      "id": "guilherme-kilter",
-      "field": "projects",
       "period": "2026-S1",
       "value": 2,
-      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/curitiba-ccj-acata-abordagem-de-dependentes-quimicos-com-presenca-de-medicos",
-      "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
-      "collected": "2026-12-07",
-      "coverage": "parcial"
-    },
-    {
-      "id": "indiara-barbosa",
-      "field": "projects",
-      "period": "2025",
-      "value": 1,
       "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/curitiba-ccj-acata-abordagem-de-dependentes-quimicos-com-presenca-de-medicos",
       "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
       "collected": "2026-12-07",
@@ -2186,36 +2047,6 @@
       "period": "2026-S1",
       "value": 1,
       "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/curitiba-ccj-acata-abordagem-de-dependentes-quimicos-com-presenca-de-medicos",
-      "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
-      "collected": "2026-12-07",
-      "coverage": "parcial"
-    },
-    {
-      "id": "jasson-goulart",
-      "field": "projects",
-      "period": "2025",
-      "value": 1,
-      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/curitiba-ccj-acata-abordagem-de-dependentes-quimicos-com-presenca-de-medicos",
-      "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
-      "collected": "2026-12-07",
-      "coverage": "parcial"
-    },
-    {
-      "id": "joao-bettega",
-      "field": "projects",
-      "period": "2025",
-      "value": 1,
-      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/concursos-publicos-ccj-admite-proposta-para-ampliar-acessibilidade-para-pcds",
-      "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
-      "collected": "2026-12-07",
-      "coverage": "parcial"
-    },
-    {
-      "id": "lais-leao",
-      "field": "information",
-      "period": "2025",
-      "value": 1,
-      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/notas-da-cmc-13-destaques-29-de-outubro-camara-curitiba",
       "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
       "collected": "2026-12-07",
       "coverage": "parcial"
@@ -2226,16 +2057,6 @@
       "period": "2026-S1",
       "value": 1,
       "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/notas-da-cmc-14-informes-da-camara-de-curitiba-neste-6-de-maio",
-      "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
-      "collected": "2026-12-07",
-      "coverage": "parcial"
-    },
-    {
-      "id": "lais-leao",
-      "field": "projects",
-      "period": "2025",
-      "value": 1,
-      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/notas-da-cmc-18-assuntos-em-pauta-na-camara-de-curitiba-durante-recesso",
       "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
       "collected": "2026-12-07",
       "coverage": "parcial"
@@ -2261,31 +2082,11 @@
       "coverage": "parcial"
     },
     {
-      "id": "lorens-nogueira",
-      "field": "projects",
-      "period": "2025",
-      "value": 1,
-      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/numero-de-projetos-de-lei-triplicou-em-2025-na-camara-de-curitiba",
-      "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
-      "collected": "2026-12-07",
-      "coverage": "parcial"
-    },
-    {
       "id": "marcos-vieira",
       "field": "information",
       "period": "2026-S1",
       "value": 1,
       "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/notas-da-cmc-14-informes-da-camara-de-curitiba-neste-6-de-maio",
-      "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
-      "collected": "2026-12-07",
-      "coverage": "parcial"
-    },
-    {
-      "id": "marcos-vieira",
-      "field": "projects",
-      "period": "2025",
-      "value": 2,
-      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/ccj-bloco-da-meia-entrada-fomento-ao-artesanato-e-dia-da-cultura-nordestina",
       "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
       "collected": "2026-12-07",
       "coverage": "parcial"
@@ -2303,16 +2104,6 @@
     {
       "id": "meri-martins",
       "field": "projects",
-      "period": "2025",
-      "value": 1,
-      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/concursos-publicos-ccj-admite-proposta-para-ampliar-acessibilidade-para-pcds",
-      "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
-      "collected": "2026-12-07",
-      "coverage": "parcial"
-    },
-    {
-      "id": "meri-martins",
-      "field": "projects",
       "period": "2026-S1",
       "value": 1,
       "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/concursos-publicos-ccj-admite-proposta-para-ampliar-acessibilidade-para-pcds",
@@ -2326,16 +2117,6 @@
       "period": "2026-S1",
       "value": 1,
       "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/notas-da-cmc-14-informes-da-camara-de-curitiba-neste-6-de-maio",
-      "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
-      "collected": "2026-12-07",
-      "coverage": "parcial"
-    },
-    {
-      "id": "nori-seto",
-      "field": "projects",
-      "period": "2025",
-      "value": 1,
-      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/concursos-publicos-ccj-admite-proposta-para-ampliar-acessibilidade-para-pcds",
       "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
       "collected": "2026-12-07",
       "coverage": "parcial"
@@ -2373,16 +2154,6 @@
     {
       "id": "professora-angela",
       "field": "projects",
-      "period": "2025",
-      "value": 1,
-      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/concursos-publicos-ccj-admite-proposta-para-ampliar-acessibilidade-para-pcds",
-      "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
-      "collected": "2026-12-07",
-      "coverage": "parcial"
-    },
-    {
-      "id": "professora-angela",
-      "field": "projects",
       "period": "2026-S1",
       "value": 1,
       "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/curitiba-ccj-acata-abordagem-de-dependentes-quimicos-com-presenca-de-medicos",
@@ -2397,16 +2168,6 @@
       "value": 1,
       "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/numero-de-projetos-de-lei-triplicou-em-2025-na-camara-de-curitiba",
       "criterion": "Mínimo documental de projetos com aprovação final ou transformação em lei confirmada no período. Não é total.",
-      "collected": "2026-12-07",
-      "coverage": "parcial"
-    },
-    {
-      "id": "renan-ceschin",
-      "field": "projects",
-      "period": "2025",
-      "value": 1,
-      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/numero-de-projetos-de-lei-triplicou-em-2025-na-camara-de-curitiba",
-      "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
       "collected": "2026-12-07",
       "coverage": "parcial"
     },
@@ -2441,32 +2202,12 @@
       "coverage": "parcial"
     },
     {
-      "id": "sidnei-toaldo",
-      "field": "projects",
-      "period": "2025",
-      "value": 1,
-      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/ccj-da-camara-de-curitiba-aprova-iniciativa-para-criar-o-polo-gastronomico-do-boqueirao",
-      "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
-      "collected": "2026-12-07",
-      "coverage": "parcial"
-    },
-    {
       "id": "tiago-zeglin",
       "field": "approved",
       "period": "2025",
       "value": 1,
       "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/camara-de-curitiba-aprova-quatro-titulos-de-utilidade-publica",
       "criterion": "Mínimo documental de projetos com aprovação final ou transformação em lei confirmada no período. Não é total.",
-      "collected": "2026-12-07",
-      "coverage": "parcial"
-    },
-    {
-      "id": "tiago-zeglin",
-      "field": "projects",
-      "period": "2025",
-      "value": 1,
-      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/camara-de-curitiba-aprova-quatro-titulos-de-utilidade-publica",
-      "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
       "collected": "2026-12-07",
       "coverage": "parcial"
     },
@@ -2481,12 +2222,322 @@
       "coverage": "parcial"
     },
     {
-      "id": "tico-kuzma",
+      "id": "vanda-de-assis",
       "field": "projects",
-      "period": "2025",
-      "value": 2,
-      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/ccj-da-camara-de-curitiba-aprova-iniciativa-para-criar-o-polo-gastronomico-do-boqueirao",
+      "period": "2026-S1",
+      "value": 3,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/concursos-publicos-ccj-admite-proposta-para-ampliar-acessibilidade-para-pcds",
       "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "andressa-bianchessi",
+      "field": "information",
+      "period": "2025",
+      "value": 6,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "angelo-vanhoni",
+      "field": "information",
+      "period": "2025",
+      "value": 21,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "beto-moraes",
+      "field": "information",
+      "period": "2025",
+      "value": 7,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "bruno-rossi",
+      "field": "information",
+      "period": "2025",
+      "value": 50,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "bruno-secco",
+      "field": "information",
+      "period": "2025",
+      "value": 15,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "camilla-gonda",
+      "field": "information",
+      "period": "2025",
+      "value": 430,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "carlise-kwiatkowski",
+      "field": "information",
+      "period": "2025",
+      "value": 169,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "delegada-tathiana-guzella",
+      "field": "information",
+      "period": "2025",
+      "value": 64,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "eder-borges",
+      "field": "information",
+      "period": "2025",
+      "value": 44,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "giorgia-prates-mandata-preta",
+      "field": "information",
+      "period": "2025",
+      "value": 98,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "guilherme-kilter",
+      "field": "information",
+      "period": "2025",
+      "value": 37,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "indiara-barbosa",
+      "field": "information",
+      "period": "2025",
+      "value": 35,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "jasson-goulart",
+      "field": "information",
+      "period": "2025",
+      "value": 59,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "joao-bettega",
+      "field": "information",
+      "period": "2025",
+      "value": 140,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "joao-da-5-irmaos",
+      "field": "information",
+      "period": "2025",
+      "value": 47,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "lais-leao",
+      "field": "information",
+      "period": "2025",
+      "value": 349,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "leonidas-dias",
+      "field": "information",
+      "period": "2025",
+      "value": 3,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "lorens-nogueira",
+      "field": "information",
+      "period": "2025",
+      "value": 14,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "marcos-vieira",
+      "field": "information",
+      "period": "2025",
+      "value": 237,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "meri-martins",
+      "field": "information",
+      "period": "2025",
+      "value": 9,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "nori-seto",
+      "field": "information",
+      "period": "2025",
+      "value": 93,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "olimpio-araujo-junior",
+      "field": "information",
+      "period": "2025",
+      "value": 4,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "pier-petruzziello",
+      "field": "information",
+      "period": "2025",
+      "value": 3,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "professora-angela",
+      "field": "information",
+      "period": "2025",
+      "value": 22,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "rafaela-lupion",
+      "field": "information",
+      "period": "2025",
+      "value": 1,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "renan-ceschin",
+      "field": "information",
+      "period": "2025",
+      "value": 3,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "rodrigo-marcial",
+      "field": "information",
+      "period": "2025",
+      "value": 34,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "sargento-tania-guerreiro",
+      "field": "information",
+      "period": "2025",
+      "value": 11,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "sidnei-toaldo",
+      "field": "information",
+      "period": "2025",
+      "value": 3,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "tiago-zeglin",
+      "field": "information",
+      "period": "2025",
+      "value": 6,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "tico-kuzma",
+      "field": "information",
+      "period": "2025",
+      "value": 1,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
       "collected": "2026-12-07",
       "coverage": "parcial"
     },
@@ -2494,9 +2545,359 @@
       "id": "vanda-de-assis",
       "field": "information",
       "period": "2025",
+      "value": 425,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, contagem de pedidos de informação à Prefeitura, gráfico identificado pelo conjunto de categorias e comparação com balanço anual (2.695). Cobertura parcial dos nomes reconhecidos.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "andressa-bianchessi",
+      "field": "projects",
+      "period": "2025",
+      "value": 15,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "angelo-vanhoni",
+      "field": "projects",
+      "period": "2025",
       "value": 6,
-      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/notas-da-cmc-10-assuntos-levantados-na-camara-de-curitiba-neste-3-de-setembro",
-      "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "beto-moraes",
+      "field": "projects",
+      "period": "2025",
+      "value": 4,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "bruno-rossi",
+      "field": "projects",
+      "period": "2025",
+      "value": 18,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "bruno-secco",
+      "field": "projects",
+      "period": "2025",
+      "value": 19,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "camilla-gonda",
+      "field": "projects",
+      "period": "2025",
+      "value": 41,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "carlise-kwiatkowski",
+      "field": "projects",
+      "period": "2025",
+      "value": 9,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "da-costa",
+      "field": "projects",
+      "period": "2025",
+      "value": 22,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "delegada-tathiana-guzella",
+      "field": "projects",
+      "period": "2025",
+      "value": 132,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "eder-borges",
+      "field": "projects",
+      "period": "2025",
+      "value": 64,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "fernando-klinger",
+      "field": "projects",
+      "period": "2025",
+      "value": 10,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "giorgia-prates-mandata-preta",
+      "field": "projects",
+      "period": "2025",
+      "value": 51,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "guilherme-kilter",
+      "field": "projects",
+      "period": "2025",
+      "value": 21,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "hernani",
+      "field": "projects",
+      "period": "2025",
+      "value": 1,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "indiara-barbosa",
+      "field": "projects",
+      "period": "2025",
+      "value": 5,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "jasson-goulart",
+      "field": "projects",
+      "period": "2025",
+      "value": 13,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "joao-bettega",
+      "field": "projects",
+      "period": "2025",
+      "value": 30,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "lais-leao",
+      "field": "projects",
+      "period": "2025",
+      "value": 16,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "leonidas-dias",
+      "field": "projects",
+      "period": "2025",
+      "value": 5,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "lorens-nogueira",
+      "field": "projects",
+      "period": "2025",
+      "value": 24,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "marcos-vieira",
+      "field": "projects",
+      "period": "2025",
+      "value": 32,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "meri-martins",
+      "field": "projects",
+      "period": "2025",
+      "value": 29,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "nori-seto",
+      "field": "projects",
+      "period": "2025",
+      "value": 20,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "olimpio-araujo-junior",
+      "field": "projects",
+      "period": "2025",
+      "value": 22,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "pier-petruzziello",
+      "field": "projects",
+      "period": "2025",
+      "value": 28,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "professora-angela",
+      "field": "projects",
+      "period": "2025",
+      "value": 31,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "rafaela-lupion",
+      "field": "projects",
+      "period": "2025",
+      "value": 15,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "renan-ceschin",
+      "field": "projects",
+      "period": "2025",
+      "value": 46,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "rodrigo-marcial",
+      "field": "projects",
+      "period": "2025",
+      "value": 18,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "sargento-tania-guerreiro",
+      "field": "projects",
+      "period": "2025",
+      "value": 7,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "serginho-do-posto",
+      "field": "projects",
+      "period": "2025",
+      "value": 7,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "sidnei-toaldo",
+      "field": "projects",
+      "period": "2025",
+      "value": 11,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "tiago-zeglin",
+      "field": "projects",
+      "period": "2025",
+      "value": 18,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "tico-kuzma",
+      "field": "projects",
+      "period": "2025",
+      "value": 26,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "toninho-da-farmacia",
+      "field": "projects",
+      "period": "2025",
+      "value": 12,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
       "collected": "2026-12-07",
       "coverage": "parcial"
     },
@@ -2504,19 +2905,1139 @@
       "id": "vanda-de-assis",
       "field": "projects",
       "period": "2025",
+      "value": 24,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "zezinho-sabara",
+      "field": "projects",
+      "period": "2025",
+      "value": 6,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, tabela mensal Projetos apresentados - individual; coluna TOTAL (soma mensal conferida). Não inclui necessariamente coautorias; cobertura do cadastro parcial.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "amalia-tortato",
+      "field": "city",
+      "period": "2025",
+      "value": 3,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "andressa-bianchessi",
+      "field": "city",
+      "period": "2025",
+      "value": 104,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "angelo-vanhoni",
+      "field": "city",
+      "period": "2025",
+      "value": 56,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "beto-moraes",
+      "field": "city",
+      "period": "2025",
+      "value": 1002,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "bruno-rossi",
+      "field": "city",
+      "period": "2025",
+      "value": 318,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "bruno-secco",
+      "field": "city",
+      "period": "2025",
+      "value": 9177,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "camilla-gonda",
+      "field": "city",
+      "period": "2025",
+      "value": 593,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "carlise-kwiatkowski",
+      "field": "city",
+      "period": "2025",
+      "value": 862,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "delegada-tathiana-guzella",
+      "field": "city",
+      "period": "2025",
+      "value": 829,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "eder-borges",
+      "field": "city",
+      "period": "2025",
+      "value": 4881,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "fernando-klinger",
+      "field": "city",
+      "period": "2025",
+      "value": 363,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "giorgia-prates-mandata-preta",
+      "field": "city",
+      "period": "2025",
+      "value": 583,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "guilherme-kilter",
+      "field": "city",
+      "period": "2025",
+      "value": 914,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "hernani",
+      "field": "city",
+      "period": "2025",
+      "value": 820,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "indiara-barbosa",
+      "field": "city",
+      "period": "2025",
+      "value": 119,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "jasson-goulart",
+      "field": "city",
+      "period": "2025",
+      "value": 632,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "joao-bettega",
+      "field": "city",
+      "period": "2025",
+      "value": 686,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "joao-da-5-irmaos",
+      "field": "city",
+      "period": "2025",
+      "value": 670,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "lais-leao",
+      "field": "city",
+      "period": "2025",
+      "value": 664,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "leonidas-dias",
+      "field": "city",
+      "period": "2025",
+      "value": 2018,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "lorens-nogueira",
+      "field": "city",
+      "period": "2025",
+      "value": 2632,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "marcos-vieira",
+      "field": "city",
+      "period": "2025",
+      "value": 1705,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "meri-martins",
+      "field": "city",
+      "period": "2025",
+      "value": 401,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "nori-seto",
+      "field": "city",
+      "period": "2025",
+      "value": 622,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "olimpio-araujo-junior",
+      "field": "city",
+      "period": "2025",
+      "value": 1082,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "pier-petruzziello",
+      "field": "city",
+      "period": "2025",
+      "value": 537,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "professora-angela",
+      "field": "city",
+      "period": "2025",
+      "value": 43,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "rafaela-lupion",
+      "field": "city",
+      "period": "2025",
+      "value": 471,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "renan-ceschin",
+      "field": "city",
+      "period": "2025",
+      "value": 1037,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "rodrigo-marcial",
+      "field": "city",
+      "period": "2025",
+      "value": 271,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "sargento-tania-guerreiro",
+      "field": "city",
+      "period": "2025",
+      "value": 1182,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "serginho-do-posto",
+      "field": "city",
+      "period": "2025",
+      "value": 587,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "sidnei-toaldo",
+      "field": "city",
+      "period": "2025",
+      "value": 279,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "tiago-zeglin",
+      "field": "city",
+      "period": "2025",
+      "value": 276,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "tico-kuzma",
+      "field": "city",
+      "period": "2025",
+      "value": 1085,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "toninho-da-farmacia",
+      "field": "city",
+      "period": "2025",
+      "value": 498,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "vanda-de-assis",
+      "field": "city",
+      "period": "2025",
+      "value": 221,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "zezinho-sabara",
+      "field": "city",
+      "period": "2025",
+      "value": 122,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos à Prefeitura; gráfico identificado por conferência dos cinco autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "andressa-bianchessi",
+      "field": "other",
+      "period": "2025",
+      "value": 6,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "angelo-vanhoni",
+      "field": "other",
+      "period": "2025",
+      "value": 4,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "beto-moraes",
+      "field": "other",
+      "period": "2025",
+      "value": 16,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "bruno-rossi",
+      "field": "other",
+      "period": "2025",
       "value": 1,
-      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/concursos-publicos-ccj-admite-proposta-para-ampliar-acessibilidade-para-pcds",
-      "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "bruno-secco",
+      "field": "other",
+      "period": "2025",
+      "value": 11,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "camilla-gonda",
+      "field": "other",
+      "period": "2025",
+      "value": 42,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "carlise-kwiatkowski",
+      "field": "other",
+      "period": "2025",
+      "value": 3,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "delegada-tathiana-guzella",
+      "field": "other",
+      "period": "2025",
+      "value": 67,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "eder-borges",
+      "field": "other",
+      "period": "2025",
+      "value": 1256,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "fernando-klinger",
+      "field": "other",
+      "period": "2025",
+      "value": 14,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "giorgia-prates-mandata-preta",
+      "field": "other",
+      "period": "2025",
+      "value": 12,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "guilherme-kilter",
+      "field": "other",
+      "period": "2025",
+      "value": 32,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "hernani",
+      "field": "other",
+      "period": "2025",
+      "value": 8,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "indiara-barbosa",
+      "field": "other",
+      "period": "2025",
+      "value": 3,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "jasson-goulart",
+      "field": "other",
+      "period": "2025",
+      "value": 30,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "joao-bettega",
+      "field": "other",
+      "period": "2025",
+      "value": 29,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "joao-da-5-irmaos",
+      "field": "other",
+      "period": "2025",
+      "value": 18,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "lais-leao",
+      "field": "other",
+      "period": "2025",
+      "value": 23,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "leonidas-dias",
+      "field": "other",
+      "period": "2025",
+      "value": 1,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "lorens-nogueira",
+      "field": "other",
+      "period": "2025",
+      "value": 18,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "marcos-vieira",
+      "field": "other",
+      "period": "2025",
+      "value": 16,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "meri-martins",
+      "field": "other",
+      "period": "2025",
+      "value": 3,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "nori-seto",
+      "field": "other",
+      "period": "2025",
+      "value": 69,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "olimpio-araujo-junior",
+      "field": "other",
+      "period": "2025",
+      "value": 7,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "pier-petruzziello",
+      "field": "other",
+      "period": "2025",
+      "value": 10,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "professora-angela",
+      "field": "other",
+      "period": "2025",
+      "value": 11,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "rafaela-lupion",
+      "field": "other",
+      "period": "2025",
+      "value": 9,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "renan-ceschin",
+      "field": "other",
+      "period": "2025",
+      "value": 16,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "rodrigo-marcial",
+      "field": "other",
+      "period": "2025",
+      "value": 11,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "sargento-tania-guerreiro",
+      "field": "other",
+      "period": "2025",
+      "value": 34,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "sidnei-toaldo",
+      "field": "other",
+      "period": "2025",
+      "value": 1,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "tiago-zeglin",
+      "field": "other",
+      "period": "2025",
+      "value": 1,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "tico-kuzma",
+      "field": "other",
+      "period": "2025",
+      "value": 6,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "toninho-da-farmacia",
+      "field": "other",
+      "period": "2025",
+      "value": 48,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "vanda-de-assis",
+      "field": "other",
+      "period": "2025",
+      "value": 11,
+      "source": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "criterion": "Painel oficial, requerimentos a outros órgãos; gráfico identificado por conferência dos autores destacados no balanço anual. Coautorias podem ser contadas por autor; cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "da-costa",
+      "field": "other",
+      "period": "2025",
+      "value": 59,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/balanco-legislativo-camara-de-curitiba-tem-mais-de-41-mil-requerimentos-em-2025",
+      "criterion": "Balanço anual oficial, contagem individual de requerimentos a outros órgãos; coautorias contabilizadas por autor.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "amalia-tortato",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 1,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "andressa-bianchessi",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 10,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "angelo-vanhoni",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 6,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "beto-moraes",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 1,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "bruno-rossi",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 13,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "bruno-secco",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 6,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "camilla-gonda",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 2,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "carlise-kwiatkowski",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 5,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "delegada-tathiana-guzella",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 31,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "eder-borges",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 22,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "fernando-klinger",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 5,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "giorgia-prates-mandata-preta",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 39,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "guilherme-kilter",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 6,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "indiara-barbosa",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 2,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "jasson-goulart",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 7,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "joao-bettega",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 4,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "joao-da-5-irmaos",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 2,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "lais-leao",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 17,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "leonidas-dias",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 14,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "lorens-nogueira",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 14,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "marcos-vieira",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 28,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "matteus-henrique",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 9,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "mauro-bobato",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 4,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "meri-martins",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 18,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "nori-seto",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 27,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "olimpio-araujo-junior",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 11,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "pier-petruzziello",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 21,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "professor-euler",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 8,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "professora-angela",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 14,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "rafaela-lupion",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 13,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "renan-ceschin",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 17,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "sargento-tania-guerreiro",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 8,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "sidnei-toaldo",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 2,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "tiago-zeglin",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 11,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "tico-kuzma",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 11,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "toninho-da-farmacia",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 6,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
       "collected": "2026-12-07",
       "coverage": "parcial"
     },
     {
       "id": "vanda-de-assis",
       "field": "projects",
-      "period": "2026-S1",
-      "value": 3,
-      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/concursos-publicos-ccj-admite-proposta-para-ampliar-acessibilidade-para-pcds",
-      "criterion": "Mínimo documental de protocolos distintos identificados; inclui coautorias. Consulte os documentos individuais na seção de evidências. Não é total.",
+      "period": "2026-JAN-NOV",
+      "value": 41,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "zezinho-sabara",
+      "field": "projects",
+      "period": "2026-JAN-NOV",
+      "value": 2,
+      "source": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "criterion": "Painel oficial de 01/01 a 30/11/2026, tabela mensal por vereador (TOTAL conferido). Contagem individual do painel; não inclui necessariamente coautorias. Cobertura parcial do cadastro.",
       "collected": "2026-12-07",
       "coverage": "parcial"
     }
@@ -7861,6 +9382,12 @@
       "criterio": "Lei 16.449/2024, art. 1º. Valor bruto mensal legal, não pagamento individual."
     },
     "2026-S1": {
+      "vereador": 21398.56,
+      "presidente": 25086.36,
+      "fonte": "https://mid-transparencia.curitiba.pr.gov.br/contratos/licitacoes/2025/CMC_2025_PE_12_225089_68335.pdf#page=3",
+      "criterio": "Ato da Mesa nº 1, de 09/01/2026, arts. 3º e 4º, publicado no Diário Oficial de 12/01/2026, p. 27. Valores brutos mensais a partir de 01/01/2026; não pagamento individual."
+    },
+    "2026-JAN-NOV": {
       "vereador": 21398.56,
       "presidente": 25086.36,
       "fonte": "https://mid-transparencia.curitiba.pr.gov.br/contratos/licitacoes/2025/CMC_2025_PE_12_225089_68335.pdf#page=3",
