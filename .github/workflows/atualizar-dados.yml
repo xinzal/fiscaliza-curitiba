@@ -1,9 +1,9 @@
 name: Coletar dados publicos e atualizar site
-on:
+"on":
   workflow_dispatch:
     inputs:
       publicar:
-        description: 'Incorporar resultados validados em campos vazios e enviar ao repositorio'
+        description: Incorporar somente dados validados e publicar
         type: boolean
         default: true
   schedule:
@@ -23,55 +23,80 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Validar base existente
+      - name: Testar base e extrator
         run: python -m unittest discover -s tests -v
-      - name: Instalar navegador gratuito
+      - name: Instalar navegador
         run: |
           python -m pip install -r requirements-coleta.txt
           python -m playwright install --with-deps chromium
-      - name: Coletar portais publicos
+      - name: Extrair paineis e diagnosticar arquivos financeiros
+        run: python scripts/diagnosticar_fontes.py
+      - name: Validar e incorporar projetos
+        env:
+          PUBLICAR: ${{ github.event_name == 'schedule' || inputs.publicar }}
+        run: |
+          set +e
+          if [ "$PUBLICAR" = "true" ]; then
+            python scripts/refresh_panels.py --apply >> "$GITHUB_STEP_SUMMARY"
+          else
+            python scripts/refresh_panels.py >> "$GITHUB_STEP_SUMMARY"
+          fi
+          code=$?
+          set -e
+          if [ "$code" -eq 2 ] && [ -s reports/atualizacao.json ]; then
+            echo 'Nenhum painel passou na validação; dados anteriores preservados.' >> "$GITHUB_STEP_SUMMARY"
+          elif [ "$code" -ne 0 ]; then
+            exit "$code"
+          fi
+      - name: Validar e incorporar requerimentos e aprovacoes
         env:
           PUBLICAR: ${{ github.event_name == 'schedule' || inputs.publicar }}
         run: |
           if [ "$PUBLICAR" = "true" ]; then
-            python scripts/collect_public.py --apply
+            python scripts/refresh_requests.py --apply >> "$GITHUB_STEP_SUMMARY"
           else
-            python scripts/collect_public.py
+            python scripts/refresh_requests.py >> "$GITHUB_STEP_SUMMARY"
           fi
-      - name: Validar e reconstruir
+      - name: Consultar remuneracoes e pagamentos em fontes publicas
+        env:
+          PUBLICAR: ${{ github.event_name == 'schedule' || inputs.publicar }}
+        run: |
+          if [ "$PUBLICAR" = "true" ]; then
+            python scripts/collect_public.py --finance-only --apply
+          else
+            python scripts/collect_public.py --finance-only
+          fi
+          python scripts/summarize_collection.py >> "$GITHUB_STEP_SUMMARY"
+      - name: Testar e reconstruir
         run: |
           python -m unittest discover -s tests -v
           python scripts/build.py
-      - name: Relatorio legivel
-        if: always()
-        run: |
-          if [ -f reports/coleta.json ]; then
-            python scripts/summarize_collection.py >> "$GITHUB_STEP_SUMMARY"
-          else
-            echo 'A coleta não chegou a gerar um relatório. Confira o log.' >> "$GITHUB_STEP_SUMMARY"
-          fi
-      - name: Disponibilizar relatorio da coleta
+          python scripts/check_coverage.py >> "$GITHUB_STEP_SUMMARY"
+      - name: Relatorios de coleta
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: relatorio-coleta
-          path: reports/coleta.json
-          retention-days: 7
+          path: |
+            reports/diagnostico.json
+            reports/atualizacao.json
+            reports/requerimentos.json
+            reports/cobertura.json
+            reports/coleta.json
+          retention-days: 3
           if-no-files-found: warn
-      - name: Publicar somente se houver dados novos
+      - name: Publicar somente dados modificados
         if: github.event_name == 'schedule' || inputs.publicar
         run: |
-          if [ ! -f data/automatic.json ]; then
-            echo 'Nenhum registro novo validado. Site anterior preservado.'
-            exit 0
-          fi
-          git add data/automatic.json
+          for file in data/painel_automatico.json data/requerimentos_automaticos.json data/automatic.json; do
+            if [ -f "$file" ]; then git add "$file"; fi
+          done
           if git diff --cached --quiet; then
-            echo 'Sem mudanças nos dados automáticos. Nenhum deploy necessário.'
+            echo 'Sem novos dados validados; sem deploy.' >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
           git add public
           git config user.name 'Fiscaliza Curitiba bot'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Atualizar indicadores publicos validados'
+          git commit -m 'Atualizar dados parlamentares validados'
           git push
