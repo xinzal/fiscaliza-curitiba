@@ -1,0 +1,215 @@
+{
+  "fonte": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+  "exercicio": 2025,
+  "escopo": "25 processos auditados; 26 empenhos; pagamentos menos estornos; não é custo integral do mandato",
+  "arquivos_originais": {
+    "2025_410690_Despesa.zip": "55f48e24434031327dc1281d857b1bbd335b72a4864f880c44bbbb020d1e7ec8",
+    "2025_410690_Relacionamentos.zip": "d86d715b9fececd93ab78e1a0aec4f8da416c2a0b09eaa2b70b97107c93ea42b",
+    "2025_410690_Diarias.zip": "7b9360208a1166e4b3bd29d5fdf6419ac1e7e51014774cef577c3fb140e1a3a3"
+  },
+  "processos": [
+    {
+      "vereador_id": "tico-kuzma",
+      "processo": "0105/2025",
+      "empenhos": [
+        174
+      ],
+      "valor_pago_liquido": "490.00"
+    },
+    {
+      "vereador_id": "da-costa",
+      "processo": "0106/2025",
+      "empenhos": [
+        175
+      ],
+      "valor_pago_liquido": "1100.00"
+    },
+    {
+      "vereador_id": "leonidas-dias",
+      "processo": "00107/2025",
+      "empenhos": [
+        176
+      ],
+      "valor_pago_liquido": "490.00"
+    },
+    {
+      "vereador_id": "carlise-kwiatkowski",
+      "processo": "0114/2025",
+      "empenhos": [
+        195
+      ],
+      "valor_pago_liquido": "490.00"
+    },
+    {
+      "vereador_id": "olimpio-araujo-junior",
+      "processo": "0119/2025",
+      "empenhos": [
+        197
+      ],
+      "valor_pago_liquido": "680.00"
+    },
+    {
+      "vereador_id": "bruno-rossi",
+      "processo": "0127/2025",
+      "empenhos": [
+        178
+      ],
+      "valor_pago_liquido": "490.00"
+    },
+    {
+      "vereador_id": "delegada-tathiana-guzella",
+      "processo": "0239/2025",
+      "empenhos": [
+        306
+      ],
+      "valor_pago_liquido": "780.00"
+    },
+    {
+      "vereador_id": "carlise-kwiatkowski",
+      "processo": "00293/2025",
+      "empenhos": [
+        308
+      ],
+      "valor_pago_liquido": "780.00"
+    },
+    {
+      "vereador_id": "rafaela-lupion",
+      "processo": "00294/2025",
+      "empenhos": [
+        309
+      ],
+      "valor_pago_liquido": "390.00"
+    },
+    {
+      "vereador_id": "camilla-gonda",
+      "processo": "00304/2025",
+      "empenhos": [
+        313
+      ],
+      "valor_pago_liquido": "680.00"
+    },
+    {
+      "vereador_id": "vanda-de-assis",
+      "processo": "00306/2025",
+      "empenhos": [
+        316
+      ],
+      "valor_pago_liquido": "1320.00"
+    },
+    {
+      "vereador_id": "andressa-bianchessi",
+      "processo": "00310/2025",
+      "empenhos": [
+        312
+      ],
+      "valor_pago_liquido": "780.00"
+    },
+    {
+      "vereador_id": "lais-leao",
+      "processo": "00311/2025",
+      "empenhos": [
+        310
+      ],
+      "valor_pago_liquido": "490.00"
+    },
+    {
+      "vereador_id": "giorgia-prates-mandata-preta",
+      "processo": "00323/2025",
+      "empenhos": [
+        314
+      ],
+      "valor_pago_liquido": "680.00"
+    },
+    {
+      "vereador_id": "da-costa",
+      "processo": "00363/2025",
+      "empenhos": [
+        370
+      ],
+      "valor_pago_liquido": "1320.00"
+    },
+    {
+      "vereador_id": "leonidas-dias",
+      "processo": "00503/2025",
+      "empenhos": [
+        462
+      ],
+      "valor_pago_liquido": "780.00"
+    },
+    {
+      "vereador_id": "bruno-rossi",
+      "processo": "00668/2025",
+      "empenhos": [
+        513,
+        515
+      ],
+      "valor_pago_liquido": "1830.00"
+    },
+    {
+      "vereador_id": "guilherme-kilter",
+      "processo": "1009/2025",
+      "empenhos": [
+        758
+      ],
+      "valor_pago_liquido": "1420.00"
+    },
+    {
+      "vereador_id": "delegada-tathiana-guzella",
+      "processo": "1137/2025",
+      "empenhos": [
+        835
+      ],
+      "valor_pago_liquido": "840.00"
+    },
+    {
+      "vereador_id": "carlise-kwiatkowski",
+      "processo": "1327/2025",
+      "empenhos": [
+        852
+      ],
+      "valor_pago_liquido": "390.00"
+    },
+    {
+      "vereador_id": "carlise-kwiatkowski",
+      "processo": "1504/2025",
+      "empenhos": [
+        971
+      ],
+      "valor_pago_liquido": "390.00"
+    },
+    {
+      "vereador_id": "professora-angela",
+      "processo": "1505/2025",
+      "empenhos": [
+        989
+      ],
+      "valor_pago_liquido": "2640.00"
+    },
+    {
+      "vereador_id": "giorgia-prates-mandata-preta",
+      "processo": "1606/2025",
+      "empenhos": [
+        1023
+      ],
+      "valor_pago_liquido": "680.00"
+    },
+    {
+      "vereador_id": "vanda-de-assis",
+      "processo": "1611/2025",
+      "empenhos": [
+        1024
+      ],
+      "valor_pago_liquido": "390.00"
+    },
+    {
+      "vereador_id": "giorgia-prates-mandata-preta",
+      "processo": "1650/2025",
+      "empenhos": [
+        1115
+      ],
+      "valor_pago_liquido": "840.00"
+    }
+  ],
+  "valor_total": 21160,
+  "testes_locais": 60
+}

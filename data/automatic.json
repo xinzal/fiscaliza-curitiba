@@ -1,0 +1,152 @@
+[
+  {
+    "id": "tico-kuzma",
+    "field": "travel",
+    "period": "2025",
+    "value": 490.0,
+    "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+    "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 0105/2025. Não representa todo o gasto anual.",
+    "collected": "2026-12-07",
+    "coverage": "parcial"
+  },
+  {
+    "id": "da-costa",
+    "field": "travel",
+    "period": "2025",
+    "value": 2420.0,
+    "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+    "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 00363/2025, 0106/2025. Não representa todo o gasto anual.",
+    "collected": "2026-12-07",
+    "coverage": "parcial"
+  },
+  {
+    "id": "leonidas-dias",
+    "field": "travel",
+    "period": "2025",
+    "value": 1270.0,
+    "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+    "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 00107/2025, 00503/2025. Não representa todo o gasto anual.",
+    "collected": "2026-12-07",
+    "coverage": "parcial"
+  },
+  {
+    "id": "bruno-rossi",
+    "field": "travel",
+    "period": "2025",
+    "value": 2320.0,
+    "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+    "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 00668/2025, 0127/2025. Não representa todo o gasto anual.",
+    "collected": "2026-12-07",
+    "coverage": "parcial"
+  },
+  {
+    "id": "carlise-kwiatkowski",
+    "field": "travel",
+    "period": "2025",
+    "value": 2050.0,
+    "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+    "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 00293/2025, 0114/2025, 1327/2025, 1504/2025. Não representa todo o gasto anual.",
+    "collected": "2026-12-07",
+    "coverage": "parcial"
+  },
+  {
+    "id": "olimpio-araujo-junior",
+    "field": "travel",
+    "period": "2025",
+    "value": 680.0,
+    "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+    "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 0119/2025. Não representa todo o gasto anual.",
+    "collected": "2026-12-07",
+    "coverage": "parcial"
+  },
+  {
+    "id": "delegada-tathiana-guzella",
+    "field": "travel",
+    "period": "2025",
+    "value": 1620.0,
+    "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+    "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 0239/2025, 1137/2025. Não representa todo o gasto anual.",
+    "collected": "2026-12-07",
+    "coverage": "parcial"
+  },
+  {
+    "id": "rafaela-lupion",
+    "field": "travel",
+    "period": "2025",
+    "value": 390.0,
+    "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+    "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 00294/2025. Não representa todo o gasto anual.",
+    "collected": "2026-12-07",
+    "coverage": "parcial"
+  },
+  {
+    "id": "lais-leao",
+    "field": "travel",
+    "period": "2025",
+    "value": 490.0,
+    "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+    "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 00311/2025. Não representa todo o gasto anual.",
+    "collected": "2026-12-07",
+    "coverage": "parcial"
+  },
+  {
+    "id": "andressa-bianchessi",
+    "field": "travel",
+    "period": "2025",
+    "value": 780.0,
+    "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+    "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 00310/2025. Não representa todo o gasto anual.",
+    "collected": "2026-12-07",
+    "coverage": "parcial"
+  },
+  {
+    "id": "camilla-gonda",
+    "field": "travel",
+    "period": "2025",
+    "value": 680.0,
+    "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+    "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 00304/2025. Não representa todo o gasto anual.",
+    "collected": "2026-12-07",
+    "coverage": "parcial"
+  },
+  {
+    "id": "giorgia-prates-mandata-preta",
+    "field": "travel",
+    "period": "2025",
+    "value": 2200.0,
+    "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+    "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 00323/2025, 1606/2025, 1650/2025. Não representa todo o gasto anual.",
+    "collected": "2026-12-07",
+    "coverage": "parcial"
+  },
+  {
+    "id": "vanda-de-assis",
+    "field": "travel",
+    "period": "2025",
+    "value": 1710.0,
+    "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+    "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 00306/2025, 1611/2025. Não representa todo o gasto anual.",
+    "collected": "2026-12-07",
+    "coverage": "parcial"
+  },
+  {
+    "id": "guilherme-kilter",
+    "field": "travel",
+    "period": "2025",
+    "value": 1420.0,
+    "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+    "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 1009/2025. Não representa todo o gasto anual.",
+    "collected": "2026-12-07",
+    "coverage": "parcial"
+  },
+  {
+    "id": "professora-angela",
+    "field": "travel",
+    "period": "2025",
+    "value": 2640.0,
+    "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+    "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 1505/2025. Não representa todo o gasto anual.",
+    "collected": "2026-12-07",
+    "coverage": "parcial"
+  }
+]

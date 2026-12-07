@@ -19,7 +19,7 @@ CIVIL = {
  'rafaela-lupion': 'Rafaela Marchiorato Lupion Mello Cantergiani',
  'camilla-gonda': 'Camilla de Moraes Gonda',
  'vanda-de-assis': 'Antonia Vandecia de Assis',
- 'andressa-bianchessi': 'Andressa Eli Bianchessi de Oliveira',
+ 'andressa-bianchessi': 'Andressa Eli Bianchessi',
  'lais-leao': 'Laís Rocha Leão',
  'giorgia-prates-mandata-preta': 'Giorgia Tais Xavier Prates',
  'guilherme-kilter': 'Guilherme Ferreira Kilter Lira',
@@ -93,7 +93,7 @@ def simam(path, year, topic, base):
                 if chamber(r):stats['numero_auditado_na_camara']+=1
                 if chamber(r) and any(pid==t['vereador_id'] for t in expected[n]):stats['nome_e_numero_na_camara']+=1
                 # ids podem se repetir em entidades distintas; um conflito bloqueia a atribuição.
-                ok=chamber(r) and nr(r.get('nrAnoEmpenho'))==year and 'diaria' in key(r.get('dsDesdobramento',''))
+                ok=chamber(r) and nr(r.get('nrAnoEmpenho'))==year and (('diaria' in key(r.get('dsDesdobramento',''))) or (r.get('cdElemento')=='14' and key(r.get('dsDesdobramento',''))=='agentespoliticos'))
                 for t in expected[n]:
                     if ok and pid==t['vereador_id']:
                         ref=(t['processo'],n); refs[rid].add(ref);matches[ref].add(rid);stats['empenhos_nominais']+=1
@@ -103,7 +103,7 @@ def simam(path, year, topic, base):
                 if not (ok and any(pid==t['vereador_id'] for t in expected[n])):refs[rid].add(None)
         chosen={rid:next(iter(rs)) for rid,rs in refs.items() if len(rs)==1 and None not in rs and len(fingerprints[rid])==1}
         stats['empenhos_identificados']=len(chosen)
-        transactions=defaultdict(dict); reversals=defaultdict(dict)
+        transactions=defaultdict(dict); reversals=defaultdict(dict); declared_reversals=defaultdict(dict)
         for i in pag:
             for r in rows(i):
                 rid=r.get('idEmpenho'); ident=r.get('idPagamento')
@@ -111,7 +111,15 @@ def simam(path, year, topic, base):
                 t=next(t for t in expected[chosen[rid][1]] if t['processo']==chosen[rid][0]); d=parse_date(r.get('dtOperacao',''))
                 if not ident or not within(d,t) or nr(r.get('nrAnoPagamento'))!=year:invalid.add(rid);continue
                 try:
-                    gross=money(r.get('vlPagamentoBruto')); op=money(r.get('vlOperacao'))
+                    op=money(r.get('vlOperacao')); bruto=r.get('vlPagamentoBruto','')
+                    # Exportação real 2025: coluna rotulada bruto contém BANCO/CAIXA;
+                    # cdIBGE repete o valor bruto e nrAnoLiquidacao contém o estorno.
+                    if bruto in {'BANCO','CAIXA'} and r.get('cdIBGE') and money(r['cdIBGE'])==op:
+                        gross=op
+                        declared=money(r.get('nrAnoLiquidacao'))
+                        if ident in declared_reversals[rid] and declared_reversals[rid][ident]!=declared:invalid.add(rid)
+                        declared_reversals[rid][ident]=declared
+                    else: gross=money(bruto)
                     if gross!=op:raise ValueError('valor bruto e operação divergem')
                 except ValueError:invalid.add(rid);stats['pagamento_ambiguo']+=1;continue
                 value=(gross,d.isoformat(),r.get('idLiquidacao'))
@@ -134,6 +142,8 @@ def simam(path, year, topic, base):
             gross=sum(v[0] for v in transactions[rid].values()); rev=defaultdict(Decimal)
             for payid,v in reversals[rid].values():rev[payid]+=v
             if any(v>transactions[rid][p][0] for p,v in rev.items()):continue
+            if any(rev[p]!=v for p,v in declared_reversals[rid].items()):
+                stats['estorno_divergente']+=1;continue
             net=gross-sum(rev.values())
             if net<=0:continue
             # Não somar snapshots do empenho; exige confirmação por um valor de controle inequívoco.

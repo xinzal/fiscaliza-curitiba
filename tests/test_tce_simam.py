@@ -30,6 +30,12 @@ class RealSchema(unittest.TestCase):
  def test_mismatch(self):self.assertFalse(self.runzip(pag=self.pag.replace('vlOperacao="1000.00"','vlOperacao="900.00"'))['payments'])
  def test_unreconciled(self):self.assertFalse(self.runzip(emp=self.emp.replace('vlPagamento="1000.00"','vlPagamento="2000.00"'))['payments'])
  def test_no_payment(self):self.assertFalse(self.runzip(pag='')['payments'])
+ def test_real_2025_layout_with_reversal(self):
+  emp=self.emp.replace('dsDesdobramento="DIÁRIAS CIVIL"','cdElemento="14" dsDesdobramento="AGENTES POLÍTICOS"')
+  pag=self.pag.replace('vlPagamentoBruto="1000.00"','vlPagamentoBruto="BANCO" cdIBGE="1000.00" nrAnoLiquidacao="100.00"')
+  est='<EmpenhoPagamentoEstorno idEmpenho="99" idPagamento="20" idEstornoPagamento="1" nrAnoEstorno="2025" dtEstorno="2025-02-15" vlEstorno="100.00"/>'
+  self.assertEqual(self.runzip(emp=emp,pag=pag,est=est)['payments'],{self.process:'900.00'})
+  self.assertFalse(self.runzip(emp=emp,pag=pag)['payments'])
  def test_grant_not_payment(self):
   with tempfile.TemporaryDirectory() as tmp:
    p=Path(tmp)/'x.zip'
