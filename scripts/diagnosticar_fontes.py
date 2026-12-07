@@ -239,7 +239,7 @@ def download_public_tce(url,roster,base=None):
                     if n>limit:return {'state':'arquivo acima do limite'}
                     f.write(b)
             result={'bytes':n,**tce_schema_and_candidates(dst,roster)}
-            m=re.fullmatch(r'/Arquivos/(2025|2026)/\1_410690_(Diarias|Despesa)\.zip',p.path)
+            m=re.fullmatch(r'/Arquivos/(2025|2026)/\1_410690_(Diarias|Despesa|Relacionamentos)\.zip',p.path)
             if base and m and result.get('state')=='inspecionado':
                 from tce_finance import archive_payments
                 try:result['validated_payments']=archive_payments(dst,int(m[1]),m[2],base)
