@@ -57,9 +57,125 @@ def schemas(data):
     else:
         with open(data,'rb') as f: out.append({'extension':Path(data).suffix,'columns':inspect_head(f.read(12000))})
     return out
+# Extrator de dados legislativos públicos: não depende de tabelas HTML.
+# Não publica nem usa dados de remuneração; só nomes do cadastro parlamentar e números.
+from html import unescape
+from collections import Counter
+
+def label(s):
+    if not isinstance(s,str): return ''
+    s=unescape(re.sub(r'<[^>]*>',' ',s))
+    s=' '.join(s.split())
+    if len(s)>220 or re.search(r'\b\d{5,}\b|[\w.+-]+@[\w.-]+\.[a-zA-Z]+|https?://',s):return ''
+    return s
+
+def cell(v):
+    if isinstance(v,dict):
+        for key in ('value','v','text','label','content','formattedValue'):
+            if key in v and isinstance(v[key],(str,int,float,type(None))):return v[key]
+        return None
+    return v if isinstance(v,(str,int,float,type(None))) and not isinstance(v,bool) else None
+
+def row_cells(row):
+    if isinstance(row,list):return [cell(x) for x in row]
+    if isinstance(row,dict) and isinstance(row.get('data'),list):
+        return [cell(x) for x in row['data']]
+    if isinstance(row,dict) and isinstance(row.get('cells'),list):return [cell(x) for x in row['cells']]
+    return None
+
+def row_name(v, roster):
+    if not isinstance(v,str):return None
+    s=norm(label(v)); matches=roster.get(s)
+    if matches:return matches
+    # Partido pode aparecer entre parênteses. Não deduzir sobrenomes ou apelidos.
+    s=norm(re.sub(r'\s*\([A-Za-zÀ-ÿ .+-]{1,25}\)\s*$','',label(v)))
+    return roster.get(s)
+
+def count_cell(v):
+    if isinstance(v,bool) or v is None:return None
+    if isinstance(v,int):return v if 0<=v<=100000 else None
+    if isinstance(v,float):return int(v) if v.is_integer() and 0<=v<=100000 else None
+    if not isinstance(v,str):return None
+    v=v.strip()
+    if re.fullmatch(r'\d{1,3}(?:\.\d{3})+',v):v=v.replace('.','')
+    if re.fullmatch(r'\d{1,6}',v) and int(v)<=100000:return int(v)
+    return None
+
+def chart_evidence(obj, roster):
+    """Extrai linhas reconhecidas em matrizes e sheets (incluindo orientação transposta).
+    Cabeçalhos e contexto são evidências, não classificação automática de indicador/período.
+    """
+    out=[]; seen=set(); stats=Counter(); titles=[]
+    def context_labels(x):
+        return [t for k in ('title','name','label','caption','text','description','chart_type','type') if (t:=label(x.get(k)))]
+    def emit(matrix,path,ctx):
+        if not 2<=len(matrix)<=600:return
+        if not all(isinstance(r,list) and 1<=len(r)<=100 for r in matrix):return
+        orientations=[('linhas',matrix)]
+        if len({len(r) for r in matrix})==1 and len(matrix[0])>=2:
+            orientations.append(('colunas',[list(r) for r in zip(*matrix)]))
+        for orient,rows in orientations:
+            possible=Counter(i for r in rows for i,v in enumerate(r) if row_name(v,roster))
+            if not possible:continue
+            for idx,n in possible.items():
+                if n<2:continue
+                hits=[]; header=[]
+                for r in rows[:4]:
+                    if idx<len(r) and row_name(r[idx],roster):break
+                    header.append([label(x) if isinstance(x,str) else count_cell(x) for x in r])
+                for r in rows:
+                    if idx>=len(r):continue
+                    pid=row_name(r[idx],roster)
+                    if not pid:continue
+                    vals={str(j):v for j,x in enumerate(r) if j!=idx and (v:=count_cell(x)) is not None}
+                    if vals:hits.append({'id':pid,'values_by_column':vals})
+                if len(hits)<2:continue
+                fp=json.dumps([header,idx,hits],ensure_ascii=False,sort_keys=True)
+                if fp in seen:continue
+                seen.add(fp)
+                out.append({'path':path,'orientation':orient,'context':ctx[-16:],'headers':header,'name_column':idx,'rows':hits})
+    def walk(x,path='root',ctx=(),depth=0):
+        if depth>35 or len(out)>=300:return
+        if isinstance(x,dict):
+            stats['objects']+=1
+            local=context_labels(x); nxt=tuple(ctx)+tuple(local)
+            for t in local:
+                if re.search(r'projeto|requerimento|informa[cç][aã]o|vereador|202[56]|semestre|proposi[cç]',t,re.I) and t not in titles and len(titles)<160:titles.append(t)
+            if isinstance(x.get('rows'),list):
+                hdr=x.get('header',x.get('headers',[])); rows=[]
+                for raw in x['rows']:
+                    r=row_cells(raw)
+                    if r is None:continue
+                    if isinstance(raw,dict) and isinstance(raw.get('header'),str) and raw['header'] and raw['header'] not in r:
+                        # Header separado pode ser o rótulo da linha.
+                        r=[raw['header']]+r
+                    rows.append(r)
+                if isinstance(hdr,list) and hdr:
+                    head=[cell(z) for z in hdr]
+                    if rows and len(head)+1==len(rows[0]):head=['']+head
+                    rows=[head]+rows
+                emit(rows,path+'.rows',list(nxt))
+            for k,v in x.items():
+                if isinstance(v,(dict,list)):
+                    # Não gravar dados de identidade/conta, credenciais ou propriedades externas.
+                    if re.search(r'token|secret|password|credential|cookie|user_id|team_user',str(k),re.I):continue
+                    k2=k if isinstance(k,str) and re.fullmatch(r'[A-Za-z_][A-Za-z_0-9-]{0,55}',k) else 'key'
+                    walk(v,path+'.'+k2,nxt,depth+1)
+        elif isinstance(x,list):
+            stats['arrays']+=1
+            if 2<=len(x)<=600:
+                mat=[row_cells(r) for r in x]
+                if all(r is not None for r in mat):emit(mat,path,list(ctx))
+            for i,v in enumerate(x[:1500]):
+                if isinstance(v,(dict,list)):walk(v,f'{path}[{i}]',ctx,depth+1)
+    walk(obj)
+    return {'charts_with_roster':out,'matched_chart_count':len(out),'matched_people':len({r['id'] for c in out for r in c['rows']}),'public_context_labels':titles,'structure_counts':dict(stats)}
+
 Path("reports").mkdir(parents=True, exist_ok=True)
 print("DIAGNOSTICO_INICIADO", flush=True)
 report={}
+base=json.loads(Path('data/base.json').read_text(encoding='utf-8'))
+roster={norm(p['name']):p['id'] for p in base['people']}
 sources={
   'tce_download':'https://pit.tce.pr.gov.br/Dados/DadosConsulta/Consulta',
   'tce_diarias':'https://pit.tce.pr.gov.br/Diarias',
@@ -93,7 +209,10 @@ with sync_playwright() as p:
                         visible[0].click(timeout=6000)
                         page.wait_for_timeout(6500)
                         if blocked(page): r['state']='verificacao de acesso, nao contornada'; continue
+                        page.wait_for_timeout(12000)
                         r['after']=structure(page)
+                        r['result_links']=page.locator('a').evaluate_all("""els => els.filter(e=>e.getClientRects().length).map(e=>({text:(e.innerText||e.title||e.getAttribute('aria-label')||'').trim(), path:(()=>{try{return new URL(e.href).pathname}catch{return ''}})()})).filter(e=>/despesa|di[aá]ria|relacionamento|download|arquivo|folha|pessoal/i.test(e.text)).slice(0,60)""")
+                        r['result_links']=[{'text':clean(x['text']),'path':clean(x['path'])} for x in r['result_links'] if len(x['text'])<140]
                         # Tentar somente exportação temática explícita de diárias, após filtros confirmados.
                         links=page.get_by_role('link',name=re.compile(r'^\s*(?:download\s+de\s+)?di[aá]rias(?:\s*\([^)]*\))?\s*$',re.I))
                         valid=[links.nth(i) for i in range(links.count()) if links.nth(i).is_visible()]
@@ -112,18 +231,29 @@ with sync_playwright() as p:
                     else: r['search_status']='botao pesquisar nao identificado unicamente'
             if name.startswith('painel'):
                 r['frames']=[]
+                r['legislative_evidence']=[]
                 for f in page.frames[:20]:
                     if urlsplit(f.url).hostname not in allowed: continue
                     try:
                         r['frames'].append(f.evaluate('''() => ({svg:document.querySelectorAll('svg').length,canvas:document.querySelectorAll('canvas').length,table:document.querySelectorAll('table,[role=table]').length,infographicData:!!window.infographicData, dataKeys:window.infographicData && typeof window.infographicData==='object'?Object.keys(window.infographicData).slice(0,40).filter(k=>/^[a-zA-Z_]{1,50}$/.test(k)):[],scriptMarkers:Array.from(document.scripts).filter(s=>!s.src).map(s=>['infographicData','__NEXT_DATA__','__INITIAL_STATE__','chartData'].filter(k=>s.textContent.includes(k))).flat()})'''))
-                    except Exception: pass
-            r['state']='inspecionado'
+                        obj=f.evaluate("() => window.infographicData || null")
+                        if isinstance(obj,str):
+                            try:obj=json.loads(obj)
+                            except ValueError:obj=None
+                        if isinstance(obj,(dict,list)):
+                            evidence=chart_evidence(obj,roster)
+                            r['legislative_evidence'].append(evidence)
+                    except Exception as e:
+                        r.setdefault('frame_errors',[]).append(type(e).__name__)
+                r['matched_charts']=sum(x['matched_chart_count'] for x in r['legislative_evidence'])
+            r['state']='inspecionado' 
         except Exception as e:
             r['state']='erro';r['error_type']=type(e).__name__
         finally:
             page.close()
-            print(name,json.dumps(r,ensure_ascii=False),flush=True)
+            print(name, r.get('state'), 'matched_charts=',r.get('matched_charts',0),flush=True)
     browser.close()
 Path('reports/diagnostico.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
 assert set(report) == set(sources), "Diagnostico incompleto"
+print("EXTRACAO_LEGISLATIVA_CONCLUIDA: " + str(sum(r.get("matched_charts",0) for r in report.values())) + " matrizes reconhecidas", flush=True)
 print("DIAGNOSTICO_CONCLUIDO: " + str(len(report)) + " fontes verificadas (nao implica coleta bem-sucedida)", flush=True)
