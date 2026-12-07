@@ -202,6 +202,10 @@ def xml_archive(path,year,topic,base):
 def archive_payments(path,year,topic,base):
     with zipfile.ZipFile(path) as z:
         has_xml=any(Path(i.filename).suffix.lower()=='.xml' for i in z.infolist())
+        simam_format=any(re.fullmatch(r'\d{4}_410690_(?:Empenho(?:_\d+)?|Diarias)\.xml',Path(i.filename).name,re.I) for i in z.infolist())
+    if simam_format:
+        from tce_simam import simam
+        return simam(path,year,topic,base)
     if has_xml:return xml_archive(path,year,topic,base)
     names={key(p['name']):p['id'] for p in base['people']}
     hits=defaultdict(list); report=[]
