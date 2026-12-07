@@ -1,0 +1,77 @@
+name: Coletar dados publicos e atualizar site
+on:
+  workflow_dispatch:
+    inputs:
+      publicar:
+        description: 'Incorporar resultados validados em campos vazios e enviar ao repositorio'
+        type: boolean
+        default: true
+  schedule:
+    - cron: '23 10 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: fiscaliza-data
+  cancel-in-progress: false
+jobs:
+  atualizar:
+    if: github.event.repository.private == false && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validar base existente
+        run: python -m unittest discover -s tests -v
+      - name: Instalar navegador gratuito
+        run: |
+          python -m pip install -r requirements-coleta.txt
+          python -m playwright install --with-deps chromium
+      - name: Coletar portais publicos
+        env:
+          PUBLICAR: ${{ github.event_name == 'schedule' || inputs.publicar }}
+        run: |
+          if [ "$PUBLICAR" = "true" ]; then
+            python scripts/collect_public.py --apply
+          else
+            python scripts/collect_public.py
+          fi
+      - name: Validar e reconstruir
+        run: |
+          python -m unittest discover -s tests -v
+          python scripts/build.py
+      - name: Relatorio legivel
+        if: always()
+        run: |
+          if [ -f reports/coleta.json ]; then
+            python scripts/summarize_collection.py >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo 'A coleta não chegou a gerar um relatório. Confira o log.' >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Disponibilizar relatorio da coleta
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: relatorio-coleta
+          path: reports/coleta.json
+          retention-days: 7
+          if-no-files-found: warn
+      - name: Publicar somente se houver dados novos
+        if: github.event_name == 'schedule' || inputs.publicar
+        run: |
+          if [ ! -f data/automatic.json ]; then
+            echo 'Nenhum registro novo validado. Site anterior preservado.'
+            exit 0
+          fi
+          git add data/automatic.json
+          if git diff --cached --quiet; then
+            echo 'Sem mudanças nos dados automáticos. Nenhum deploy necessário.'
+            exit 0
+          fi
+          git add public
+          git config user.name 'Fiscaliza Curitiba bot'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Atualizar indicadores publicos validados'
+          git push
