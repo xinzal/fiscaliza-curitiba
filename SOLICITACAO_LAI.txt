@@ -1,0 +1,16 @@
+Assunto: Dados abertos da atividade parlamentar e das despesas por mandato (2025–2026)
+
+À Câmara Municipal de Curitiba — Serviço de Informação ao Cidadão,
+
+Solicito, preferencialmente em CSV ou XLSX e com dicionário de campos, os seguintes dados públicos de 01/01/2025 até a data mais recente disponível:
+
+1. Relação de vereadores com identificador oficial, partido por período, início e fim de cada exercício, titularidade, suplência e licenças.
+2. Folha mensal de subsídios efetivamente pagos (bruto, rubricas e competência) e despesas dos gabinetes, incluindo lotação dos assessores por período, remuneração e encargos, quando individualmente atribuíveis.
+3. Diárias, passagens e reembolsos por gabinete/vereador, com data, valor, identificador e estágio de execução (empenhado, liquidado ou pago), sem duplicidade.
+4. Proposições com identificador, tipo, data, autores/coautores, situação, tramitação, resultado e URL oficial.
+5. Sessões plenárias e registros individuais de presença, justificativas (sem dados sensíveis), licenças e votações nominais, com identificadores de sessão e matéria.
+6. Informações sobre API pública, exportação estruturada, frequência de atualização, licença de reutilização e limites técnicos para acesso automatizado.
+
+Não solicito CPF, endereços particulares, dados bancários ou dados pessoais sensíveis. Solicito apenas informações pertinentes à atividade pública, para consulta e fiscalização cidadã. Caso algum item não exista na estrutura solicitada, peço o formato disponível e a indicação da fonte oficial.
+
+Obrigado.
