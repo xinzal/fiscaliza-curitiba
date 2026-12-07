@@ -1,0 +1,80 @@
+"""Build estático sem dependências. Entradas normalizadas e revisadas, sem inferir zero."""
+import csv, json, re, math, html
+from pathlib import Path
+from decimal import Decimal, InvalidOperation
+from urllib.parse import urlparse
+ROOT=Path(__file__).resolve().parents[1]
+FIELDS={'cost','salary','staff','travel','projects','approved','attendance','information','city','other'}
+MONEY={'cost','salary','staff','travel'}
+PERIODS={'2025','2026-S1'}
+
+def safe_url(s):
+    u=urlparse(s); return u.scheme=='https' and bool(u.hostname) and not u.username and not u.password
+
+def number(s,k):
+    try: v=Decimal(s)
+    except InvalidOperation: raise ValueError(f'Número inválido: {s}')
+    if not v.is_finite() or v<0 or (k=='attendance' and v>100): raise ValueError(f'Valor fora dos limites: {k}')
+    if k not in MONEY|{'attendance'} and v!=v.to_integral_value(): raise ValueError('Contagem deve ser inteira')
+    if k in MONEY and v!=v.quantize(Decimal('.01')): raise ValueError('Valor monetário deve ter até dois decimais')
+    if v>10**12: raise ValueError('Valor excede limite técnico')
+    return int(v) if v==v.to_integral_value() else float(v)
+
+def assemble(root=ROOT):
+    d=json.loads((root/'data/base.json').read_text()); ids={p['id'] for p in d['people']}; assert len(ids)==len(d['people'])
+    assert all(safe_url(s['url']) for s in d['sources'].values())
+    for p in d['people']:
+        assert p['status'] in {'active','former','licensed'}
+        for k in FIELDS:
+            v=p.get(k)
+            if v is not None: number(str(v),k)
+    records={}; seen=set()
+    for f in sorted((root/'data/imports').glob('*.csv')):
+        with f.open(encoding='utf-8-sig',newline='') as inp:
+            for row in csv.DictReader(inp):
+                pid,k,period=row['vereador_id'],row['indicador'],row['periodo']; key=(pid,k,period)
+                if pid not in ids or k not in FIELDS or period not in PERIODS or key in seen: raise ValueError(f'Registro inválido ou duplicado: {key}')
+                if row['revisado']!='sim' or not safe_url(row['fonte']) or not row['criterio'].strip() or not re.fullmatch(r'\d{4}-\d{2}-\d{2}',row['data_coleta']): raise ValueError(f'Proveniência insuficiente: {key}')
+                if row['cobertura'] not in {'completa','parcial'}: raise ValueError('Cobertura inválida')
+                v=number(row['valor'],k); seen.add(key); records[key]={'id':pid,'field':k,'period':period,'value':v,'source':row['fonte'],'criterion':row['criterio'],'collected':row['data_coleta'],'coverage':row['cobertura']}
+    seen_evidence=set()
+    for e in d.get('evidencias',[]):
+        key=(e['id'],e['kind'],e['code'],e['period'],e['title'],e['result'])
+        if e['id'] not in ids or e['period'] not in PERIODS or e['kind'] not in {'project','information','vote','amendment','request'} or not safe_url(e['source']) or not e['title'].strip() or key in seen_evidence: raise ValueError(f'Evidência inválida ou duplicada: {key}')
+        seen_evidence.add(key)
+    d['records']=list(records.values())
+    status=root/'data/source_status.json'
+    if status.exists(): d['source_status'].update(json.loads(status.read_text()))
+    return d
+
+def build(root=ROOT):
+    d=assemble(root); template=(root/'template.html').read_text(); encoded=json.dumps(d,ensure_ascii=False).replace('<','\\u003c'); page,n=re.subn(r'(<script id="data" type="application/json">).*?(</script>)',lambda m:m[1]+encoded+m[2],template,count=1,flags=re.S); assert n==1
+    public=root/'public'; public.mkdir(exist_ok=True); (public/'index.html').write_text(page); (public/'dados.json').write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n'); (public/'404.html').write_text('<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Página não encontrada</title><h1>Página não encontrada</h1><a href="/">Voltar ao Fiscaliza Curitiba</a>')
+    (public/'robots.txt').write_text('User-agent: *\nAllow: /\n')
+    # Perfis indexáveis, sem depender de JS. Link para exploração no painel principal.
+    for p in d['people']:
+        if not re.fullmatch(r'[a-z0-9-]+',p['id']): raise ValueError('ID inválido')
+        dest=public/'vereadores'/p['id']; dest.mkdir(parents=True,exist_ok=True); name=html.escape(p['name']); party=html.escape(p.get('party') or 'Não informado'); rows=[]
+        labels={'cost':'Gastos atribuíveis','salary':'Subsídio pago','staff':'Folha de gabinete','travel':'Diárias','projects':'Projetos apresentados','approved':'Projetos aprovados','attendance':'Presença física','information':'Pedidos de informação','city':'Requerimentos à Prefeitura','other':'Requerimentos a outros órgãos'}
+        def esc(v): return html.escape(str(v),quote=True)
+        def lnk(url,label='Fonte oficial'): return f'<a href="{esc(url)}" rel="noopener noreferrer">{esc(label)} ↗</a>'
+        stats=[]; freq=[]; evidence=[]; votes=[]
+        for r in d['records']:
+            if r['id']==p['id']: stats.append(f'<li><b>{esc(labels[r["field"]])} · {esc(r["period"])}</b><br>{esc(r["value"])} ({esc(r["coverage"])})<br><small>{esc(r["criterion"])} · {lnk(r["source"])}</small></li>')
+        for k,label in [('city','Requerimentos à Prefeitura'),('other','Requerimentos a outros órgãos')]:
+            if p.get(k) is not None: stats.append(f'<li><b>{label} · 2025</b><br>{p[k]} (destaque parcial) · {lnk(d["sources"]["requests"]["url"])}</li>')
+        for r in sorted(d.get('frequencia_documental',[]),key=lambda r:r['periodo']):
+            if r['vereador_id']==p['id']:
+                vals=[r.get(k) for k in ('presenca_mais_faltas_justificadas','faltas_descontadas','licenca')]
+                a,b,c=[str(v) if v is not None else 'não disponível' for v in vals]
+                freq.append(f'<li><b>{esc(r["periodo"])}</b><br>{a} presenças + faltas justificadas; {b} faltas descontadas; {c} licença.<br><small>{lnk(r["fonte"],"Relatório")} {esc(r.get("observacao", ""))}</small></li>')
+        for e in d.get('evidencias',[]):
+            if e['id']==p['id']:
+                item=f'<li><small>{esc(e["period"])} · {esc(e["code"])}</small><br><b>{esc(e["title"])}</b><br>{esc(e["result"])}<br>{lnk(e["source"])}</li>'
+                (votes if e['kind']=='vote' else evidence).append(item)
+        def section(title,items,opened=False):
+            return f'<details {"open" if opened else ""}><summary>{esc(title)}</summary><ul>{"".join(items) or "<li>Não há registros incorporados. Não equivale a zero.</li>"}</ul></details>'
+        style='body{font:16px/1.6 Arial,sans-serif;max-width:860px;margin:24px auto;padding:16px;color:#20252b;background:#f7f9fa}*{box-sizing:border-box}a{color:#07585d;text-underline-offset:3px}h1{background:#f4a8c3;padding:18px;border:2px solid;box-shadow:4px 4px;border-radius:10px;font-size:clamp(28px,5vw,46px);line-height:1.15;overflow-wrap:anywhere}details{background:white;border:1.5px solid #cbd4d8;border-radius:10px;margin:12px 0;overflow:hidden}summary{padding:14px;font-weight:700;cursor:pointer;background:#dbe7fc}ul{padding:0 18px;list-style:none}li{border-bottom:1px solid #dce3e6;padding:12px 0;overflow-wrap:anywhere}li:last-child{border:0}small{color:#4b5660} .notice{background:#fff4cc;border-left:4px solid #ffce59;padding:12px} .cta{display:inline-block;background:#85d5d5;border:2px solid #20252b;border-radius:8px;padding:10px 14px;color:#20252b;font-weight:bold;margin:12px 0}'
+        (dest/'index.html').write_text(f'<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{name} | Fiscaliza Curitiba</title><meta name="description" content="Perfil parlamentar e indicadores públicos de {name}."><style>{style}</style><a href="../../index.html">← Fiscaliza Curitiba</a><h1>{name}</h1><p>Partido no cadastro: {party} · Legislatura 2025–2028</p><p class="notice">Dados documentais parciais. Ausência de informação não equivale a zero; não há nota geral validada.</p><a class="cta" href="../../index.html#perfil={p["id"]}">Abrir painel interativo do mandato</a>{section("Indicadores documentados",stats,True)}{section("Frequência mensal",freq)}{section("Proposições e fiscalização",evidence)}{section("Votações nominais",votes)}<details><summary>Gastos e remuneração</summary><ul><li>Referência legal de 2025: R$ 20.484,93 brutos mensais para vereadores e R$ 24.147,01 para a presidência. Não representa pagamento individual. {lnk(d["sources"]["salarylaw"]["url"],"Lei 16.449/2024")}</li><li>Consulte os pagamentos individuais na {lnk(d["sources"]["payroll"]["url"],"folha oficial")}.</li></ul></details></html>')
+    print(f'Build: {len(d["people"])} perfis, {len(d["records"])} registros importados.')
+if __name__=='__main__': build()
