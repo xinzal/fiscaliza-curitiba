@@ -1,5 +1,5 @@
 {
-  "version": "0.8",
+  "version": "0.11",
   "roster_checked": "2026-12-07",
   "period": "2025",
   "people": [
@@ -805,9 +805,9 @@
       "description": "Consulta interativa por município e entidade."
     },
     "salario2026": {
-      "title": "Reajuste de subsídios em 2026",
-      "url": "https://legado.curitiba.pr.leg.br/informacao/noticias/curitiba-reajuste-para-servidores-municipais-e-conselheiros-tutelares-vai-a-sancao",
-      "description": "Reajuste aprovado de 4,46% a partir de 01/01/2026; ato de valores não conferido."
+      "title": "Ato da Mesa nº 1/2026 — subsídios",
+      "url": "https://mid-transparencia.curitiba.pr.gov.br/contratos/licitacoes/2025/CMC_2025_PE_12_225089_68335.pdf#page=3",
+      "description": "Ato da Mesa nº 1, de 09/01/2026, arts. 3º e 4º, publicado no Diário Oficial de 12/01/2026, p. 27. Valores brutos mensais a partir de 01/01/2026; não pagamento individual."
     },
     "city2026": {
       "title": "Requerimentos à Prefeitura em 2026",
@@ -828,6 +828,41 @@
       "title": "Emendas à LOA de 2025",
       "url": "https://legado.curitiba.pr.leg.br/informacao/noticias/em-2025-r-63-milhoes-do-orcamento-de-curitiba-sao-emendas-dos-vereadores",
       "description": "Aprovadas na legislatura anterior; não atribuir automaticamente à atual."
+    },
+    "payroll_alt": {
+      "title": "Portal da Câmara: serviços de transparência",
+      "url": "https://legado.curitiba.pr.leg.br/transparencia/portal-da-transparencia/servicos",
+      "description": "Página oficial de acesso aos sistemas de pessoal e despesas."
+    },
+    "activity2025": {
+      "title": "Painel legislativo de 2025",
+      "url": "https://infogram.com/54e229cd-2665-48cf-8933-a0641a7f2cb0",
+      "description": "Consulta individual no painel oficial; exportação integral não confirmada."
+    },
+    "activity2026": {
+      "title": "Painel legislativo de 2026",
+      "url": "https://e.infogram.com/9fdfe2f1-3fa7-4b94-93d4-35395d20ed25?embed_type=responsive_iframe&src=embed",
+      "description": "Consulta individual no painel oficial; exportação integral não confirmada."
+    },
+    "diarias_auditadas": {
+      "title": "Controladoria: relatório anual de atividades 2025",
+      "url": "https://legado.curitiba.pr.leg.br/transparencia/controladoria-do-legislativo/documentos/relatorio-anual-de-atividades-2025-completo/at_download/file",
+      "description": "Página 52: 61 processos de diárias examinados, 25 de vereadores; Anexo II, páginas 159–179. Contagem de processos, não valores pagos."
+    },
+    "diarias_auditadas_2026": {
+      "title": "Controladoria: relatório do primeiro semestre de 2026",
+      "url": "https://fliphtml5.com/mrbuv/rxkm/",
+      "description": "Quadro 1, página 71: 26 processos examinados, cinco de vereadores; Anexo II, páginas 152–162."
+    },
+    "betha": {
+      "title": "Portal Betha — nova plataforma de transparência",
+      "url": "https://transparencia.betha.cloud/",
+      "description": "Portal indicado nos links da Câmara; entidade e período precisam ser confirmados antes de importar."
+    },
+    "tce_powerbi": {
+      "title": "Painel de Diárias Municipais — TCE-PR",
+      "url": "https://app.powerbi.com/view?r=eyJrIjoiNTkxZTQ4YWMtOThkNC00NWMxLThjMDItMjQ1NDA4ZTBhMmFhIiwidCI6ImY3MGEwYWY2LWRhMGYtNDViZS1iN2VkLTlmOGMxYjI0YmZkZiIsImMiOjR9",
+      "description": "Dados de diárias municipais; aba Dados Abertos anunciada pelo TCE-PR. Exportação automatizada não validada."
     }
   },
   "consolidated": {
@@ -1011,7 +1046,8 @@
     }
   },
   "coverage": {
-    "evidencias": "Amostra documental, não inventário completo; votos não registrados não são inferidos."
+    "evidencias": "Amostra documental, não inventário completo; votos não registrados não são inferidos.",
+    "diarias_auditadas": "25 processos de vereadores no relatório anual de 2025, universo documental completo; não representa valor monetário, quantidade de diárias ou viagens sem diárias. No primeiro semestre de 2026: cinco processos de três vereadores no Anexo II, universo documental completo."
   },
   "records": [],
   "frequencia_documental": [
@@ -6352,6 +6388,12 @@
       "presidente": 24147.01,
       "fonte": "https://legisladocexterno.curitiba.pr.gov.br/VisualizarHTML.aspx?id=436365",
       "criterio": "Lei 16.449/2024, art. 1º. Valor bruto mensal legal, não pagamento individual."
+    },
+    "2026-S1": {
+      "vereador": 21398.56,
+      "presidente": 25086.36,
+      "fonte": "https://mid-transparencia.curitiba.pr.gov.br/contratos/licitacoes/2025/CMC_2025_PE_12_225089_68335.pdf#page=3",
+      "criterio": "Ato da Mesa nº 1, de 09/01/2026, arts. 3º e 4º, publicado no Diário Oficial de 12/01/2026, p. 27. Valores brutos mensais a partir de 01/01/2026; não pagamento individual."
     }
   },
   "evidencias": [
@@ -7371,6 +7413,773 @@
       "result": "Presente, sem voto registrado na matéria",
       "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/camara-de-curitiba-nega-vulto-emerito-para-alexandre-nero",
       "period": "2025"
+    },
+    {
+      "id": "guilherme-kilter",
+      "kind": "project",
+      "code": "005.00027.2026",
+      "title": "Atualização do Código de Saúde e abordagem social",
+      "result": "Parecer favorável da CCJ em maio de 2026; não é aprovação final.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/curitiba-ccj-acata-abordagem-de-dependentes-quimicos-com-presenca-de-medicos",
+      "period": "2026-S1"
+    },
+    {
+      "id": "indiara-barbosa",
+      "kind": "project",
+      "code": "005.00115.2026",
+      "title": "Revogação de pensão a dependentes de vereador",
+      "result": "Parecer favorável da CCJ em maio de 2026; não é aprovação final.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/curitiba-ccj-acata-abordagem-de-dependentes-quimicos-com-presenca-de-medicos",
+      "period": "2026-S1"
+    },
+    {
+      "id": "rodrigo-marcial",
+      "kind": "project",
+      "code": "005.00115.2026",
+      "title": "Revogação de pensão a dependentes de vereador",
+      "result": "Parecer favorável da CCJ em maio de 2026; não é aprovação final.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/curitiba-ccj-acata-abordagem-de-dependentes-quimicos-com-presenca-de-medicos",
+      "period": "2026-S1"
+    },
+    {
+      "id": "guilherme-kilter",
+      "kind": "project",
+      "code": "005.00007.2026",
+      "title": "Atualização da Lei Antipichação",
+      "result": "Parecer favorável da CCJ em maio de 2026; não é aprovação final.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/curitiba-ccj-acata-abordagem-de-dependentes-quimicos-com-presenca-de-medicos",
+      "period": "2026-S1"
+    },
+    {
+      "id": "giorgia-prates-mandata-preta",
+      "kind": "project",
+      "code": "005.00711.2025",
+      "title": "Prevenção de violência psicológica no SUAS",
+      "result": "Parecer favorável da CCJ em maio de 2026; não é aprovação final.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/curitiba-ccj-acata-abordagem-de-dependentes-quimicos-com-presenca-de-medicos",
+      "period": "2025"
+    },
+    {
+      "id": "bruno-rossi",
+      "kind": "project",
+      "code": "009.00011.2026",
+      "title": "Homenagem póstuma a José Caetano Netto",
+      "result": "Parecer favorável da CCJ em maio de 2026; não é aprovação final.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/curitiba-ccj-acata-abordagem-de-dependentes-quimicos-com-presenca-de-medicos",
+      "period": "2026-S1"
+    },
+    {
+      "id": "delegada-tathiana-guzella",
+      "kind": "project",
+      "code": "005.00128.2026",
+      "title": "Dia Municipal da Pin-Up",
+      "result": "Parecer favorável da CCJ em maio de 2026; não é aprovação final.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/curitiba-ccj-acata-abordagem-de-dependentes-quimicos-com-presenca-de-medicos",
+      "period": "2026-S1"
+    },
+    {
+      "id": "nori-seto",
+      "kind": "project",
+      "code": "009.00001.2026",
+      "title": "Denominação de logradouro Nilson Müller",
+      "result": "Parecer favorável da CCJ em maio de 2026; não é aprovação final.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/curitiba-ccj-acata-abordagem-de-dependentes-quimicos-com-presenca-de-medicos",
+      "period": "2026-S1"
+    },
+    {
+      "id": "pier-petruzziello",
+      "kind": "project",
+      "code": "014.00105.2026",
+      "title": "Declaração de utilidade pública municipal",
+      "result": "Parecer favorável da CCJ em maio de 2026; não é aprovação final.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/curitiba-ccj-acata-abordagem-de-dependentes-quimicos-com-presenca-de-medicos",
+      "period": "2026-S1"
+    },
+    {
+      "id": "professora-angela",
+      "kind": "project",
+      "code": "005.00072.2026",
+      "title": "Materiais educativos sobre violência contra mulheres",
+      "result": "Parecer favorável da CCJ em maio de 2026; não é aprovação final.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/curitiba-ccj-acata-abordagem-de-dependentes-quimicos-com-presenca-de-medicos",
+      "period": "2026-S1"
+    },
+    {
+      "id": "fernando-klinger",
+      "kind": "project",
+      "code": "005.00162.2026",
+      "title": "Fixação de traves de gol",
+      "result": "Parecer favorável da CCJ em maio de 2026; não é aprovação final.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/curitiba-ccj-acata-abordagem-de-dependentes-quimicos-com-presenca-de-medicos",
+      "period": "2026-S1"
+    },
+    {
+      "id": "indiara-barbosa",
+      "kind": "project",
+      "code": "005.00791.2025",
+      "title": "Padronização de atos oficiais municipais",
+      "result": "Parecer favorável da CCJ em maio de 2026; não é aprovação final.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/curitiba-ccj-acata-abordagem-de-dependentes-quimicos-com-presenca-de-medicos",
+      "period": "2025"
+    },
+    {
+      "id": "marcos-vieira",
+      "kind": "project",
+      "code": "115.00007.2026",
+      "title": "Cidadania honorária à Irmã Marisa Aquino",
+      "result": "Parecer favorável da CCJ em maio de 2026; não é aprovação final.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/curitiba-ccj-acata-abordagem-de-dependentes-quimicos-com-presenca-de-medicos",
+      "period": "2026-S1"
+    },
+    {
+      "id": "tiago-zeglin",
+      "kind": "project",
+      "code": "115.00002.2026",
+      "title": "Cidadania honorária ao Papa Leão XIX",
+      "result": "Parecer favorável da CCJ em maio de 2026; não é aprovação final.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/curitiba-ccj-acata-abordagem-de-dependentes-quimicos-com-presenca-de-medicos",
+      "period": "2026-S1"
+    },
+    {
+      "id": "angelo-vanhoni",
+      "kind": "project",
+      "code": "005.00125.2026",
+      "title": "Semana Maé da Cuíca",
+      "result": "Parecer favorável da CCJ em maio de 2026; não é aprovação final.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/curitiba-ccj-acata-abordagem-de-dependentes-quimicos-com-presenca-de-medicos",
+      "period": "2026-S1"
+    },
+    {
+      "id": "pier-petruzziello",
+      "kind": "project",
+      "code": "005.00089.2026",
+      "title": "Semana da Gastronomia Curitibana",
+      "result": "Parecer favorável da CCJ em maio de 2026; não é aprovação final.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/curitiba-ccj-acata-abordagem-de-dependentes-quimicos-com-presenca-de-medicos",
+      "period": "2026-S1"
+    },
+    {
+      "id": "bruno-secco",
+      "kind": "project",
+      "code": "005.00728.2025",
+      "title": "Selo Empresa Amiga da Segurança Pública",
+      "result": "Parecer favorável da CCJ em maio de 2026; não é aprovação final.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/curitiba-ccj-acata-abordagem-de-dependentes-quimicos-com-presenca-de-medicos",
+      "period": "2025"
+    },
+    {
+      "id": "jasson-goulart",
+      "kind": "project",
+      "code": "005.00750.2025",
+      "title": "Selo Empresa Amiga da Criança",
+      "result": "Parecer favorável da CCJ em maio de 2026; não é aprovação final.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/curitiba-ccj-acata-abordagem-de-dependentes-quimicos-com-presenca-de-medicos",
+      "period": "2025"
+    },
+    {
+      "id": "sargento-tania-guerreiro",
+      "kind": "project",
+      "code": "005.00069.2026",
+      "title": "Dia da Bíblia",
+      "result": "Parecer de arquivamento na CCJ em maio de 2026.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/curitiba-ccj-acata-abordagem-de-dependentes-quimicos-com-presenca-de-medicos",
+      "period": "2026-S1"
+    },
+    {
+      "id": "delegada-tathiana-guzella",
+      "kind": "project",
+      "code": "014.00077.2025",
+      "title": "Utilidade pública à Associação Missão Nacional Paz e Vida",
+      "result": "Parecer de arquivamento na CCJ em maio de 2026.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/curitiba-ccj-acata-abordagem-de-dependentes-quimicos-com-presenca-de-medicos",
+      "period": "2025"
+    },
+    {
+      "id": "delegada-tathiana-guzella",
+      "kind": "project",
+      "code": "005.00067.2026",
+      "title": "Reconhecimento da atividade de customização",
+      "result": "Votado sem maioria na CCJ em maio de 2026.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/curitiba-ccj-acata-abordagem-de-dependentes-quimicos-com-presenca-de-medicos",
+      "period": "2026-S1"
+    },
+    {
+      "id": "pier-petruzziello",
+      "kind": "project",
+      "code": "005.00094.2026",
+      "title": "Acessibilidade em concursos públicos",
+      "result": "Parecer favorável da CCJ em maio de 2026; não é aprovação final.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/concursos-publicos-ccj-admite-proposta-para-ampliar-acessibilidade-para-pcds",
+      "period": "2026-S1"
+    },
+    {
+      "id": "vanda-de-assis",
+      "kind": "project",
+      "code": "005.00085.2026",
+      "title": "Valorização de iniciativas de mulheres negras na economia solidária",
+      "result": "Parecer favorável da CCJ em maio de 2026; não é aprovação final.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/concursos-publicos-ccj-admite-proposta-para-ampliar-acessibilidade-para-pcds",
+      "period": "2026-S1"
+    },
+    {
+      "id": "vanda-de-assis",
+      "kind": "project",
+      "code": "005.00685.2025",
+      "title": "Curitiba Capital do Sul do Forró",
+      "result": "Parecer favorável da CCJ em maio de 2026; não é aprovação final.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/concursos-publicos-ccj-admite-proposta-para-ampliar-acessibilidade-para-pcds",
+      "period": "2025"
+    },
+    {
+      "id": "joao-bettega",
+      "kind": "project",
+      "code": "005.00692.2025",
+      "title": "Novo símbolo internacional de acessibilidade",
+      "result": "Parecer favorável da CCJ em maio de 2026; não é aprovação final.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/concursos-publicos-ccj-admite-proposta-para-ampliar-acessibilidade-para-pcds",
+      "period": "2025"
+    },
+    {
+      "id": "nori-seto",
+      "kind": "project",
+      "code": "005.00124.2026",
+      "title": "Rota Nipo-Curitibana",
+      "result": "Parecer favorável da CCJ em maio de 2026; não é aprovação final.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/concursos-publicos-ccj-admite-proposta-para-ampliar-acessibilidade-para-pcds",
+      "period": "2026-S1"
+    },
+    {
+      "id": "meri-martins",
+      "kind": "project",
+      "code": "014.00095.2025",
+      "title": "Utilidade pública ao Instituto Cinc",
+      "result": "Parecer favorável da CCJ em maio de 2026; não é aprovação final.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/concursos-publicos-ccj-admite-proposta-para-ampliar-acessibilidade-para-pcds",
+      "period": "2025"
+    },
+    {
+      "id": "tico-kuzma",
+      "kind": "project",
+      "code": "014.00100.2025",
+      "title": "Utilidade pública à Associação Mudart",
+      "result": "Parecer favorável da CCJ em maio de 2026; não é aprovação final.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/concursos-publicos-ccj-admite-proposta-para-ampliar-acessibilidade-para-pcds",
+      "period": "2025"
+    },
+    {
+      "id": "delegada-tathiana-guzella",
+      "kind": "project",
+      "code": "014.00084.2025",
+      "title": "Utilidade pública à Associação Vidas em Campo Dínamo Kickers",
+      "result": "Parecer favorável da CCJ em maio de 2026; não é aprovação final.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/concursos-publicos-ccj-admite-proposta-para-ampliar-acessibilidade-para-pcds",
+      "period": "2025"
+    },
+    {
+      "id": "vanda-de-assis",
+      "kind": "project",
+      "code": "005.00107.2026",
+      "title": "Implantação gradativa da tarifa zero",
+      "result": "Devolvido ao autor para ajustes pela CCJ em maio de 2026.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/concursos-publicos-ccj-admite-proposta-para-ampliar-acessibilidade-para-pcds",
+      "period": "2026-S1"
+    },
+    {
+      "id": "vanda-de-assis",
+      "kind": "project",
+      "code": "002.00003.2026",
+      "title": "Programa Curitiba Empreendedora",
+      "result": "Devolvido ao autor para ajustes pela CCJ em maio de 2026.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/concursos-publicos-ccj-admite-proposta-para-ampliar-acessibilidade-para-pcds",
+      "period": "2026-S1"
+    },
+    {
+      "id": "nori-seto",
+      "kind": "project",
+      "code": "005.00592.2025",
+      "title": "Multas por maus-tratos e atendimento veterinário",
+      "result": "Devolvido ao autor para ajustes pela CCJ em maio de 2026.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/concursos-publicos-ccj-admite-proposta-para-ampliar-acessibilidade-para-pcds",
+      "period": "2025"
+    },
+    {
+      "id": "giorgia-prates-mandata-preta",
+      "kind": "project",
+      "code": "005.00651.2025",
+      "title": "Política Municipal de Comunicação Antirracista",
+      "result": "Devolvido ao autor para ajustes pela CCJ em maio de 2026.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/concursos-publicos-ccj-admite-proposta-para-ampliar-acessibilidade-para-pcds",
+      "period": "2025"
+    },
+    {
+      "id": "olimpio-araujo-junior",
+      "kind": "project",
+      "code": "002.00001.2026",
+      "title": "Demonstrativo simplificado na notificação do IPTU",
+      "result": "Devolvido ao autor para ajustes pela CCJ em maio de 2026.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/concursos-publicos-ccj-admite-proposta-para-ampliar-acessibilidade-para-pcds",
+      "period": "2026-S1"
+    },
+    {
+      "id": "marcos-vieira",
+      "kind": "project",
+      "code": "005.00456.2025",
+      "title": "Campanha Pé na Faixa",
+      "result": "Devolvido ao autor para ajustes pela CCJ em maio de 2026.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/concursos-publicos-ccj-admite-proposta-para-ampliar-acessibilidade-para-pcds",
+      "period": "2025"
+    },
+    {
+      "id": "leonidas-dias",
+      "kind": "project",
+      "code": "005.00102.2026",
+      "title": "Alfabetização digital de pessoas idosas",
+      "result": "Devolvido ao autor para ajustes pela CCJ em maio de 2026.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/concursos-publicos-ccj-admite-proposta-para-ampliar-acessibilidade-para-pcds",
+      "period": "2026-S1"
+    },
+    {
+      "id": "camilla-gonda",
+      "kind": "project",
+      "code": "005.00346.2025",
+      "title": "Política Municipal de Combate ao Capacitismo",
+      "result": "Devolvido ao autor para ajustes pela CCJ em maio de 2026.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/concursos-publicos-ccj-admite-proposta-para-ampliar-acessibilidade-para-pcds",
+      "period": "2025"
+    },
+    {
+      "id": "professora-angela",
+      "kind": "project",
+      "code": "005.00346.2025",
+      "title": "Política Municipal de Combate ao Capacitismo",
+      "result": "Devolvido ao autor para ajustes pela CCJ em maio de 2026.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/concursos-publicos-ccj-admite-proposta-para-ampliar-acessibilidade-para-pcds",
+      "period": "2025"
+    },
+    {
+      "id": "angelo-vanhoni",
+      "kind": "project",
+      "code": "014.00016.2026",
+      "title": "Utilidade pública ao Instituto Vozes do Campo e da Cidade",
+      "result": "Devolvido ao autor para ajustes pela CCJ em maio de 2026.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/concursos-publicos-ccj-admite-proposta-para-ampliar-acessibilidade-para-pcds",
+      "period": "2026-S1"
+    },
+    {
+      "id": "meri-martins",
+      "kind": "project",
+      "code": "014.00015.2026",
+      "title": "Utilidade pública à Associação Striker’s House",
+      "result": "Devolvido ao autor para ajustes pela CCJ em maio de 2026.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/concursos-publicos-ccj-admite-proposta-para-ampliar-acessibilidade-para-pcds",
+      "period": "2026-S1"
+    },
+    {
+      "id": "renan-ceschin",
+      "kind": "project",
+      "code": "005.00013.2026",
+      "title": "Radares de poluição sonora",
+      "result": "Solicitada manifestação de outro órgão em maio de 2026.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/concursos-publicos-ccj-admite-proposta-para-ampliar-acessibilidade-para-pcds",
+      "period": "2026-S1"
+    },
+    {
+      "id": "pier-petruzziello",
+      "kind": "project",
+      "code": "005.00030.2026",
+      "title": "Abafadores de ruído e objetos de regulação sensorial",
+      "result": "Solicitada manifestação de outro órgão em maio de 2026.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/concursos-publicos-ccj-admite-proposta-para-ampliar-acessibilidade-para-pcds",
+      "period": "2026-S1"
+    },
+    {
+      "id": "camilla-gonda",
+      "kind": "project",
+      "code": "005.00402.2025",
+      "title": "Mercado Municipal de Créditos de Carbono",
+      "result": "Encaminhado à Procuradoria Jurídica em maio de 2026.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/concursos-publicos-ccj-admite-proposta-para-ampliar-acessibilidade-para-pcds",
+      "period": "2025"
+    },
+    {
+      "id": "lorens-nogueira",
+      "kind": "project",
+      "code": "005.00089.2025",
+      "title": "Mês do Empreendedorismo Feminino",
+      "result": "Transformado em lei no primeiro semestre de 2025.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/numero-de-projetos-de-lei-triplicou-em-2025-na-camara-de-curitiba",
+      "period": "2025"
+    },
+    {
+      "id": "renan-ceschin",
+      "kind": "project",
+      "code": "005.00145.2025",
+      "title": "Festival da Coxinha",
+      "result": "Transformado em lei no primeiro semestre de 2025.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/numero-de-projetos-de-lei-triplicou-em-2025-na-camara-de-curitiba",
+      "period": "2025"
+    }
+  ],
+  "diarias_auditadas": [
+    {
+      "analise": 3,
+      "vereador_id": "tico-kuzma",
+      "processo": "0105/2025",
+      "inicio": "2025-02-12",
+      "fim": "2025-02-14",
+      "empenho": "174/2025",
+      "boletim": "115/2025",
+      "valor_reais": null,
+      "fonte": "https://legado.curitiba.pr.leg.br/transparencia/controladoria-do-legislativo/documentos/relatorio-anual-de-atividades-2025-completo/at_download/file#page=159",
+      "periodo": "2025"
+    },
+    {
+      "analise": 4,
+      "vereador_id": "da-costa",
+      "processo": "0106/2025",
+      "inicio": "2025-02-13",
+      "fim": "2025-02-15",
+      "empenho": "175/2025",
+      "boletim": "120/2025",
+      "valor_reais": null,
+      "fonte": "https://legado.curitiba.pr.leg.br/transparencia/controladoria-do-legislativo/documentos/relatorio-anual-de-atividades-2025-completo/at_download/file#page=159",
+      "periodo": "2025"
+    },
+    {
+      "analise": 5,
+      "vereador_id": "leonidas-dias",
+      "processo": "00107/2025",
+      "inicio": "2025-02-12",
+      "fim": "2025-02-14",
+      "empenho": "176/2025",
+      "boletim": "116/2025",
+      "valor_reais": null,
+      "fonte": "https://legado.curitiba.pr.leg.br/transparencia/controladoria-do-legislativo/documentos/relatorio-anual-de-atividades-2025-completo/at_download/file#page=160",
+      "periodo": "2025"
+    },
+    {
+      "analise": 7,
+      "vereador_id": "carlise-kwiatkowski",
+      "processo": "0114/2025",
+      "inicio": "2025-02-20",
+      "fim": "2025-02-21",
+      "empenho": "195/2025",
+      "boletim": "143/2025",
+      "valor_reais": null,
+      "fonte": "https://legado.curitiba.pr.leg.br/transparencia/controladoria-do-legislativo/documentos/relatorio-anual-de-atividades-2025-completo/at_download/file#page=160",
+      "periodo": "2025"
+    },
+    {
+      "analise": 9,
+      "vereador_id": "olimpio-araujo-junior",
+      "processo": "0119/2025",
+      "inicio": "2025-02-20",
+      "fim": "2025-02-21",
+      "empenho": "197/2025",
+      "boletim": "131/2025",
+      "valor_reais": null,
+      "fonte": "https://legado.curitiba.pr.leg.br/transparencia/controladoria-do-legislativo/documentos/relatorio-anual-de-atividades-2025-completo/at_download/file#page=161",
+      "periodo": "2025"
+    },
+    {
+      "analise": 10,
+      "vereador_id": "bruno-rossi",
+      "processo": "0127/2025",
+      "inicio": "2025-02-12",
+      "fim": "2025-02-14",
+      "empenho": "178/2025",
+      "boletim": "117/2025",
+      "valor_reais": null,
+      "fonte": "https://legado.curitiba.pr.leg.br/transparencia/controladoria-do-legislativo/documentos/relatorio-anual-de-atividades-2025-completo/at_download/file#page=161",
+      "periodo": "2025"
+    },
+    {
+      "analise": 11,
+      "vereador_id": "delegada-tathiana-guzella",
+      "processo": "0239/2025",
+      "inicio": "2025-03-24",
+      "fim": "2025-03-26",
+      "empenho": "306/2025",
+      "boletim": "289/2025",
+      "valor_reais": null,
+      "fonte": "https://legado.curitiba.pr.leg.br/transparencia/controladoria-do-legislativo/documentos/relatorio-anual-de-atividades-2025-completo/at_download/file#page=161",
+      "periodo": "2025"
+    },
+    {
+      "analise": 13,
+      "vereador_id": "carlise-kwiatkowski",
+      "processo": "00293/2025",
+      "inicio": "2025-03-24",
+      "fim": "2025-03-26",
+      "empenho": "0308/2025",
+      "boletim": "0291/2025",
+      "valor_reais": null,
+      "fonte": "https://legado.curitiba.pr.leg.br/transparencia/controladoria-do-legislativo/documentos/relatorio-anual-de-atividades-2025-completo/at_download/file#page=162",
+      "periodo": "2025"
+    },
+    {
+      "analise": 14,
+      "vereador_id": "rafaela-lupion",
+      "processo": "00294/2025",
+      "inicio": "2025-03-24",
+      "fim": "2025-03-25",
+      "empenho": "0309/2025",
+      "boletim": "0292/2025",
+      "valor_reais": null,
+      "fonte": "https://legado.curitiba.pr.leg.br/transparencia/controladoria-do-legislativo/documentos/relatorio-anual-de-atividades-2025-completo/at_download/file#page=162",
+      "periodo": "2025"
+    },
+    {
+      "analise": 15,
+      "vereador_id": "camilla-gonda",
+      "processo": "00304/2025",
+      "inicio": "2025-03-24",
+      "fim": "2025-03-26",
+      "empenho": "0313/2025",
+      "boletim": "0293/2025",
+      "valor_reais": null,
+      "fonte": "https://legado.curitiba.pr.leg.br/transparencia/controladoria-do-legislativo/documentos/relatorio-anual-de-atividades-2025-completo/at_download/file#page=162",
+      "periodo": "2025"
+    },
+    {
+      "analise": 16,
+      "vereador_id": "vanda-de-assis",
+      "processo": "00306/2025",
+      "inicio": "2025-03-24",
+      "fim": "2025-03-26",
+      "empenho": "0316/2025",
+      "boletim": "0294/2025",
+      "valor_reais": null,
+      "fonte": "https://legado.curitiba.pr.leg.br/transparencia/controladoria-do-legislativo/documentos/relatorio-anual-de-atividades-2025-completo/at_download/file#page=163",
+      "periodo": "2025"
+    },
+    {
+      "analise": 17,
+      "vereador_id": "andressa-bianchessi",
+      "processo": "00310/2025",
+      "inicio": "2025-03-24",
+      "fim": "2025-03-26",
+      "empenho": "0312/2025",
+      "boletim": "0295/2025",
+      "valor_reais": null,
+      "fonte": "https://legado.curitiba.pr.leg.br/transparencia/controladoria-do-legislativo/documentos/relatorio-anual-de-atividades-2025-completo/at_download/file#page=163",
+      "periodo": "2025"
+    },
+    {
+      "analise": 18,
+      "vereador_id": "lais-leao",
+      "processo": "00311/2025",
+      "inicio": "2025-03-24",
+      "fim": "2025-03-25",
+      "empenho": "0310/2025",
+      "boletim": "0296/2025",
+      "valor_reais": null,
+      "fonte": "https://legado.curitiba.pr.leg.br/transparencia/controladoria-do-legislativo/documentos/relatorio-anual-de-atividades-2025-completo/at_download/file#page=163",
+      "periodo": "2025"
+    },
+    {
+      "analise": 20,
+      "vereador_id": "giorgia-prates-mandata-preta",
+      "processo": "00323/2025",
+      "inicio": "2025-03-24",
+      "fim": "2025-03-26",
+      "empenho": "0314/2025",
+      "boletim": "0298/2025",
+      "valor_reais": null,
+      "fonte": "https://legado.curitiba.pr.leg.br/transparencia/controladoria-do-legislativo/documentos/relatorio-anual-de-atividades-2025-completo/at_download/file#page=164",
+      "periodo": "2025"
+    },
+    {
+      "analise": 21,
+      "vereador_id": "da-costa",
+      "processo": "00363/2025",
+      "inicio": "2025-03-25",
+      "fim": "2025-03-27",
+      "empenho": "0370/2025",
+      "boletim": "0324/2025",
+      "valor_reais": null,
+      "fonte": "https://legado.curitiba.pr.leg.br/transparencia/controladoria-do-legislativo/documentos/relatorio-anual-de-atividades-2025-completo/at_download/file#page=164",
+      "periodo": "2025"
+    },
+    {
+      "analise": 31,
+      "vereador_id": "leonidas-dias",
+      "processo": "00503/2025",
+      "inicio": "2025-05-06",
+      "fim": "2025-05-09",
+      "empenho": "0462/2025",
+      "boletim": "0541/2025",
+      "valor_reais": null,
+      "fonte": "https://legado.curitiba.pr.leg.br/transparencia/controladoria-do-legislativo/documentos/relatorio-anual-de-atividades-2025-completo/at_download/file#page=167",
+      "periodo": "2025"
+    },
+    {
+      "analise": 34,
+      "vereador_id": "bruno-rossi",
+      "processo": "00668/2025",
+      "inicio": "2025-05-19",
+      "fim": "2025-05-22",
+      "empenho": "0513/2025 e 0515/2025",
+      "boletim": "0596/2025 e 0603/2025",
+      "valor_reais": null,
+      "fonte": "https://legado.curitiba.pr.leg.br/transparencia/controladoria-do-legislativo/documentos/relatorio-anual-de-atividades-2025-completo/at_download/file#page=168",
+      "periodo": "2025"
+    },
+    {
+      "analise": 40,
+      "vereador_id": "guilherme-kilter",
+      "processo": "1009/2025",
+      "inicio": "2025-08-14",
+      "fim": "2025-08-15",
+      "empenho": "758/2025",
+      "boletim": "992/2025",
+      "valor_reais": null,
+      "fonte": "https://legado.curitiba.pr.leg.br/transparencia/controladoria-do-legislativo/documentos/relatorio-anual-de-atividades-2025-completo/at_download/file#page=170",
+      "periodo": "2025"
+    },
+    {
+      "analise": 41,
+      "vereador_id": "delegada-tathiana-guzella",
+      "processo": "1137/2025",
+      "inicio": "2025-09-08",
+      "fim": "2025-09-12",
+      "empenho": "835/2025",
+      "boletim": "1098/2025",
+      "valor_reais": null,
+      "fonte": "https://legado.curitiba.pr.leg.br/transparencia/controladoria-do-legislativo/documentos/relatorio-anual-de-atividades-2025-completo/at_download/file#page=171",
+      "periodo": "2025"
+    },
+    {
+      "analise": 42,
+      "vereador_id": "carlise-kwiatkowski",
+      "processo": "1327/2025",
+      "inicio": "2025-09-22",
+      "fim": "2025-09-23",
+      "empenho": "852/2025",
+      "boletim": "1166/2025",
+      "valor_reais": null,
+      "fonte": "https://legado.curitiba.pr.leg.br/transparencia/controladoria-do-legislativo/documentos/relatorio-anual-de-atividades-2025-completo/at_download/file#page=171",
+      "periodo": "2025"
+    },
+    {
+      "analise": 50,
+      "vereador_id": "carlise-kwiatkowski",
+      "processo": "1504/2025",
+      "inicio": "2025-10-27",
+      "fim": "2025-10-28",
+      "empenho": "971/2025",
+      "boletim": "1363/2025",
+      "valor_reais": null,
+      "fonte": "https://legado.curitiba.pr.leg.br/transparencia/controladoria-do-legislativo/documentos/relatorio-anual-de-atividades-2025-completo/at_download/file#page=174",
+      "periodo": "2025"
+    },
+    {
+      "analise": 53,
+      "vereador_id": "professora-angela",
+      "processo": "1505/2025",
+      "inicio": "2025-11-12",
+      "fim": "2025-11-16",
+      "empenho": "989/2025",
+      "boletim": "1425/2025",
+      "valor_reais": null,
+      "fonte": "https://legado.curitiba.pr.leg.br/transparencia/controladoria-do-legislativo/documentos/relatorio-anual-de-atividades-2025-completo/at_download/file#page=175",
+      "periodo": "2025"
+    },
+    {
+      "analise": 56,
+      "vereador_id": "giorgia-prates-mandata-preta",
+      "processo": "1606/2025",
+      "inicio": "2025-11-24",
+      "fim": "2025-11-26",
+      "empenho": "1023/2025",
+      "boletim": "1454/2025",
+      "valor_reais": null,
+      "fonte": "https://legado.curitiba.pr.leg.br/transparencia/controladoria-do-legislativo/documentos/relatorio-anual-de-atividades-2025-completo/at_download/file#page=176",
+      "periodo": "2025"
+    },
+    {
+      "analise": 57,
+      "vereador_id": "vanda-de-assis",
+      "processo": "1611/2025",
+      "inicio": "2025-11-24",
+      "fim": "2025-11-25",
+      "empenho": "1024/2025",
+      "boletim": "1455/2025",
+      "valor_reais": null,
+      "fonte": "https://legado.curitiba.pr.leg.br/transparencia/controladoria-do-legislativo/documentos/relatorio-anual-de-atividades-2025-completo/at_download/file#page=177",
+      "periodo": "2025"
+    },
+    {
+      "analise": 60,
+      "vereador_id": "giorgia-prates-mandata-preta",
+      "processo": "1650/2025",
+      "inicio": "2025-12-10",
+      "fim": "2025-12-14",
+      "empenho": "1115/2025",
+      "boletim": "1545/2025",
+      "valor_reais": null,
+      "fonte": "https://legado.curitiba.pr.leg.br/transparencia/controladoria-do-legislativo/documentos/relatorio-anual-de-atividades-2025-completo/at_download/file#page=178",
+      "periodo": "2025"
+    },
+    {
+      "analise": 1,
+      "vereador_id": "lais-leao",
+      "processo": "34/2026",
+      "inicio": "2026-02-24",
+      "fim": "2026-02-27",
+      "empenho": "177/2026",
+      "boletim": "132/2026",
+      "valor_reais": null,
+      "fonte": "https://fliphtml5.com/mrbuv/rxkm/#p=152",
+      "periodo": "2026-S1"
+    },
+    {
+      "analise": 5,
+      "vereador_id": "andressa-bianchessi",
+      "processo": "191/2026",
+      "inicio": "2026-03-10",
+      "fim": "2026-03-12",
+      "empenho": "233/2026",
+      "boletim": "228/2026",
+      "valor_reais": null,
+      "fonte": "https://fliphtml5.com/mrbuv/rxkm/#p=153",
+      "periodo": "2026-S1"
+    },
+    {
+      "analise": 10,
+      "vereador_id": "tico-kuzma",
+      "processo": "343/2026",
+      "inicio": "2026-04-09",
+      "fim": "2026-04-16",
+      "empenho": "326/2026",
+      "boletim": "365/2026",
+      "valor_reais": null,
+      "fonte": "https://fliphtml5.com/mrbuv/rxkm/#p=155",
+      "periodo": "2026-S1"
+    },
+    {
+      "analise": 18,
+      "vereador_id": "lais-leao",
+      "processo": "425/2026",
+      "inicio": "2026-04-14",
+      "fim": "2026-04-14",
+      "empenho": "336/2026",
+      "boletim": "394/2026",
+      "valor_reais": null,
+      "fonte": "https://fliphtml5.com/mrbuv/rxkm/#p=159",
+      "periodo": "2026-S1"
+    },
+    {
+      "analise": 25,
+      "vereador_id": "tico-kuzma",
+      "processo": "740/2026",
+      "inicio": "2026-06-19",
+      "fim": "2026-06-23",
+      "empenho": "585/2026",
+      "boletim": "734/2026",
+      "valor_reais": null,
+      "fonte": "https://fliphtml5.com/mrbuv/rxkm/#p=161",
+      "periodo": "2026-S1"
     }
   ]
 }

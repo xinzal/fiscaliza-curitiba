@@ -12,7 +12,9 @@ class TestBuild(unittest.TestCase):
    w=csv.DictWriter(f,fieldnames=list(row));
    if f.tell()==0:w.writeheader()
    w.writerow(row)
- def test_base(self): self.assertEqual(len(self.base['people']),44);self.assertEqual(len(self.base['records']),28);self.assertEqual(len(self.base['evidencias']),113);self.assertTrue(all(p['cost'] is None for p in self.base['people']))
+ def test_base(self): self.assertEqual(len(self.base['people']),44);self.assertGreaterEqual(len(self.base['records']),147);self.assertEqual(len(self.base['evidencias']),158);self.assertTrue(all(p['cost'] is None for p in self.base['people']))
+ def test_diarias(self):
+  rows=[x for x in self.base['records'] if x['field']=='travel_processes' and x['period']=='2025']; self.assertEqual(len(rows),44); self.assertEqual(sum(x['value'] for x in rows),25); self.assertEqual(sum(x['value']>0 for x in rows),15); self.assertEqual(next(x['value'] for x in rows if x['id']=='carlise-kwiatkowski'),4); self.assertEqual(next(x['value'] for x in rows if x['id']=='angelo-vanhoni'),0); self.assertTrue(all(x['valor_reais'] is None for x in self.base['diarias_auditadas'])); self.assertEqual(sum(x['value'] for x in self.base['records'] if x['field']=='travel_processes' and x['period']=='2026-S1'),5)
  def test_import(self): self.add();self.assertEqual(next(r['value'] for r in assemble(self.root)['records'] if r['id']==self.base['people'][0]['id'] and r['field']=='salary'),100.25)
  def test_zero(self): self.add(valor='0');self.assertEqual(next(r['value'] for r in assemble(self.root)['records'] if r['id']==self.base['people'][0]['id'] and r['field']=='salary'),0)
  def test_duplicate(self): self.add();self.add();self.assertRaises(ValueError,assemble,self.root)

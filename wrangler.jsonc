@@ -1,7 +1,1 @@
-{
-  "name": "fiscaliza-curitiba",
-  "compatibility_date": "2026-12-07",
-  "assets": {
-    "directory": "./public"
-  }
-}
+{"name":"fiscaliza-curitiba","compatibility_date":"2026-12-07","assets":{"directory":"./public"},"workers_dev":true}

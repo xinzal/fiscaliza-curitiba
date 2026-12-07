@@ -18,3 +18,22 @@
 - Perfis com três indicadores principais, detalhes recolhíveis, fontes junto a cada registro e navegação responsiva. Páginas estáticas também reorganizadas.
 - Área de atividade com busca, filtros e carregamento em lotes de oito. Comparador mais compacto.
 - Referência documental sobre ausência de verba de gabinete e limites de cargos; valores efetivamente pagos permanecem não verificados. Nenhum ranking de eficiência publicado.
+
+## 0.9
+- Adicionados 45 vínculos de autoria a proposições com fonte oficial; 158 evidências e 59 agregados importados. Contagens documentais de protocolos distintos exibidas como limites inferiores, não totais.
+- Links diretos para os painéis de 2025/2026 e página de serviços de transparência.
+- 11 testes unitários, busca, comparador, CSV, perfil, filtros, paginação e seis larguras aprovados localmente. Acesso ao site hospedado e à folha dinâmica não confirmado neste ambiente.
+
+## 0.10
+- 25 processos de diárias auditados, com fonte, datas e referências de empenho e pagamento; 44 contagens documentais conciliadas.
+- Integração ao perfil, comparador e CSV. Não foram obtidos valores efetivamente pagos.
+
+Também foram conciliados os cinco processos de diárias do primeiro semestre de 2026 (44 contagens adicionais, três vereadores com processos no anexo). O CSV contém os 30 processos dos dois períodos.
+
+Subsídios legais de 2026 confirmados no Ato da Mesa nº 1/2026 (R$ 21.398,56; presidência R$ 25.086,36), separados de pagamentos efetivos.
+
+## 0.11 — robô de coleta pública experimental
+- Chromium via GitHub Actions, leitura de tabelas e dados incorporados de Infogram, CSV explícito e tentativa de reconciliação de extratos de empenho.
+- Fonte Betha adicional, diagnóstico do TCE e Power BI, relatório por execução.
+- Validação estrutural de agregados parciais, preservação dos dados anteriores, commit apenas se houver campos novos, modo diagnóstico.
+- Nenhum novo pagamento ou total real foi obtido nesta execução local (rede indisponível). A coleta ao vivo é pendente.

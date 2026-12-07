@@ -10,3 +10,15 @@
 
 ### 0.8
 11 testes unitários passaram (incluindo importação e registros de evidência); navegador Chromium via Playwright: busca, perfis, comparador com quatro pessoas, CSV, troca de período e largura geral em seis resoluções. Teste adicional `tests/profile_check.py`: perfil Angelo Vanhoni, abertura e fechamento das seções, largura do diálogo aberto em seis resoluções, busca por evidência, filtro de votação, paginação e ausência de erros JS. A navegação file:// é bloqueada no ambiente de teste; HTML carregado diretamente via set_content. Não comprova publicação ou coleta automatizada externa.
+
+## Versão 0.9
+Executados localmente: `python -m unittest discover -s tests -v` (11/11), `python scripts/build.py`, `python tests/browser_check.py`, `python tests/profile_check.py` (OK; 360, 390, 768, 1024, 1440, 1920 px). Sem validação ao vivo de portais dinâmicos ou da publicação na conta do usuário.
+
+0.10: 12 testes unitários aprovados; 6 larguras de navegador sem overflow da página, busca, comparador, CSV e dois perfis com contagem e remuneração legal conferidos.
+
+## 0.11
+- 20 testes unitários aprovados, incluindo oito novos testes do coletor (tabelas, períodos, CSV, valores pagos, duplicidade e conflitos, validação da origem e integração da base).
+- Build real gerou 44 perfis e 147 registros manuais preservados. O navegador local validou 38 cards ativos, busca, perfis, comparador de quatro pessoas, CSV e seis larguras sem overflow do documento. YAML analisado localmente.
+- Rede local não resolve os domínios oficiais; o coletor não foi executado ao vivo e nenhum novo valor real foi incorporado. GitHub Actions e deploy externo não foram executados nesta conta. Fixtures de testes não entram na base de produção.
+
+- Chromium: fixture HTML inserida com set_content, extração DOM via Playwright e normalização de seis linhas sintéticas aprovadas. A tentativa de navegar até URL pública interceptada foi bloqueada pelo administrador do ambiente; não testou acesso externo.

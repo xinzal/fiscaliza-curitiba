@@ -1,9 +1,34 @@
-# Fiscaliza Curitiba 0.5
+# Fiscaliza Curitiba 0.11 — coleta pública experimental
 
-Observatório cívico independente. Versão incremental construída sobre a identidade visual 0.4. Não é site oficial. Sem cadastro, APIs pagas, servidor de aplicação ou rastreadores próprios. O HTML funciona com dados incorporados, inclusive offline.
+Observatório cívico independente, não oficial. Mantém o visual da versão 0.10 e os dados documentais anteriores. A coleta não foi testada ao vivo a partir deste ambiente. O primeiro teste real será no GitHub Actions. Não há promessa de completar todos os campos automaticamente.
 
-## Executar
-Python 3.10+ (somente biblioteca padrão). Na raiz do projeto:
+## Instalar no repositório existente (sem computador ligado)
+1. Extraia o ZIP. Abra a pasta extraída e envie seu conteúdo à raiz do repositório público `xinzal/fiscaliza-curitiba` pelo GitHub. Envie as pastas `data`, `public`, `scripts`, `tests` e os arquivos de raiz. Preserve seus outros arquivos de configuração. O `wrangler.jsonc` deste pacote usa `./public` e o nome `fiscaliza-curitiba`, compatível com o deploy atual.
+2. Verifique que `scripts/collect_public.py`, `requirements-coleta.txt`, `public/index.html` e `.github/workflows/atualizar-dados.yml` existem no GitHub. Se a pasta oculta `.github` não aparecer, use Add file > Create new file, digite `.github/workflows/atualizar-dados.yml` no nome do arquivo e cole o conteúdo do YAML fornecido separadamente. Se o arquivo já existir, edite-o em vez de criar outro workflow.
+3. No GitHub, abra Actions > Coletar dados publicos e atualizar site > Run workflow > main (ou a branch padrão). Marque `publicar` para publicar somente novos campos que passem pelos critérios estruturais; desmarque para executar em modo diagnóstico. O workflow só roda em repositório público, na branch padrão, usando executores padrão gratuitos. Se estiver desativado, habilite Actions nas configurações do repositório. O job solicita `contents: write`; se uma política bloquear o push, verifique Settings > Actions > General > Workflow permissions e regras da branch. Não compartilhe credenciais.
+4. Abra a execução em Actions, Summary. Veja quantos candidatos, novos registros, divergências e pagamentos foram identificados. Na seção Artifacts, baixe `relatorio-coleta` (arquivo `coleta.json`). Se não houver novos registros, o workflow preservará o site anterior e não fará commit. Não interpretar um workflow verde como confirmação de coleta completa. Se aparecer erro, abra a etapa específica e veja o log.
+5. Se houver commit novo, confira se a integração Git da Cloudflare publicou essa versão. Caso não publique automaticamente, use o painel da Cloudflare para refazer o deploy da branch principal. Não é necessário mudar o Worker, contratar plano ou criar outro site.
+
+O agendamento é diário às 10:23 UTC (7:23 em Curitiba); atrasos ou suspensão por inatividade podem ocorrer. Não precisa deixar o PC ligado. O GitHub limita recursos conforme seus termos; não ative executores pagos, armazenamento adicional pago, nem serviços de terceiros com cobrança. Relatórios de execução têm retenção de sete dias.
+
+## Escopo efetivamente implementado
+- Infogram: leitura do conteúdo incorporado público (`window.infographicData`) e tabelas DOM, com reconhecimento de cabeçalhos, nomes e períodos. Registros são parciais. O painel de 2026 precisa indicar primeiro semestre; o ano sozinho não basta.
+- EloWeb e Betha: navegador Chromium, tabelas HTML/ARIA e tentativa de baixar CSV usando controles públicos explícitos. A folha só é interpretada se houver entidade, cargo, nome, competência e valor líquido explicitamente pago. Gabinete exige vínculo explícito com o vereador. Valores líquidos não são custo bruto. Não publica nomes de assessores ou documentos pessoais.
+- Extratos de empenhos: consulta dos 30 números auditados na base. Exige órgão, credor, natureza de diária, número, movimentos pagos no período e reconciliação com total pago. Registra apenas mínimos documentais, nunca deduz zero de ausência de resultado.
+- TCE-PR/Power BI: teste de acessibilidade e estrutura. Exportação integral, filtros e tratamento de arquivos específicos ainda precisam de validação e adaptador; não há coletor completo de TCE neste pacote.
+- Não há nova coleta integral de SPL, votação ou frequência neste pacote. Os dados documentais anteriores permanecem. Não contorna CAPTCHA nem autenticação. Não usa endpoints privados.
+
+A fonte pode mudar e os formatos reais podem ser diferentes. O script usa cabeçalhos restritos para evitar atribuições incorretas. Uma consulta que não encaixa no formato é deixada sem registros. Os campos financeiros não são preenchidos por estimativas.
+
+## Validação, publicação e privacidade
+`data/base.json` preserva o snapshot de 44 perfis, 533 linhas de frequência documental, 158 evidências e 30 processos de diárias auditadas, além dos 147 indicadores importados. `data/automatic.json` só é criado se a coleta encontrar novos registros; eles são marcados como parciais, com URL, data e critério. Entradas manuais revisadas têm precedência. O robô não substitui um indicador anterior divergente; registra a divergência para revisão. Não somar períodos, etapas de empenho ou totais incompatíveis. Não deduzir gastos totais, presença física, votos ausentes ou nota de eficiência.
+
+O relatório de execução contém somente agregados parlamentares, links e diagnósticos de colunas reconhecidas, não respostas HTTP brutas, CPF, dados bancários ou nomes de assessores. Arquivos CSV baixados são temporários e não são versionados. `reports/` fica fora do Git. A validação é estrutural e de escopo; a fonte e a cobertura ainda devem ser conferidas antes de usar o indicador em rankings definitivos.
+
+Os períodos atualmente suportados na interface continuam 2025 e primeiro semestre de 2026; não se trata de cobertura atualizada de todo o ano de 2026. O IDP geral fica indisponível até validação de metodologia e cobertura. Perfis e valores não foram revalidados integralmente neste pacote. A implantação na conta do usuário depende do envio do pacote e execução do workflow.
+
+## Executar localmente (opcional)
+Python 3.12 ou compatível. Na raiz:
 
 ```sh
 python -m unittest discover -s tests -v
@@ -11,28 +36,14 @@ python scripts/build.py
 python -m http.server 8000 --directory public
 ```
 
-Abra http://localhost:8000. Também é possível abrir `public/index.html` diretamente. Em Windows pode ser necessário usar `py` em vez de `python`.
+Para testar coleta com rede pública e Chromium (não necessário para usuário do GitHub Actions):
 
-## Publicar sem pagar
-1. Crie conta gratuita no GitHub e repositório público `fiscaliza-curitiba` (não use repositório privado para a automação proposta). Suba os arquivos desta pasta, incluindo `.github`. Não inclua dados pessoais, credenciais ou arquivos brutos com informações desnecessárias.
-2. Crie conta gratuita na Cloudflare. Em Workers & Pages, escolha Pages e conexão Git, autorize apenas o repositório. Use branch principal, framework None, comando de build vazio (os arquivos já estão gerados), diretório de saída `public`. Não habilite Workers pagos, domínio próprio ou complementos pagos. Escolha subdomínio pages.dev disponível.
-3. Em GitHub > Actions, habilite o workflow e, se necessário, permita escrita do GITHUB_TOKEN nas configurações de Actions do repositório. Execute manualmente e verifique o log. A rotina também tem agendamento diário; GitHub pode atrasar ou suspender agendamentos em repositórios inativos. Verifique se o push automatizado dispara o deploy na Cloudflare; caso não, use o deploy manual gratuito. Não foi testado em uma conta real.
-4. Confirme HTTPS, funcionamento dos perfis e compartilhamento no endereço publicado. Só então divulgue. As condições dos serviços gratuitos podem mudar. Não habilite cobrança automática.
+```sh
+python -m pip install -r requirements-coleta.txt
+python -m playwright install chromium
+python scripts/collect_public.py
+```
 
-Documentação: https://developers.cloudflare.com/pages/functions/pricing/ e https://docs.github.com/en/actions/concepts/billing-and-usage .
+Para incorporar novos indicadores parciais e reconstruir: `python scripts/collect_public.py --apply` seguido de `python scripts/build.py`.
 
-## Dados e operação
-`data/base.json`: snapshot herdado de 44 pessoas (38 em exercício), destaques de requerimentos de 2025 e novos totais documentais de 2025 e primeiro semestre de 2026. Não representa uma coleta completa dos mandatos. `scripts/build.py` valida entradas e gera `public/`, incluindo 44 páginas individuais. `scripts/check_sources.py` verifica páginas documentais, e `scripts/collect_totals.py` extrai números de três artigos fixos e sinaliza divergências; não publica mudanças sem revisão. Não descobrem automaticamente novos períodos nem coletam folha, presença ou votação. Uma falha de acesso não sobrescreve a base anterior.
-
-`data/imports/modelo.csv` é o cabeçalho do formato normalizado. Copie para outro CSV em `data/imports/` e preencha após obter e conferir documentação oficial. Cada linha contém um agregado individual por indicador e período, não uma transação. Valores decimais usam ponto, sem separador de milhares. Campos: vereador_id (use IDs de base.json), indicador (cost, salary, staff, travel, projects, approved, attendance, information, city, other), periodo (2025 ou 2026-S1), valor, fonte (URL HTTPS oficial), criterio (definição e escopo), data_coleta (AAAA-MM-DD), cobertura (completa ou parcial), revisado (sim). A validação é estrutural, não certifica a autenticidade da fonte. Não use dados de teste em arquivos de produção.
-
-Não some empenhado, liquidado e pago. Não calcule cost somando salário, folha ou diárias sem conferir sobreposição e escopo. Ausência de dado é null. Não use informações de cadastro atual como histórico partidário. Ranking geral e IDP estão deliberadamente indisponíveis até validar universo elegível, período de exercício, metodologia e comparabilidade. Dados de fontes com CAPTCHA ou aplicações JS dependem de exportação autorizada ou resposta do SIC. Não contorne restrições.
-
-## Limitações
-Não há base individual completa de gastos, folha, presença, proposições, votos nominais ou períodos de exercício. As páginas respectivas mostram estados de indisponibilidade e links. Sem notas inventadas. O monitor não atualiza automaticamente valores de fontes protegidas. Histórico por matéria, importação de transações, cálculo do IDP, ranking geral, auditoria de acessibilidade WCAG, canal próprio de correções e publicação em contas reais ainda pendentes. CSP usa scripts e estilos inline para manter a versão de arquivo único; antes de produção, considerar extração e hashes. Sitemap e URLs canônicas dependem do domínio final. Os perfis estáticos complementam o painel interativo, não substituem a coleta. Não foram testados todos os links externos, impressão e compartilhamento em ambiente hospedado.
-
-## Frequência documental
-A seção Frequência contém registros da primeira página dos 14 relatórios públicos de 2025 e fevereiro–maio de 2026, com fontes por linha. A coluna conjunta não permite inferir presença física. As inconsistências foram mantidas; nenhum ranking foi calculado. A coleta desta base foi manual, não automatizada.
-
-### Versão 0.8
-Os perfis organizam remuneração, frequência, atividade e votações em seções expansíveis. A seção Projetos e votações permite pesquisar registros documentais parciais. Os registros não representam a totalidade da produção; não inferir votos, pagamentos ou presenças ausentes. Consulte as fontes nos registros. O painel financeiro individual depende de dados efetivamente pagos ainda não extraídos. Para gerar a versão estática: `python scripts/build.py`. Publique a pasta `public/`. 
+Fontes: [links de transparência da Câmara](https://legado.curitiba.pr.leg.br/transparencia/portal-da-transparencia/links), [painel TCE](https://www.tce.pr.gov.br/noticias/tce-pr-lanca-painel-com-as-informacoes-sobre-diarias-nos-399-municipios-do-estado/12396/N.htm), [GitHub Actions](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax), [Cloudflare Git integration](https://developers.cloudflare.com/workers/ci-cd/builds/git-integration/).
