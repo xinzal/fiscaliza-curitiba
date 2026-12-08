@@ -17,7 +17,7 @@ jobs:
   atualizar:
     if: github.event.repository.private == false && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
     runs-on: ubuntu-24.04
-    timeout-minutes: 35
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -67,6 +67,15 @@ jobs:
             python scripts/collect_public.py --finance-only
           fi
           python scripts/summarize_collection.py >> "$GITHUB_STEP_SUMMARY"
+      - name: Consultar folha mensal Betha
+        env:
+          PUBLICAR: ${{ github.event_name == 'schedule' || inputs.publicar }}
+        run: |
+          if [ "$PUBLICAR" = "true" ]; then
+            python scripts/betha_folha.py --apply >> "$GITHUB_STEP_SUMMARY"
+          else
+            python scripts/betha_folha.py >> "$GITHUB_STEP_SUMMARY"
+          fi
       - name: Testar e reconstruir
         run: |
           python -m unittest discover -s tests -v
@@ -83,12 +92,13 @@ jobs:
             reports/requerimentos.json
             reports/cobertura.json
             reports/coleta.json
+            reports/betha_folha.json
           retention-days: 3
           if-no-files-found: warn
       - name: Publicar somente dados modificados
         if: github.event_name == 'schedule' || inputs.publicar
         run: |
-          for file in data/painel_automatico.json data/requerimentos_automaticos.json data/automatic.json; do
+          for file in data/painel_automatico.json data/requerimentos_automaticos.json data/automatic.json data/tce_camara.json data/folhas_mensais.json; do
             if [ -f "$file" ]; then git add "$file"; fi
           done
           if git diff --cached --quiet; then
