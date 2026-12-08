@@ -134,27 +134,112 @@ def fetch(cid,month,get=request):
     digest=hashlib.sha256(json.dumps(sorted(allrows,key=lambda h:str(h["id"])),sort_keys=True,ensure_ascii=False).encode()).hexdigest()
     return rows,digest
 
-def aggregate(council,staff,people):
-    aliases={norm(p['name']):(p['id'],p['name']) for p in people}
+
+# Nomes civis e formas de lotação confirmados no XLSX oficial Servidores,
+# exportado em 08/12/2026. Inclui vínculos encerrados e afastados.
+# Somente nomes de agentes políticos; nenhum dado pessoal de assessores.
+CIVIL_ALIASES = {
+    'ALEXANDRE LEPREVOST': 'alexandre-leprevost',
+    'ANDRESSA ELI BIANCHESSI DE OLIVEIRA': 'andressa-bianchessi',
+    'ANGELA ALVES MACHADO': 'professora-angela',
+    'ANGELO CARLOS VANHONI': 'angelo-vanhoni',
+    'ANTONIA VANDECIA DE ASSIS': 'vanda-de-assis',
+    'ANTONIO CARLOS DO CARMO': 'toninho-da-farmacia',
+    'BRUNO PELLEGRINO DA ROCHA ROSSI': 'bruno-rossi',
+    'BRUNO RICARDO SECCO SOUZA': 'bruno-secco',
+    'CAMILLA DE MORAES GONDA': 'camilla-gonda',
+    'CARLISE APARECIDA KWIATKOWSKI': 'carlise-kwiatkowski',
+    'CARLOS MAURO BOBATO': 'mauro-bobato',
+    'DALTON JOSE BORBA': 'dalton-borba',
+    'EDER FABIANO BORGES ADAO': 'eder-borges',
+    'EULER DE FREITAS SILVA JUNIOR': 'professor-euler',
+    'FERNANDO HENRIQUE FERREIRA KLINGER': 'fernando-klinger',
+    'GILBERTO PIRES DOS SANTOS': 'beto-moraes',
+    'GIORGIA PRATES': 'giorgia-prates-mandata-preta',
+    'GIORGIA TAIS XAVIER PRATES': 'giorgia-prates-mandata-preta',
+    'GUILHERME FERREIRA KILTER LIRA': 'guilherme-kilter',
+    'GUSTAVO SILVEIRA DA COSTA': 'da-costa',
+    'HERNANI DA SILVA': 'hernani',
+    'INDIARA BARBOSA CUSTODIO': 'indiara-barbosa',
+    'JASON GOULART': 'jasson-goulart',
+    'JOAO CARLOS RODRIGUES': 'joao-da-5-irmaos',
+    'JOAO VICTOR MATTOS LEAO BETTEGA': 'joao-bettega',
+    'JOSE ORTIZ LINS': 'zezinho-sabara',
+    'LAIS ROCHA LEAO': 'lais-leao',
+    'LEONIDAS EDSON KUZMA': 'tico-kuzma',
+    'LEONIDAS NERY DIAS': 'leonidas-dias',
+    'LORENS DE LIMA NOGUEIRA': 'lorens-nogueira',
+    'LUCIANO CRUZ CARVALHO': 'luciano-carvalho',
+    'MARCELO TSCHA FACHINELLO': 'marcelo-fachinello',
+    'MARCOS ANTONIO VIEIRA': 'marcos-vieira',
+    'MARCOS RENAN DE MATTOS CESCHIN': 'renan-ceschin',
+    'MARIA AMALIA BARROS TORTATO': 'amalia-tortato',
+    'MATTEUS HENRIQUE DE OLIVEIRA': 'matteus-henrique',
+    'MERI JANE VIDAL MARTINS': 'meri-martins',
+    'NORIYASSU KAWAHARA SETO TAKEGUMA': 'nori-seto',
+    'OLIMPIO PEREIRA DE ARAUJO JUNIOR': 'olimpio-araujo-junior',
+    'PIERPAOLO PETRUZZIELLO': 'pier-petruzziello',
+    'RAFAELA MARCHIORATO LUPION MELLO CANTERGIANI': 'rafaela-lupion',
+    'RODRIGO MARCIAL LEDRA RIBEIRO': 'rodrigo-marcial',
+    'SERGIO RENATO BUENO BALAGUER': 'serginho-do-posto',
+    'SIDNEI JOSE TOALDO': 'sidnei-toaldo',
+    'TANIA MARA ABRAO GUERREIRO': 'sargento-tania-guerreiro',
+    'TATHIANA LAIZ GUZELLA': 'delegada-tathiana-guzella',
+    'TIAGO ZEGLIN': 'tiago-zeglin',
+}
+# Prefixos explícitos de gabinete nominal; estruturas da Mesa, blocos e
+# lideranças não são atribuídos a vereadores individualmente.
+CABINET_PREFIX = re.compile(r'^(?:GAB\.\s*VER\.?|GABINETE\s+(?:(?:DO|DA|DE)\s+)?VEREADOR(?:A)?)(?:\s+|\s*[-:]\s*)(.*)$')
+
+def roster_aliases(people):
     names={p['id']:p['name'] for p in people}
-    for alias,pid in [('MANDATA PRETA','giorgia-prates-mandata-preta'),('ZEZINHO DO SABARA','zezinho-sabara'),('LEONIDAS EDSON KUZMA','tico-kuzma')]:
-        if pid in names:aliases[alias]=(pid,names[pid])
+    aliases={}
+    def add(k,pid):
+        if pid not in names:return
+        value=(pid,names[pid]); key=norm(k)
+        if key in aliases and aliases[key]!=value:raise Invalid('Nome parlamentar ambíguo no cadastro')
+        aliases[key]=value
+    for p in people:add(p['name'],p['id'])
+    for k,pid in CIVIL_ALIASES.items():add(k,pid)
+    for k,pid in [('MANDATA PRETA','giorgia-prates-mandata-preta'),('ZEZINHO DO SABARA','zezinho-sabara')]:add(k,pid)
+    return aliases
+
+def identify_cabinet(org,aliases):
+    match=CABINET_PREFIX.fullmatch(norm(org))
+    if not match:
+        if re.match(r'^(?:GAB\.\s*VER\.?|GABINETE\s+(?:(?:DO|DA|DE|DOS|DAS)\s+)?VEREADOR(?:A)?(?:ES|AS)?)(?:\s|$)',norm(org)):
+            raise Invalid('Lotação parlamentar sem identificação nominal: '+norm(org))
+        return None
+    label=match[1].strip(' -:'); civil,sep,rest=label.partition('(')
+    civil=norm(civil); by_civil=aliases.get(civil)
+    if not sep:
+        if by_civil:return by_civil
+        raise Invalid('Lotação parlamentar não reconhecida: '+label)
+    # Rótulos truncados: só aceitamos o nome civil completo já confirmado.
+    nick=rest.rstrip(')').strip(); by_nick=aliases.get(nick)
+    if by_civil and by_nick and by_civil!=by_nick:
+        raise Invalid('Nome civil e nome parlamentar divergentes na lotação: '+label)
+    if rest.endswith(')') and by_nick:return by_nick
+    if by_civil and nick and any(v==by_civil and k.startswith(nick) for k,v in aliases.items()):return by_civil
+    raise Invalid('Lotação parlamentar não reconhecida: '+label)
+
+def aggregate(council,staff,people):
+    aliases=roster_aliases(people)
     out={}; pres={'registros':0,'bruto':0,'liquido':0}
-    def identify(org):
-        label=org[10:];m=re.search(r'\(([^()]*)\)$',label);key=norm(m[1] if m else label)
-        if key not in aliases:raise Invalid('Lotação parlamentar não reconhecida: '+key)
-        return aliases[key]
     def getrow(pid,name):
         return out.setdefault(pid,dict(id=pid,name=name,salario_bruto=None,salario_liquido=None,equipe_bruto=0,equipe_liquido=0,equipe=0,assessoria_bruto=0,assessoria_liquido=0,assessoria=0))
     if set(str(r['matriculaServidor']) for r in council)&set(str(r['matriculaServidor']) for r in staff):raise Invalid('Consultas sobrepostas')
     for r in council:
         job=norm(r['cargoAtual']);org=r['organograma']
         if job not in ('VEREADOR','PRESIDENTE DA CAMARA MUNICIPAL'):raise Invalid('Cargo não parlamentar')
-        if norm(org)=='GABINETE DA PRESIDENCIA':
-            if norm(r['nomeServidor']) not in aliases:raise Invalid('Presidente não identificado')
-            pid,name=aliases[norm(r['nomeServidor'])]
-        elif org.startswith('GAB. VER. '):pid,name=identify(org)
-        else:raise Invalid('Organograma parlamentar inesperado')
+        # A consulta é de remunerações de vereadores e o cargo foi validado.
+        # O nome do beneficiário pode identificar o salário mesmo se a sua
+        # lotação histórica for institucional; isso NÃO atribui a equipe da Mesa.
+        by_name=aliases.get(norm(r['nomeServidor']))
+        by_org=identify_cabinet(org,aliases)
+        if by_name is None:raise Invalid('Nome de parlamentar não reconhecido na folha: '+norm(r['nomeServidor']))
+        if by_org and by_org!=by_name:raise Invalid('Beneficiário e gabinete divergentes na folha parlamentar')
+        pid,name=by_name
         x=getrow(pid,name)
         if x['salario_bruto'] is not None:raise Invalid('Mais de um vínculo parlamentar')
         x.update(salario_bruto=cents(r[FIELDS[0]]),salario_liquido=cents(r[FIELDS[1]]))
@@ -162,8 +247,9 @@ def aggregate(council,staff,people):
         org=r['organograma'];job=norm(r['cargoAtual']);g,n=[cents(r[f]) for f in FIELDS]
         if job in ('VEREADOR','PRESIDENTE DA CAMARA MUNICIPAL'):raise Invalid('Vereador na consulta de servidores')
         if norm(org)=='GABINETE DA PRESIDENCIA':pres['registros']+=1;pres['bruto']+=g;pres['liquido']+=n
-        if not org.startswith('GAB. VER. '):continue
-        x=getrow(*identify(org));x['equipe']+=1;x['equipe_bruto']+=g;x['equipe_liquido']+=n
+        identity=identify_cabinet(org,aliases)
+        if identity is None:continue
+        x=getrow(*identity);x['equipe']+=1;x['equipe_bruto']+=g;x['equipe_liquido']+=n
         if job.startswith('ASSESSOR DE GABINETE PARL.') or job=='CHEFE DE GABINETE PARLAMENTAR':x['assessoria']+=1;x['assessoria_bruto']+=g;x['assessoria_liquido']+=n
     if not 30<=len(council)<=80 or not 35<=len(out)<=60 or not all(x['equipe'] for x in out.values()):raise Invalid('Cobertura nominal inesperada; não inferir zeros')
     return sorted(out.values(),key=lambda x:x['id']),pres
@@ -178,9 +264,10 @@ def verify_portal(get=request):
 def month_record(month,people,get=request):
     a,ha=fetch(COUNCIL,month,get);b,hb=fetch(STAFF,month,get)
     g,p=aggregate(a,b,people)
+    aliases=roster_aliases(people)
     update=[get(f'data-hora-atualizacao-consulta/{cid}').get('dataHoraAtualizacaoConsulta') for cid in (COUNCIL,STAFF)]
     if not all(isinstance(x,str) and x for x in update):raise Invalid('Data de atualização não informada')
-    return {'competencia':month[3:]+'-'+month[:2],'source':SOURCE,'emitido':'Consulta pública por API','atualizado':'Atualizações das consultas: '+' / '.join(update),'arquivos':{str(COUNCIL):ha,str(STAFF):hb},'total_bruto':sum(cents(r[FIELDS[0]]) for r in a+b),'total_liquido':sum(cents(r[FIELDS[1]]) for r in a+b),'registros':len(a)+len(b),'gabinetes':g,'presidencia_separada':p,'metodo':'API: duas consultas paginadas conciliadas com seus totalizadores; folha geral independente não consultada.'}
+    return {'competencia':month[3:]+'-'+month[:2],'source':SOURCE,'emitido':'Consulta pública por API','atualizado':'Atualizações das consultas: '+' / '.join(update),'arquivos':{str(COUNCIL):ha,str(STAFF):hb},'total_bruto':sum(cents(r[FIELDS[0]]) for r in a+b),'total_liquido':sum(cents(r[FIELDS[1]]) for r in a+b),'registros':len(a)+len(b),'gabinetes':g,'presidencia_separada':p,'salarios_fora_gabinete_nominal':sum(identify_cabinet(r['organograma'],aliases) is None for r in a),'metodo':'API: duas consultas paginadas conciliadas com seus totalizadores; folha geral independente não consultada.'}
 
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--apply',action='store_true');ap.add_argument('--month',action='append');ap.add_argument('--limit-months',type=int,default=24);args=ap.parse_args()
@@ -197,7 +284,7 @@ def main():
                 s=month_record(k[5:]+'/'+k[:4],people)
                 changed=d.get(k)!=s
                 if changed: d[k]=s;report['changed']+=1
-                report['months'][k]={'state':'validado','registros':s['registros'],'gabinetes':len(s['gabinetes']),'salarios':sum(r['salario_bruto'] is not None for r in s['gabinetes']),'changed':changed}
+                report['months'][k]={'state':'validado','registros':s['registros'],'gabinetes':len(s['gabinetes']),'salarios':sum(r['salario_bruto'] is not None for r in s['gabinetes']),'salarios_fora_gabinete_nominal':s['salarios_fora_gabinete_nominal'],'changed':changed}
             except (Invalid,ValueError,KeyError,TypeError,URLError,TimeoutError) as e:
                 report['months'][k]={'state':'não publicado','reason':str(e)[:200]}
                 if isinstance(e,(URLError,TimeoutError)):break
