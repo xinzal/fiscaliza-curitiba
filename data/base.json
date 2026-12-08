@@ -7825,6 +7825,420 @@
       "result": "Transformado em lei no primeiro semestre de 2025.",
       "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/numero-de-projetos-de-lei-triplicou-em-2025-na-camara-de-curitiba",
       "period": "2025"
+    },
+    {
+      "id": "delegada-tathiana-guzella",
+      "kind": "project",
+      "code": "005.00149.2025",
+      "title": "Diretrizes de valores cívicos nas escolas",
+      "result": "Aprovação final confirmada em 2026-06-17; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/por-18-a-5-camara-confirma-diretrizes-civicas-nas-escolas-de-curitiba",
+      "period": "2026-S1"
+    },
+    {
+      "id": "guilherme-kilter",
+      "kind": "project",
+      "code": "005.00149.2025",
+      "title": "Diretrizes de valores cívicos nas escolas",
+      "result": "Aprovação final confirmada em 2026-06-17; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/por-18-a-5-camara-confirma-diretrizes-civicas-nas-escolas-de-curitiba",
+      "period": "2026-S1"
+    },
+    {
+      "id": "angelo-vanhoni",
+      "kind": "project",
+      "code": "014.00077.2024",
+      "title": "Utilidade pública ao Instituto Paulo Leminski",
+      "result": "Aprovação final confirmada em 2026-05-19; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "period": "2026-S1"
+    },
+    {
+      "id": "beto-moraes",
+      "kind": "project",
+      "code": "014.00077.2024",
+      "title": "Utilidade pública ao Instituto Paulo Leminski",
+      "result": "Aprovação final confirmada em 2026-05-19; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "period": "2026-S1"
+    },
+    {
+      "id": "professora-angela",
+      "kind": "project",
+      "code": "014.00077.2024",
+      "title": "Utilidade pública ao Instituto Paulo Leminski",
+      "result": "Aprovação final confirmada em 2026-05-19; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "period": "2026-S1"
+    },
+    {
+      "id": "nori-seto",
+      "kind": "project",
+      "code": "014.00077.2024",
+      "title": "Utilidade pública ao Instituto Paulo Leminski",
+      "result": "Aprovação final confirmada em 2026-05-19; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "period": "2026-S1"
+    },
+    {
+      "id": "serginho-do-posto",
+      "kind": "project",
+      "code": "014.00077.2024",
+      "title": "Utilidade pública ao Instituto Paulo Leminski",
+      "result": "Aprovação final confirmada em 2026-05-19; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "period": "2026-S1"
+    },
+    {
+      "id": "giorgia-prates-mandata-preta",
+      "kind": "project",
+      "code": "014.00077.2024",
+      "title": "Utilidade pública ao Instituto Paulo Leminski",
+      "result": "Aprovação final confirmada em 2026-05-19; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "period": "2026-S1"
+    },
+    {
+      "id": "dalton-borba",
+      "kind": "project",
+      "code": "014.00077.2024",
+      "title": "Utilidade pública ao Instituto Paulo Leminski",
+      "result": "Aprovação final confirmada em 2026-05-19; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "period": "2026-S1"
+    },
+    {
+      "id": "zezinho-sabara",
+      "kind": "project",
+      "code": "015.00003.2025",
+      "title": "Atualização da utilidade pública à Associação Padre Pedro Magnone",
+      "result": "Aprovação final confirmada em 2026-05-19; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "period": "2026-S1"
+    },
+    {
+      "id": "toninho-da-farmacia",
+      "kind": "project",
+      "code": "005.00479.2025",
+      "title": "Dia de combate ao relacionamento abusivo",
+      "result": "Aprovação final confirmada em 2026-06-23; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/camara-de-curitiba-confirma-dia-contra-relacionamento-abusivo",
+      "period": "2026-S1"
+    },
+    {
+      "id": "marcos-vieira",
+      "kind": "project",
+      "code": "005.00668.2025",
+      "title": "Teste do Ceuzinho no SUS",
+      "result": "Aprovação final confirmada em 2026-06-29; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/teste-do-ceuzinho-no-sus-de-curitiba-projeto-de-lei-vai-a-sancao",
+      "period": "2026-S1"
+    },
+    {
+      "id": "amalia-tortato",
+      "kind": "project",
+      "code": "005.00668.2025",
+      "title": "Teste do Ceuzinho no SUS",
+      "result": "Aprovação final confirmada em 2026-06-29; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/teste-do-ceuzinho-no-sus-de-curitiba-projeto-de-lei-vai-a-sancao",
+      "period": "2026-S1"
+    },
+    {
+      "id": "hernani",
+      "kind": "project",
+      "code": "008.00024.2025",
+      "title": "Homenagem póstuma a empresário do transporte",
+      "result": "Aprovação final confirmada em 2026-06-09; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/utilidade-publica-a-capoeira-barracao-e-homenagem-postuma-vao-a-sancao",
+      "period": "2026-S1"
+    },
+    {
+      "id": "marcos-vieira",
+      "kind": "project",
+      "code": "115.00001.2026",
+      "title": "Cidadania honorária",
+      "result": "Aprovação final confirmada em 2026-06; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/camara-confirma-e-tres-cidadanias-honorarias-ja-podem-ser-promulgadas",
+      "period": "2026-S1"
+    },
+    {
+      "id": "guilherme-kilter",
+      "kind": "project",
+      "code": "005.00199.2025",
+      "title": "Monitoramento de riscos hidrológicos e geológicos",
+      "result": "Aprovação final confirmada em 2026-04-01; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/politica-de-alerta-para-alagamentos-e-aprovada-em-2o-turno",
+      "period": "2026-S1"
+    },
+    {
+      "id": "delegada-tathiana-guzella",
+      "kind": "project",
+      "code": "Lei 16.693/2026",
+      "title": "Implantação de espaços sensoriais",
+      "result": "Sanção confirmada em 2026-04-09; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/implantacao-de-espacos-sensoriais-em-curitiba-lei-entra-em-vigor-em-junho",
+      "period": "2026-S1"
+    },
+    {
+      "id": "pier-petruzziello",
+      "kind": "project",
+      "code": "Lei 16.701/2026",
+      "title": "Dispensa de autorização prévia para negócios de baixo risco",
+      "result": "Sanção confirmada em 2026-04-09; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/lei-que-desburocratiza-negocios-de-baixo-risco-e-sancionada-regras-passam-a-valer-em-julho",
+      "period": "2026-S1"
+    },
+    {
+      "id": "indiara-barbosa",
+      "kind": "project",
+      "code": "Lei 16.701/2026",
+      "title": "Dispensa de autorização prévia para negócios de baixo risco",
+      "result": "Sanção confirmada em 2026-04-09; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/lei-que-desburocratiza-negocios-de-baixo-risco-e-sancionada-regras-passam-a-valer-em-julho",
+      "period": "2026-S1"
+    },
+    {
+      "id": "rodrigo-marcial",
+      "kind": "project",
+      "code": "Lei 16.701/2026",
+      "title": "Dispensa de autorização prévia para negócios de baixo risco",
+      "result": "Sanção confirmada em 2026-04-09; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/lei-que-desburocratiza-negocios-de-baixo-risco-e-sancionada-regras-passam-a-valer-em-julho",
+      "period": "2026-S1"
+    },
+    {
+      "id": "delegada-tathiana-guzella",
+      "kind": "project",
+      "code": "Lei 16.680/2026",
+      "title": "Incentivo à empregabilidade local",
+      "result": "Sanção confirmada em 2026-03-24; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/lei-cria-diretrizes-para-incentivar-empregabilidade-local-em-curitiba",
+      "period": "2026-S1"
+    },
+    {
+      "id": "delegada-tathiana-guzella",
+      "kind": "project",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Aprovação final confirmada em 2026-08-03; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "indiara-barbosa",
+      "kind": "project",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Aprovação final confirmada em 2026-08-03; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "carlise-kwiatkowski",
+      "kind": "project",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Aprovação final confirmada em 2026-08-03; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "eder-borges",
+      "kind": "project",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Aprovação final confirmada em 2026-08-03; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "fernando-klinger",
+      "kind": "project",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Aprovação final confirmada em 2026-08-03; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "guilherme-kilter",
+      "kind": "project",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Aprovação final confirmada em 2026-08-03; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "joao-bettega",
+      "kind": "project",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Aprovação final confirmada em 2026-08-03; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "meri-martins",
+      "kind": "project",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Aprovação final confirmada em 2026-08-03; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "rafaela-lupion",
+      "kind": "project",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Aprovação final confirmada em 2026-08-03; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "bruno-rossi",
+      "kind": "project",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Aprovação final confirmada em 2026-08-03; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "toninho-da-farmacia",
+      "kind": "project",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Aprovação final confirmada em 2026-08-03; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "delegada-tathiana-guzella",
+      "kind": "project",
+      "code": "005.00195.2025",
+      "title": "Educação financeira, empreendedorismo e noções de Direito",
+      "result": "Aprovação final confirmada em 2026-08-12; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/camara-vota-3-projetos-de-lei-em-segundo-turno-educacao-obras-e-acao-social",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "indiara-barbosa",
+      "kind": "project",
+      "code": "005.00195.2025",
+      "title": "Educação financeira, empreendedorismo e noções de Direito",
+      "result": "Aprovação final confirmada em 2026-08-12; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/camara-vota-3-projetos-de-lei-em-segundo-turno-educacao-obras-e-acao-social",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "meri-martins",
+      "kind": "project",
+      "code": "014.00008.2026",
+      "title": "Utilidade pública à Associação Gol de Ouro",
+      "result": "Aprovação final confirmada em 2026-08-12; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/camara-vota-3-projetos-de-lei-em-segundo-turno-educacao-obras-e-acao-social",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "guilherme-kilter",
+      "kind": "vote",
+      "code": "005.00149.2025",
+      "title": "Diretrizes de valores cívicos nas escolas",
+      "result": "Sim — segundo turno; voto individual explicitamente confirmado pela notícia oficial.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/por-18-a-5-camara-confirma-diretrizes-civicas-nas-escolas-de-curitiba",
+      "period": "2026-S1"
+    },
+    {
+      "id": "renan-ceschin",
+      "kind": "vote",
+      "code": "005.00149.2025",
+      "title": "Diretrizes de valores cívicos nas escolas",
+      "result": "Sim — segundo turno; voto individual explicitamente confirmado pela notícia oficial.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/por-18-a-5-camara-confirma-diretrizes-civicas-nas-escolas-de-curitiba",
+      "period": "2026-S1"
+    },
+    {
+      "id": "camilla-gonda",
+      "kind": "vote",
+      "code": "005.00149.2025",
+      "title": "Diretrizes de valores cívicos nas escolas",
+      "result": "Não — segundo turno; voto individual explicitamente confirmado pela notícia oficial.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/por-18-a-5-camara-confirma-diretrizes-civicas-nas-escolas-de-curitiba",
+      "period": "2026-S1"
+    },
+    {
+      "id": "professora-angela",
+      "kind": "vote",
+      "code": "005.00149.2025",
+      "title": "Diretrizes de valores cívicos nas escolas",
+      "result": "Não — segundo turno; voto individual explicitamente confirmado pela notícia oficial.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/por-18-a-5-camara-confirma-diretrizes-civicas-nas-escolas-de-curitiba",
+      "period": "2026-S1"
+    },
+    {
+      "id": "vanda-de-assis",
+      "kind": "vote",
+      "code": "005.00149.2025",
+      "title": "Diretrizes de valores cívicos nas escolas",
+      "result": "Não — segundo turno; voto individual explicitamente confirmado pela notícia oficial.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/por-18-a-5-camara-confirma-diretrizes-civicas-nas-escolas-de-curitiba",
+      "period": "2026-S1"
+    },
+    {
+      "id": "camilla-gonda",
+      "kind": "vote",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Não — segundo turno; voto individual explicitamente confirmado pela notícia oficial.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "giorgia-prates-mandata-preta",
+      "kind": "vote",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Não — segundo turno; voto individual explicitamente confirmado pela notícia oficial.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "lais-leao",
+      "kind": "vote",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Não — segundo turno; voto individual explicitamente confirmado pela notícia oficial.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "matteus-henrique",
+      "kind": "vote",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Não — segundo turno; voto individual explicitamente confirmado pela notícia oficial.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "professora-angela",
+      "kind": "vote",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Não — segundo turno; voto individual explicitamente confirmado pela notícia oficial.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "vanda-de-assis",
+      "kind": "vote",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Não — segundo turno; voto individual explicitamente confirmado pela notícia oficial.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
     }
   ],
   "diarias_auditadas": [

@@ -1,0 +1,389 @@
+{
+  "emitido": "2026-12-08T10:09",
+  "source": "https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores",
+  "arquivo_sha256": "73c85ff8aab03a287b1d3d70a5802d403b08b5384c3e162178e10fd56d5ecd85",
+  "registros": 790,
+  "criterio": "Vínculos ATIVO: assessores de gabinete parlamentar e chefes de gabinete, agrupados pela lotação. Outros cargos e cedidos excluídos da soma. Remuneração conforme campo do cadastro; competência, bruto/líquido e pagamento não especificados.",
+  "gabinetes": [
+    {
+      "id": "alexandre-leprevost",
+      "name": "Alexandre Leprevost",
+      "remuneracao_centavos": 2139856,
+      "assessores": 8,
+      "chefia": 1,
+      "equipe": 9,
+      "equipe_centavos": 11159781,
+      "outros_vinculos": 0
+    },
+    {
+      "id": "amalia-tortato",
+      "name": "Amália Tortato",
+      "remuneracao_centavos": 2139856,
+      "assessores": 8,
+      "chefia": 1,
+      "equipe": 9,
+      "equipe_centavos": 10958468,
+      "outros_vinculos": 0
+    },
+    {
+      "id": "andressa-bianchessi",
+      "name": "Andressa Bianchessi",
+      "remuneracao_centavos": 2139856,
+      "assessores": 7,
+      "chefia": 1,
+      "equipe": 8,
+      "equipe_centavos": 10979751,
+      "outros_vinculos": 0
+    },
+    {
+      "id": "angelo-vanhoni",
+      "name": "Angelo Vanhoni",
+      "remuneracao_centavos": 0,
+      "assessores": 8,
+      "chefia": 1,
+      "equipe": 9,
+      "equipe_centavos": 10920716,
+      "outros_vinculos": 1
+    },
+    {
+      "id": "beto-moraes",
+      "name": "Beto Moraes",
+      "remuneracao_centavos": 2139856,
+      "assessores": 7,
+      "chefia": 1,
+      "equipe": 8,
+      "equipe_centavos": 11145845,
+      "outros_vinculos": 2
+    },
+    {
+      "id": "bruno-rossi",
+      "name": "Bruno Rossi",
+      "remuneracao_centavos": 2139856,
+      "assessores": 6,
+      "chefia": 1,
+      "equipe": 7,
+      "equipe_centavos": 10424622,
+      "outros_vinculos": 1
+    },
+    {
+      "id": "camilla-gonda",
+      "name": "Camilla Gonda",
+      "remuneracao_centavos": 2139856,
+      "assessores": 8,
+      "chefia": 1,
+      "equipe": 9,
+      "equipe_centavos": 11157452,
+      "outros_vinculos": 0
+    },
+    {
+      "id": "carlise-kwiatkowski",
+      "name": "Carlise Kwiatkowski",
+      "remuneracao_centavos": 2139856,
+      "assessores": 8,
+      "chefia": 1,
+      "equipe": 9,
+      "equipe_centavos": 11055452,
+      "outros_vinculos": 2
+    },
+    {
+      "id": "dalton-borba",
+      "name": "Dalton Borba",
+      "remuneracao_centavos": 2139856,
+      "assessores": 5,
+      "chefia": 1,
+      "equipe": 6,
+      "equipe_centavos": 9564390,
+      "outros_vinculos": 0
+    },
+    {
+      "id": "delegada-tathiana-guzella",
+      "name": "Delegada Tathiana Guzella",
+      "remuneracao_centavos": 0,
+      "assessores": 7,
+      "chefia": 1,
+      "equipe": 8,
+      "equipe_centavos": 10649224,
+      "outros_vinculos": 0
+    },
+    {
+      "id": "eder-borges",
+      "name": "Eder Borges",
+      "remuneracao_centavos": 2139856,
+      "assessores": 8,
+      "chefia": 1,
+      "equipe": 9,
+      "equipe_centavos": 11095716,
+      "outros_vinculos": 0
+    },
+    {
+      "id": "fernando-klinger",
+      "name": "Fernando Klinger",
+      "remuneracao_centavos": 2139856,
+      "assessores": 8,
+      "chefia": 1,
+      "equipe": 9,
+      "equipe_centavos": 11235508,
+      "outros_vinculos": 0
+    },
+    {
+      "id": "giorgia-prates-mandata-preta",
+      "name": "Giorgia Prates - Mandata Preta",
+      "remuneracao_centavos": 2139856,
+      "assessores": 7,
+      "chefia": 1,
+      "equipe": 8,
+      "equipe_centavos": 10320752,
+      "outros_vinculos": 0
+    },
+    {
+      "id": "guilherme-kilter",
+      "name": "Guilherme Kilter",
+      "remuneracao_centavos": 2139856,
+      "assessores": 8,
+      "chefia": 1,
+      "equipe": 9,
+      "equipe_centavos": 11121598,
+      "outros_vinculos": 0
+    },
+    {
+      "id": "hernani",
+      "name": "Hernani",
+      "remuneracao_centavos": 2139856,
+      "assessores": 8,
+      "chefia": 1,
+      "equipe": 9,
+      "equipe_centavos": 10080463,
+      "outros_vinculos": 0
+    },
+    {
+      "id": "indiara-barbosa",
+      "name": "Indiara Barbosa",
+      "remuneracao_centavos": 2139856,
+      "assessores": 7,
+      "chefia": 1,
+      "equipe": 8,
+      "equipe_centavos": 9039382,
+      "outros_vinculos": 0
+    },
+    {
+      "id": "jasson-goulart",
+      "name": "Jasson Goulart",
+      "remuneracao_centavos": 1355242,
+      "assessores": 8,
+      "chefia": 1,
+      "equipe": 9,
+      "equipe_centavos": 11049501,
+      "outros_vinculos": 0
+    },
+    {
+      "id": "joao-bettega",
+      "name": "João Bettega",
+      "remuneracao_centavos": 2139856,
+      "assessores": 6,
+      "chefia": 1,
+      "equipe": 7,
+      "equipe_centavos": 9424212,
+      "outros_vinculos": 0
+    },
+    {
+      "id": "lais-leao",
+      "name": "Laís Leão",
+      "remuneracao_centavos": 2139856,
+      "assessores": 8,
+      "chefia": 1,
+      "equipe": 9,
+      "equipe_centavos": 11182215,
+      "outros_vinculos": 0
+    },
+    {
+      "id": "leonidas-dias",
+      "name": "Leonidas Dias",
+      "remuneracao_centavos": 2139856,
+      "assessores": 6,
+      "chefia": 1,
+      "equipe": 7,
+      "equipe_centavos": 10398312,
+      "outros_vinculos": 0
+    },
+    {
+      "id": "luciano-carvalho",
+      "name": "Luciano Carvalho",
+      "remuneracao_centavos": 2139856,
+      "assessores": 8,
+      "chefia": 1,
+      "equipe": 9,
+      "equipe_centavos": 9442596,
+      "outros_vinculos": 0
+    },
+    {
+      "id": "marcos-vieira",
+      "name": "Marcos Vieira",
+      "remuneracao_centavos": 2139856,
+      "assessores": 8,
+      "chefia": 1,
+      "equipe": 9,
+      "equipe_centavos": 11144259,
+      "outros_vinculos": 0
+    },
+    {
+      "id": "matteus-henrique",
+      "name": "Matteus Henrique",
+      "remuneracao_centavos": 2139856,
+      "assessores": 8,
+      "chefia": 1,
+      "equipe": 9,
+      "equipe_centavos": 10981311,
+      "outros_vinculos": 0
+    },
+    {
+      "id": "mauro-bobato",
+      "name": "Mauro Bobato",
+      "remuneracao_centavos": 2139856,
+      "assessores": 8,
+      "chefia": 1,
+      "equipe": 9,
+      "equipe_centavos": 11041960,
+      "outros_vinculos": 0
+    },
+    {
+      "id": "meri-martins",
+      "name": "Meri Martins",
+      "remuneracao_centavos": 2139856,
+      "assessores": 8,
+      "chefia": 1,
+      "equipe": 9,
+      "equipe_centavos": 11144248,
+      "outros_vinculos": 0
+    },
+    {
+      "id": "nori-seto",
+      "name": "Nori Seto",
+      "remuneracao_centavos": 2139856,
+      "assessores": 8,
+      "chefia": 1,
+      "equipe": 9,
+      "equipe_centavos": 10928139,
+      "outros_vinculos": 0
+    },
+    {
+      "id": "olimpio-araujo-junior",
+      "name": "Olimpio Araujo Junior",
+      "remuneracao_centavos": 2139856,
+      "assessores": 6,
+      "chefia": 1,
+      "equipe": 7,
+      "equipe_centavos": 10768414,
+      "outros_vinculos": 0
+    },
+    {
+      "id": "pier-petruzziello",
+      "name": "Pier Petruzziello",
+      "remuneracao_centavos": 2139856,
+      "assessores": 7,
+      "chefia": 1,
+      "equipe": 8,
+      "equipe_centavos": 10964474,
+      "outros_vinculos": 0
+    },
+    {
+      "id": "professor-euler",
+      "name": "Professor Euler",
+      "remuneracao_centavos": 2139856,
+      "assessores": 7,
+      "chefia": 1,
+      "equipe": 8,
+      "equipe_centavos": 10744112,
+      "outros_vinculos": 0
+    },
+    {
+      "id": "professora-angela",
+      "name": "Professora Angela",
+      "remuneracao_centavos": 2139856,
+      "assessores": 7,
+      "chefia": 1,
+      "equipe": 8,
+      "equipe_centavos": 10804719,
+      "outros_vinculos": 0
+    },
+    {
+      "id": "rafaela-lupion",
+      "name": "Rafaela Lupion",
+      "remuneracao_centavos": 2139856,
+      "assessores": 7,
+      "chefia": 1,
+      "equipe": 8,
+      "equipe_centavos": 10865386,
+      "outros_vinculos": 0
+    },
+    {
+      "id": "renan-ceschin",
+      "name": "Renan Ceschin",
+      "remuneracao_centavos": 2139856,
+      "assessores": 6,
+      "chefia": 1,
+      "equipe": 7,
+      "equipe_centavos": 10866992,
+      "outros_vinculos": 0
+    },
+    {
+      "id": "sargento-tania-guerreiro",
+      "name": "Sargento Tânia Guerreiro",
+      "remuneracao_centavos": 2139856,
+      "assessores": 7,
+      "chefia": 1,
+      "equipe": 8,
+      "equipe_centavos": 10059387,
+      "outros_vinculos": 1
+    },
+    {
+      "id": "serginho-do-posto",
+      "name": "Serginho do Posto",
+      "remuneracao_centavos": 2139856,
+      "assessores": 5,
+      "chefia": 1,
+      "equipe": 6,
+      "equipe_centavos": 8881793,
+      "outros_vinculos": 0
+    },
+    {
+      "id": "tiago-zeglin",
+      "name": "Tiago Zeglin",
+      "remuneracao_centavos": 2139856,
+      "assessores": 7,
+      "chefia": 1,
+      "equipe": 8,
+      "equipe_centavos": 10776298,
+      "outros_vinculos": 1
+    },
+    {
+      "id": "tico-kuzma",
+      "name": "Tico Kuzma",
+      "remuneracao_centavos": 2608098,
+      "assessores": 7,
+      "chefia": 1,
+      "equipe": 8,
+      "equipe_centavos": 10986633,
+      "outros_vinculos": 0
+    },
+    {
+      "id": "vanda-de-assis",
+      "name": "Vanda de Assis",
+      "remuneracao_centavos": 2139856,
+      "assessores": 8,
+      "chefia": 1,
+      "equipe": 9,
+      "equipe_centavos": 10689903,
+      "outros_vinculos": 0
+    },
+    {
+      "id": "zezinho-sabara",
+      "name": "Zezinho Sabará",
+      "remuneracao_centavos": 2139856,
+      "assessores": 8,
+      "chefia": 1,
+      "equipe": 9,
+      "equipe_centavos": 11022969,
+      "outros_vinculos": 0
+    }
+  ]
+}

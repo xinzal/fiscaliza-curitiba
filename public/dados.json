@@ -1053,6 +1053,416 @@
   "records": [
     {
       "id": "amalia-tortato",
+      "field": "approved",
+      "period": "2026-JAN-NOV",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/teste-do-ceuzinho-no-sus-de-curitiba-projeto-de-lei-vai-a-sancao",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "amalia-tortato",
+      "field": "approved",
+      "period": "2026-S1",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/teste-do-ceuzinho-no-sus-de-curitiba-projeto-de-lei-vai-a-sancao",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "angelo-vanhoni",
+      "field": "approved",
+      "period": "2026-JAN-NOV",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "angelo-vanhoni",
+      "field": "approved",
+      "period": "2026-S1",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "beto-moraes",
+      "field": "approved",
+      "period": "2026-JAN-NOV",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "beto-moraes",
+      "field": "approved",
+      "period": "2026-S1",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "bruno-rossi",
+      "field": "approved",
+      "period": "2026-JAN-NOV",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "carlise-kwiatkowski",
+      "field": "approved",
+      "period": "2026-JAN-NOV",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "dalton-borba",
+      "field": "approved",
+      "period": "2026-JAN-NOV",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "dalton-borba",
+      "field": "approved",
+      "period": "2026-S1",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "delegada-tathiana-guzella",
+      "field": "approved",
+      "period": "2026-JAN-NOV",
+      "value": 5,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/por-18-a-5-camara-confirma-diretrizes-civicas-nas-escolas-de-curitiba",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "delegada-tathiana-guzella",
+      "field": "approved",
+      "period": "2026-S1",
+      "value": 3,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/por-18-a-5-camara-confirma-diretrizes-civicas-nas-escolas-de-curitiba",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "eder-borges",
+      "field": "approved",
+      "period": "2026-JAN-NOV",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "fernando-klinger",
+      "field": "approved",
+      "period": "2026-JAN-NOV",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "giorgia-prates-mandata-preta",
+      "field": "approved",
+      "period": "2026-JAN-NOV",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "giorgia-prates-mandata-preta",
+      "field": "approved",
+      "period": "2026-S1",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "guilherme-kilter",
+      "field": "approved",
+      "period": "2026-JAN-NOV",
+      "value": 3,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/por-18-a-5-camara-confirma-diretrizes-civicas-nas-escolas-de-curitiba",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "guilherme-kilter",
+      "field": "approved",
+      "period": "2026-S1",
+      "value": 2,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/por-18-a-5-camara-confirma-diretrizes-civicas-nas-escolas-de-curitiba",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "hernani",
+      "field": "approved",
+      "period": "2026-JAN-NOV",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/utilidade-publica-a-capoeira-barracao-e-homenagem-postuma-vao-a-sancao",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "hernani",
+      "field": "approved",
+      "period": "2026-S1",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/utilidade-publica-a-capoeira-barracao-e-homenagem-postuma-vao-a-sancao",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "indiara-barbosa",
+      "field": "approved",
+      "period": "2026-JAN-NOV",
+      "value": 3,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/lei-que-desburocratiza-negocios-de-baixo-risco-e-sancionada-regras-passam-a-valer-em-julho",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "indiara-barbosa",
+      "field": "approved",
+      "period": "2026-S1",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/lei-que-desburocratiza-negocios-de-baixo-risco-e-sancionada-regras-passam-a-valer-em-julho",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "joao-bettega",
+      "field": "approved",
+      "period": "2026-JAN-NOV",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "marcos-vieira",
+      "field": "approved",
+      "period": "2026-JAN-NOV",
+      "value": 2,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/teste-do-ceuzinho-no-sus-de-curitiba-projeto-de-lei-vai-a-sancao",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "marcos-vieira",
+      "field": "approved",
+      "period": "2026-S1",
+      "value": 2,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/teste-do-ceuzinho-no-sus-de-curitiba-projeto-de-lei-vai-a-sancao",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "meri-martins",
+      "field": "approved",
+      "period": "2026-JAN-NOV",
+      "value": 2,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "nori-seto",
+      "field": "approved",
+      "period": "2026-JAN-NOV",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "nori-seto",
+      "field": "approved",
+      "period": "2026-S1",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "pier-petruzziello",
+      "field": "approved",
+      "period": "2026-JAN-NOV",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/lei-que-desburocratiza-negocios-de-baixo-risco-e-sancionada-regras-passam-a-valer-em-julho",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "pier-petruzziello",
+      "field": "approved",
+      "period": "2026-S1",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/lei-que-desburocratiza-negocios-de-baixo-risco-e-sancionada-regras-passam-a-valer-em-julho",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "professora-angela",
+      "field": "approved",
+      "period": "2026-JAN-NOV",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "professora-angela",
+      "field": "approved",
+      "period": "2026-S1",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "rafaela-lupion",
+      "field": "approved",
+      "period": "2026-JAN-NOV",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "rodrigo-marcial",
+      "field": "approved",
+      "period": "2026-JAN-NOV",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/lei-que-desburocratiza-negocios-de-baixo-risco-e-sancionada-regras-passam-a-valer-em-julho",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "rodrigo-marcial",
+      "field": "approved",
+      "period": "2026-S1",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/lei-que-desburocratiza-negocios-de-baixo-risco-e-sancionada-regras-passam-a-valer-em-julho",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "serginho-do-posto",
+      "field": "approved",
+      "period": "2026-JAN-NOV",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "serginho-do-posto",
+      "field": "approved",
+      "period": "2026-S1",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "toninho-da-farmacia",
+      "field": "approved",
+      "period": "2026-JAN-NOV",
+      "value": 2,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/camara-de-curitiba-confirma-dia-contra-relacionamento-abusivo",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "toninho-da-farmacia",
+      "field": "approved",
+      "period": "2026-S1",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/camara-de-curitiba-confirma-dia-contra-relacionamento-abusivo",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "zezinho-sabara",
+      "field": "approved",
+      "period": "2026-JAN-NOV",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "zezinho-sabara",
+      "field": "approved",
+      "period": "2026-S1",
+      "value": 1,
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "criterion": "Mínimo documental de aprovações finais ou sanções confirmadas no período, incluindo coautorias e projetos de anos anteriores. Evidências individuais no perfil; não é total.",
+      "collected": "2026-12-08",
+      "coverage": "parcial"
+    },
+    {
+      "id": "amalia-tortato",
       "field": "travel_processes",
       "period": "2025",
       "value": 0,
@@ -4045,9 +4455,9 @@
       "id": "tico-kuzma",
       "field": "travel",
       "period": "2025",
-      "value": 490,
+      "value": 490.0,
       "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
-      "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 0105/2025. Não representa todo o gasto anual.",
+      "criterion": "Diárias de agentes políticos pagas, descontados estornos, no universo de empenhos conciliados com os processos auditados. Processos: 0105/2025. Não inclui outras despesas.",
       "collected": "2026-12-07",
       "coverage": "parcial"
     },
@@ -4055,9 +4465,9 @@
       "id": "da-costa",
       "field": "travel",
       "period": "2025",
-      "value": 2420,
+      "value": 2420.0,
       "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
-      "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 00363/2025, 0106/2025. Não representa todo o gasto anual.",
+      "criterion": "Diárias de agentes políticos pagas, descontados estornos, no universo de empenhos conciliados com os processos auditados. Processos: 00363/2025, 0106/2025. Não inclui outras despesas.",
       "collected": "2026-12-07",
       "coverage": "parcial"
     },
@@ -4065,9 +4475,9 @@
       "id": "leonidas-dias",
       "field": "travel",
       "period": "2025",
-      "value": 1270,
+      "value": 1270.0,
       "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
-      "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 00107/2025, 00503/2025. Não representa todo o gasto anual.",
+      "criterion": "Diárias de agentes políticos pagas, descontados estornos, no universo de empenhos conciliados com os processos auditados. Processos: 00107/2025, 00503/2025. Não inclui outras despesas.",
       "collected": "2026-12-07",
       "coverage": "parcial"
     },
@@ -4075,9 +4485,9 @@
       "id": "bruno-rossi",
       "field": "travel",
       "period": "2025",
-      "value": 2320,
+      "value": 2320.0,
       "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
-      "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 00668/2025, 0127/2025. Não representa todo o gasto anual.",
+      "criterion": "Diárias de agentes políticos pagas, descontados estornos, no universo de empenhos conciliados com os processos auditados. Processos: 00668/2025, 0127/2025. Não inclui outras despesas.",
       "collected": "2026-12-07",
       "coverage": "parcial"
     },
@@ -4085,9 +4495,9 @@
       "id": "carlise-kwiatkowski",
       "field": "travel",
       "period": "2025",
-      "value": 2050,
+      "value": 2050.0,
       "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
-      "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 00293/2025, 0114/2025, 1327/2025, 1504/2025. Não representa todo o gasto anual.",
+      "criterion": "Diárias de agentes políticos pagas, descontados estornos, no universo de empenhos conciliados com os processos auditados. Processos: 00293/2025, 0114/2025, 1327/2025, 1504/2025. Não inclui outras despesas.",
       "collected": "2026-12-07",
       "coverage": "parcial"
     },
@@ -4095,9 +4505,9 @@
       "id": "olimpio-araujo-junior",
       "field": "travel",
       "period": "2025",
-      "value": 680,
+      "value": 680.0,
       "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
-      "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 0119/2025. Não representa todo o gasto anual.",
+      "criterion": "Diárias de agentes políticos pagas, descontados estornos, no universo de empenhos conciliados com os processos auditados. Processos: 0119/2025. Não inclui outras despesas.",
       "collected": "2026-12-07",
       "coverage": "parcial"
     },
@@ -4105,9 +4515,9 @@
       "id": "delegada-tathiana-guzella",
       "field": "travel",
       "period": "2025",
-      "value": 1620,
+      "value": 1620.0,
       "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
-      "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 0239/2025, 1137/2025. Não representa todo o gasto anual.",
+      "criterion": "Diárias de agentes políticos pagas, descontados estornos, no universo de empenhos conciliados com os processos auditados. Processos: 0239/2025, 1137/2025. Não inclui outras despesas.",
       "collected": "2026-12-07",
       "coverage": "parcial"
     },
@@ -4115,9 +4525,9 @@
       "id": "rafaela-lupion",
       "field": "travel",
       "period": "2025",
-      "value": 390,
+      "value": 390.0,
       "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
-      "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 00294/2025. Não representa todo o gasto anual.",
+      "criterion": "Diárias de agentes políticos pagas, descontados estornos, no universo de empenhos conciliados com os processos auditados. Processos: 00294/2025. Não inclui outras despesas.",
       "collected": "2026-12-07",
       "coverage": "parcial"
     },
@@ -4125,9 +4535,9 @@
       "id": "lais-leao",
       "field": "travel",
       "period": "2025",
-      "value": 490,
+      "value": 490.0,
       "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
-      "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 00311/2025. Não representa todo o gasto anual.",
+      "criterion": "Diárias de agentes políticos pagas, descontados estornos, no universo de empenhos conciliados com os processos auditados. Processos: 00311/2025. Não inclui outras despesas.",
       "collected": "2026-12-07",
       "coverage": "parcial"
     },
@@ -4135,9 +4545,9 @@
       "id": "andressa-bianchessi",
       "field": "travel",
       "period": "2025",
-      "value": 780,
+      "value": 780.0,
       "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
-      "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 00310/2025. Não representa todo o gasto anual.",
+      "criterion": "Diárias de agentes políticos pagas, descontados estornos, no universo de empenhos conciliados com os processos auditados. Processos: 00310/2025. Não inclui outras despesas.",
       "collected": "2026-12-07",
       "coverage": "parcial"
     },
@@ -4145,9 +4555,9 @@
       "id": "camilla-gonda",
       "field": "travel",
       "period": "2025",
-      "value": 680,
+      "value": 680.0,
       "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
-      "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 00304/2025. Não representa todo o gasto anual.",
+      "criterion": "Diárias de agentes políticos pagas, descontados estornos, no universo de empenhos conciliados com os processos auditados. Processos: 00304/2025. Não inclui outras despesas.",
       "collected": "2026-12-07",
       "coverage": "parcial"
     },
@@ -4155,9 +4565,9 @@
       "id": "giorgia-prates-mandata-preta",
       "field": "travel",
       "period": "2025",
-      "value": 2200,
+      "value": 2200.0,
       "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
-      "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 00323/2025, 1606/2025, 1650/2025. Não representa todo o gasto anual.",
+      "criterion": "Diárias de agentes políticos pagas, descontados estornos, no universo de empenhos conciliados com os processos auditados. Processos: 00323/2025, 1606/2025, 1650/2025. Não inclui outras despesas.",
       "collected": "2026-12-07",
       "coverage": "parcial"
     },
@@ -4165,9 +4575,9 @@
       "id": "vanda-de-assis",
       "field": "travel",
       "period": "2025",
-      "value": 1710,
+      "value": 1710.0,
       "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
-      "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 00306/2025, 1611/2025. Não representa todo o gasto anual.",
+      "criterion": "Diárias de agentes políticos pagas, descontados estornos, no universo de empenhos conciliados com os processos auditados. Processos: 00306/2025, 1611/2025. Não inclui outras despesas.",
       "collected": "2026-12-07",
       "coverage": "parcial"
     },
@@ -4175,9 +4585,9 @@
       "id": "guilherme-kilter",
       "field": "travel",
       "period": "2025",
-      "value": 1420,
+      "value": 1420.0,
       "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
-      "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 1009/2025. Não representa todo o gasto anual.",
+      "criterion": "Diárias de agentes políticos pagas, descontados estornos, no universo de empenhos conciliados com os processos auditados. Processos: 1009/2025. Não inclui outras despesas.",
       "collected": "2026-12-07",
       "coverage": "parcial"
     },
@@ -4185,9 +4595,299 @@
       "id": "professora-angela",
       "field": "travel",
       "period": "2025",
-      "value": 2640,
+      "value": 2640.0,
       "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
-      "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 1505/2025. Não representa todo o gasto anual.",
+      "criterion": "Diárias de agentes políticos pagas, descontados estornos, no universo de empenhos conciliados com os processos auditados. Processos: 1505/2025. Não inclui outras despesas.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "amalia-tortato",
+      "field": "travel",
+      "period": "2025",
+      "value": 0,
+      "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+      "criterion": "Nenhum empenho de diárias classificado como agente político identificado na base do TCE para este perfil. Universo conferido com os processos auditados; não indica ausência de outros gastos nem tempo integral de mandato.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "angelo-vanhoni",
+      "field": "travel",
+      "period": "2025",
+      "value": 0,
+      "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+      "criterion": "Nenhum empenho de diárias classificado como agente político identificado na base do TCE para este perfil. Universo conferido com os processos auditados; não indica ausência de outros gastos nem tempo integral de mandato.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "beto-moraes",
+      "field": "travel",
+      "period": "2025",
+      "value": 0,
+      "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+      "criterion": "Nenhum empenho de diárias classificado como agente político identificado na base do TCE para este perfil. Universo conferido com os processos auditados; não indica ausência de outros gastos nem tempo integral de mandato.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "dalton-borba",
+      "field": "travel",
+      "period": "2025",
+      "value": 0,
+      "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+      "criterion": "Nenhum empenho de diárias classificado como agente político identificado na base do TCE para este perfil. Universo conferido com os processos auditados; não indica ausência de outros gastos nem tempo integral de mandato.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "eder-borges",
+      "field": "travel",
+      "period": "2025",
+      "value": 0,
+      "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+      "criterion": "Nenhum empenho de diárias classificado como agente político identificado na base do TCE para este perfil. Universo conferido com os processos auditados; não indica ausência de outros gastos nem tempo integral de mandato.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "fernando-klinger",
+      "field": "travel",
+      "period": "2025",
+      "value": 0,
+      "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+      "criterion": "Nenhum empenho de diárias classificado como agente político identificado na base do TCE para este perfil. Universo conferido com os processos auditados; não indica ausência de outros gastos nem tempo integral de mandato.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "hernani",
+      "field": "travel",
+      "period": "2025",
+      "value": 0,
+      "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+      "criterion": "Nenhum empenho de diárias classificado como agente político identificado na base do TCE para este perfil. Universo conferido com os processos auditados; não indica ausência de outros gastos nem tempo integral de mandato.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "indiara-barbosa",
+      "field": "travel",
+      "period": "2025",
+      "value": 0,
+      "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+      "criterion": "Nenhum empenho de diárias classificado como agente político identificado na base do TCE para este perfil. Universo conferido com os processos auditados; não indica ausência de outros gastos nem tempo integral de mandato.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "jasson-goulart",
+      "field": "travel",
+      "period": "2025",
+      "value": 0,
+      "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+      "criterion": "Nenhum empenho de diárias classificado como agente político identificado na base do TCE para este perfil. Universo conferido com os processos auditados; não indica ausência de outros gastos nem tempo integral de mandato.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "joao-bettega",
+      "field": "travel",
+      "period": "2025",
+      "value": 0,
+      "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+      "criterion": "Nenhum empenho de diárias classificado como agente político identificado na base do TCE para este perfil. Universo conferido com os processos auditados; não indica ausência de outros gastos nem tempo integral de mandato.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "lorens-nogueira",
+      "field": "travel",
+      "period": "2025",
+      "value": 0,
+      "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+      "criterion": "Nenhum empenho de diárias classificado como agente político identificado na base do TCE para este perfil. Universo conferido com os processos auditados; não indica ausência de outros gastos nem tempo integral de mandato.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "marcos-vieira",
+      "field": "travel",
+      "period": "2025",
+      "value": 0,
+      "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+      "criterion": "Nenhum empenho de diárias classificado como agente político identificado na base do TCE para este perfil. Universo conferido com os processos auditados; não indica ausência de outros gastos nem tempo integral de mandato.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "matteus-henrique",
+      "field": "travel",
+      "period": "2025",
+      "value": 0,
+      "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+      "criterion": "Nenhum empenho de diárias classificado como agente político identificado na base do TCE para este perfil. Universo conferido com os processos auditados; não indica ausência de outros gastos nem tempo integral de mandato.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "mauro-bobato",
+      "field": "travel",
+      "period": "2025",
+      "value": 0,
+      "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+      "criterion": "Nenhum empenho de diárias classificado como agente político identificado na base do TCE para este perfil. Universo conferido com os processos auditados; não indica ausência de outros gastos nem tempo integral de mandato.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "meri-martins",
+      "field": "travel",
+      "period": "2025",
+      "value": 0,
+      "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+      "criterion": "Nenhum empenho de diárias classificado como agente político identificado na base do TCE para este perfil. Universo conferido com os processos auditados; não indica ausência de outros gastos nem tempo integral de mandato.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "nori-seto",
+      "field": "travel",
+      "period": "2025",
+      "value": 0,
+      "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+      "criterion": "Nenhum empenho de diárias classificado como agente político identificado na base do TCE para este perfil. Universo conferido com os processos auditados; não indica ausência de outros gastos nem tempo integral de mandato.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "pier-petruzziello",
+      "field": "travel",
+      "period": "2025",
+      "value": 0,
+      "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+      "criterion": "Nenhum empenho de diárias classificado como agente político identificado na base do TCE para este perfil. Universo conferido com os processos auditados; não indica ausência de outros gastos nem tempo integral de mandato.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "professor-euler",
+      "field": "travel",
+      "period": "2025",
+      "value": 0,
+      "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+      "criterion": "Nenhum empenho de diárias classificado como agente político identificado na base do TCE para este perfil. Universo conferido com os processos auditados; não indica ausência de outros gastos nem tempo integral de mandato.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "renan-ceschin",
+      "field": "travel",
+      "period": "2025",
+      "value": 0,
+      "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+      "criterion": "Nenhum empenho de diárias classificado como agente político identificado na base do TCE para este perfil. Universo conferido com os processos auditados; não indica ausência de outros gastos nem tempo integral de mandato.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "sargento-tania-guerreiro",
+      "field": "travel",
+      "period": "2025",
+      "value": 0,
+      "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+      "criterion": "Nenhum empenho de diárias classificado como agente político identificado na base do TCE para este perfil. Universo conferido com os processos auditados; não indica ausência de outros gastos nem tempo integral de mandato.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "serginho-do-posto",
+      "field": "travel",
+      "period": "2025",
+      "value": 0,
+      "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+      "criterion": "Nenhum empenho de diárias classificado como agente político identificado na base do TCE para este perfil. Universo conferido com os processos auditados; não indica ausência de outros gastos nem tempo integral de mandato.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "tiago-zeglin",
+      "field": "travel",
+      "period": "2025",
+      "value": 0,
+      "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+      "criterion": "Nenhum empenho de diárias classificado como agente político identificado na base do TCE para este perfil. Universo conferido com os processos auditados; não indica ausência de outros gastos nem tempo integral de mandato.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "zezinho-sabara",
+      "field": "travel",
+      "period": "2025",
+      "value": 0,
+      "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+      "criterion": "Nenhum empenho de diárias classificado como agente político identificado na base do TCE para este perfil. Universo conferido com os processos auditados; não indica ausência de outros gastos nem tempo integral de mandato.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "marcelo-fachinello",
+      "field": "travel",
+      "period": "2025",
+      "value": 0,
+      "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+      "criterion": "Nenhum empenho de diárias classificado como agente político identificado na base do TCE para este perfil. Universo conferido com os processos auditados; não indica ausência de outros gastos nem tempo integral de mandato.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "joao-da-5-irmaos",
+      "field": "travel",
+      "period": "2025",
+      "value": 0,
+      "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+      "criterion": "Nenhum empenho de diárias classificado como agente político identificado na base do TCE para este perfil. Universo conferido com os processos auditados; não indica ausência de outros gastos nem tempo integral de mandato.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "rodrigo-marcial",
+      "field": "travel",
+      "period": "2025",
+      "value": 0,
+      "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+      "criterion": "Nenhum empenho de diárias classificado como agente político identificado na base do TCE para este perfil. Universo conferido com os processos auditados; não indica ausência de outros gastos nem tempo integral de mandato.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "sidnei-toaldo",
+      "field": "travel",
+      "period": "2025",
+      "value": 0,
+      "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+      "criterion": "Nenhum empenho de diárias classificado como agente político identificado na base do TCE para este perfil. Universo conferido com os processos auditados; não indica ausência de outros gastos nem tempo integral de mandato.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "bruno-secco",
+      "field": "travel",
+      "period": "2025",
+      "value": 0,
+      "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+      "criterion": "Nenhum empenho de diárias classificado como agente político identificado na base do TCE para este perfil. Universo conferido com os processos auditados; não indica ausência de outros gastos nem tempo integral de mandato.",
+      "collected": "2026-12-07",
+      "coverage": "parcial"
+    },
+    {
+      "id": "toninho-da-farmacia",
+      "field": "travel",
+      "period": "2025",
+      "value": 0,
+      "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+      "criterion": "Nenhum empenho de diárias classificado como agente político identificado na base do TCE para este perfil. Universo conferido com os processos auditados; não indica ausência de outros gastos nem tempo integral de mandato.",
       "collected": "2026-12-07",
       "coverage": "parcial"
     }
@@ -10966,6 +11666,420 @@
       "result": "Transformado em lei no primeiro semestre de 2025.",
       "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/numero-de-projetos-de-lei-triplicou-em-2025-na-camara-de-curitiba",
       "period": "2025"
+    },
+    {
+      "id": "delegada-tathiana-guzella",
+      "kind": "project",
+      "code": "005.00149.2025",
+      "title": "Diretrizes de valores cívicos nas escolas",
+      "result": "Aprovação final confirmada em 2026-06-17; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/por-18-a-5-camara-confirma-diretrizes-civicas-nas-escolas-de-curitiba",
+      "period": "2026-S1"
+    },
+    {
+      "id": "guilherme-kilter",
+      "kind": "project",
+      "code": "005.00149.2025",
+      "title": "Diretrizes de valores cívicos nas escolas",
+      "result": "Aprovação final confirmada em 2026-06-17; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/por-18-a-5-camara-confirma-diretrizes-civicas-nas-escolas-de-curitiba",
+      "period": "2026-S1"
+    },
+    {
+      "id": "angelo-vanhoni",
+      "kind": "project",
+      "code": "014.00077.2024",
+      "title": "Utilidade pública ao Instituto Paulo Leminski",
+      "result": "Aprovação final confirmada em 2026-05-19; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "period": "2026-S1"
+    },
+    {
+      "id": "beto-moraes",
+      "kind": "project",
+      "code": "014.00077.2024",
+      "title": "Utilidade pública ao Instituto Paulo Leminski",
+      "result": "Aprovação final confirmada em 2026-05-19; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "period": "2026-S1"
+    },
+    {
+      "id": "professora-angela",
+      "kind": "project",
+      "code": "014.00077.2024",
+      "title": "Utilidade pública ao Instituto Paulo Leminski",
+      "result": "Aprovação final confirmada em 2026-05-19; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "period": "2026-S1"
+    },
+    {
+      "id": "nori-seto",
+      "kind": "project",
+      "code": "014.00077.2024",
+      "title": "Utilidade pública ao Instituto Paulo Leminski",
+      "result": "Aprovação final confirmada em 2026-05-19; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "period": "2026-S1"
+    },
+    {
+      "id": "serginho-do-posto",
+      "kind": "project",
+      "code": "014.00077.2024",
+      "title": "Utilidade pública ao Instituto Paulo Leminski",
+      "result": "Aprovação final confirmada em 2026-05-19; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "period": "2026-S1"
+    },
+    {
+      "id": "giorgia-prates-mandata-preta",
+      "kind": "project",
+      "code": "014.00077.2024",
+      "title": "Utilidade pública ao Instituto Paulo Leminski",
+      "result": "Aprovação final confirmada em 2026-05-19; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "period": "2026-S1"
+    },
+    {
+      "id": "dalton-borba",
+      "kind": "project",
+      "code": "014.00077.2024",
+      "title": "Utilidade pública ao Instituto Paulo Leminski",
+      "result": "Aprovação final confirmada em 2026-05-19; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "period": "2026-S1"
+    },
+    {
+      "id": "zezinho-sabara",
+      "kind": "project",
+      "code": "015.00003.2025",
+      "title": "Atualização da utilidade pública à Associação Padre Pedro Magnone",
+      "result": "Aprovação final confirmada em 2026-05-19; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/2o-turno-aprovada-utilidade-publica-ao-instituto-paulo-leminski-e-mais-um-projeto",
+      "period": "2026-S1"
+    },
+    {
+      "id": "toninho-da-farmacia",
+      "kind": "project",
+      "code": "005.00479.2025",
+      "title": "Dia de combate ao relacionamento abusivo",
+      "result": "Aprovação final confirmada em 2026-06-23; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/camara-de-curitiba-confirma-dia-contra-relacionamento-abusivo",
+      "period": "2026-S1"
+    },
+    {
+      "id": "marcos-vieira",
+      "kind": "project",
+      "code": "005.00668.2025",
+      "title": "Teste do Ceuzinho no SUS",
+      "result": "Aprovação final confirmada em 2026-06-29; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/teste-do-ceuzinho-no-sus-de-curitiba-projeto-de-lei-vai-a-sancao",
+      "period": "2026-S1"
+    },
+    {
+      "id": "amalia-tortato",
+      "kind": "project",
+      "code": "005.00668.2025",
+      "title": "Teste do Ceuzinho no SUS",
+      "result": "Aprovação final confirmada em 2026-06-29; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/teste-do-ceuzinho-no-sus-de-curitiba-projeto-de-lei-vai-a-sancao",
+      "period": "2026-S1"
+    },
+    {
+      "id": "hernani",
+      "kind": "project",
+      "code": "008.00024.2025",
+      "title": "Homenagem póstuma a empresário do transporte",
+      "result": "Aprovação final confirmada em 2026-06-09; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/utilidade-publica-a-capoeira-barracao-e-homenagem-postuma-vao-a-sancao",
+      "period": "2026-S1"
+    },
+    {
+      "id": "marcos-vieira",
+      "kind": "project",
+      "code": "115.00001.2026",
+      "title": "Cidadania honorária",
+      "result": "Aprovação final confirmada em 2026-06; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/camara-confirma-e-tres-cidadanias-honorarias-ja-podem-ser-promulgadas",
+      "period": "2026-S1"
+    },
+    {
+      "id": "guilherme-kilter",
+      "kind": "project",
+      "code": "005.00199.2025",
+      "title": "Monitoramento de riscos hidrológicos e geológicos",
+      "result": "Aprovação final confirmada em 2026-04-01; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/politica-de-alerta-para-alagamentos-e-aprovada-em-2o-turno",
+      "period": "2026-S1"
+    },
+    {
+      "id": "delegada-tathiana-guzella",
+      "kind": "project",
+      "code": "Lei 16.693/2026",
+      "title": "Implantação de espaços sensoriais",
+      "result": "Sanção confirmada em 2026-04-09; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/implantacao-de-espacos-sensoriais-em-curitiba-lei-entra-em-vigor-em-junho",
+      "period": "2026-S1"
+    },
+    {
+      "id": "pier-petruzziello",
+      "kind": "project",
+      "code": "Lei 16.701/2026",
+      "title": "Dispensa de autorização prévia para negócios de baixo risco",
+      "result": "Sanção confirmada em 2026-04-09; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/lei-que-desburocratiza-negocios-de-baixo-risco-e-sancionada-regras-passam-a-valer-em-julho",
+      "period": "2026-S1"
+    },
+    {
+      "id": "indiara-barbosa",
+      "kind": "project",
+      "code": "Lei 16.701/2026",
+      "title": "Dispensa de autorização prévia para negócios de baixo risco",
+      "result": "Sanção confirmada em 2026-04-09; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/lei-que-desburocratiza-negocios-de-baixo-risco-e-sancionada-regras-passam-a-valer-em-julho",
+      "period": "2026-S1"
+    },
+    {
+      "id": "rodrigo-marcial",
+      "kind": "project",
+      "code": "Lei 16.701/2026",
+      "title": "Dispensa de autorização prévia para negócios de baixo risco",
+      "result": "Sanção confirmada em 2026-04-09; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/lei-que-desburocratiza-negocios-de-baixo-risco-e-sancionada-regras-passam-a-valer-em-julho",
+      "period": "2026-S1"
+    },
+    {
+      "id": "delegada-tathiana-guzella",
+      "kind": "project",
+      "code": "Lei 16.680/2026",
+      "title": "Incentivo à empregabilidade local",
+      "result": "Sanção confirmada em 2026-03-24; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/lei-cria-diretrizes-para-incentivar-empregabilidade-local-em-curitiba",
+      "period": "2026-S1"
+    },
+    {
+      "id": "delegada-tathiana-guzella",
+      "kind": "project",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Aprovação final confirmada em 2026-08-03; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "indiara-barbosa",
+      "kind": "project",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Aprovação final confirmada em 2026-08-03; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "carlise-kwiatkowski",
+      "kind": "project",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Aprovação final confirmada em 2026-08-03; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "eder-borges",
+      "kind": "project",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Aprovação final confirmada em 2026-08-03; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "fernando-klinger",
+      "kind": "project",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Aprovação final confirmada em 2026-08-03; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "guilherme-kilter",
+      "kind": "project",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Aprovação final confirmada em 2026-08-03; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "joao-bettega",
+      "kind": "project",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Aprovação final confirmada em 2026-08-03; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "meri-martins",
+      "kind": "project",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Aprovação final confirmada em 2026-08-03; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "rafaela-lupion",
+      "kind": "project",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Aprovação final confirmada em 2026-08-03; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "bruno-rossi",
+      "kind": "project",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Aprovação final confirmada em 2026-08-03; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "toninho-da-farmacia",
+      "kind": "project",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Aprovação final confirmada em 2026-08-03; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "delegada-tathiana-guzella",
+      "kind": "project",
+      "code": "005.00195.2025",
+      "title": "Educação financeira, empreendedorismo e noções de Direito",
+      "result": "Aprovação final confirmada em 2026-08-12; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/camara-vota-3-projetos-de-lei-em-segundo-turno-educacao-obras-e-acao-social",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "indiara-barbosa",
+      "kind": "project",
+      "code": "005.00195.2025",
+      "title": "Educação financeira, empreendedorismo e noções de Direito",
+      "result": "Aprovação final confirmada em 2026-08-12; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/camara-vota-3-projetos-de-lei-em-segundo-turno-educacao-obras-e-acao-social",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "meri-martins",
+      "kind": "project",
+      "code": "014.00008.2026",
+      "title": "Utilidade pública à Associação Gol de Ouro",
+      "result": "Aprovação final confirmada em 2026-08-12; autoria ou coautoria registrada.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/camara-vota-3-projetos-de-lei-em-segundo-turno-educacao-obras-e-acao-social",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "guilherme-kilter",
+      "kind": "vote",
+      "code": "005.00149.2025",
+      "title": "Diretrizes de valores cívicos nas escolas",
+      "result": "Sim — segundo turno; voto individual explicitamente confirmado pela notícia oficial.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/por-18-a-5-camara-confirma-diretrizes-civicas-nas-escolas-de-curitiba",
+      "period": "2026-S1"
+    },
+    {
+      "id": "renan-ceschin",
+      "kind": "vote",
+      "code": "005.00149.2025",
+      "title": "Diretrizes de valores cívicos nas escolas",
+      "result": "Sim — segundo turno; voto individual explicitamente confirmado pela notícia oficial.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/por-18-a-5-camara-confirma-diretrizes-civicas-nas-escolas-de-curitiba",
+      "period": "2026-S1"
+    },
+    {
+      "id": "camilla-gonda",
+      "kind": "vote",
+      "code": "005.00149.2025",
+      "title": "Diretrizes de valores cívicos nas escolas",
+      "result": "Não — segundo turno; voto individual explicitamente confirmado pela notícia oficial.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/por-18-a-5-camara-confirma-diretrizes-civicas-nas-escolas-de-curitiba",
+      "period": "2026-S1"
+    },
+    {
+      "id": "professora-angela",
+      "kind": "vote",
+      "code": "005.00149.2025",
+      "title": "Diretrizes de valores cívicos nas escolas",
+      "result": "Não — segundo turno; voto individual explicitamente confirmado pela notícia oficial.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/por-18-a-5-camara-confirma-diretrizes-civicas-nas-escolas-de-curitiba",
+      "period": "2026-S1"
+    },
+    {
+      "id": "vanda-de-assis",
+      "kind": "vote",
+      "code": "005.00149.2025",
+      "title": "Diretrizes de valores cívicos nas escolas",
+      "result": "Não — segundo turno; voto individual explicitamente confirmado pela notícia oficial.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/por-18-a-5-camara-confirma-diretrizes-civicas-nas-escolas-de-curitiba",
+      "period": "2026-S1"
+    },
+    {
+      "id": "camilla-gonda",
+      "kind": "vote",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Não — segundo turno; voto individual explicitamente confirmado pela notícia oficial.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "giorgia-prates-mandata-preta",
+      "kind": "vote",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Não — segundo turno; voto individual explicitamente confirmado pela notícia oficial.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "lais-leao",
+      "kind": "vote",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Não — segundo turno; voto individual explicitamente confirmado pela notícia oficial.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "matteus-henrique",
+      "kind": "vote",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Não — segundo turno; voto individual explicitamente confirmado pela notícia oficial.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "professora-angela",
+      "kind": "vote",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Não — segundo turno; voto individual explicitamente confirmado pela notícia oficial.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
+    },
+    {
+      "id": "vanda-de-assis",
+      "kind": "vote",
+      "code": "005.00364.2025",
+      "title": "Reconhecimento de Curitiba como Capital Pró-Vida",
+      "result": "Não — segundo turno; voto individual explicitamente confirmado pela notícia oficial.",
+      "source": "https://legado.curitiba.pr.leg.br/informacao/noticias/projeto-que-reconhece-curitiba-como-capital-pro-vida-vai-a-sancao",
+      "period": "2026-JAN-NOV"
     }
   ],
   "diarias_auditadas": [
@@ -11328,6 +12442,1030 @@
       "valor_reais": null,
       "fonte": "https://fliphtml5.com/mrbuv/rxkm/#p=161",
       "periodo": "2026-S1"
+    }
+  ],
+  "tce_camara": {
+    "2025": {
+      "camara_empenhos": 1168,
+      "collected": "2026-12-07",
+      "diarias_empenhos": 26,
+      "diarias_por_perfil": {
+        "andressa-bianchessi": 1,
+        "bruno-rossi": 3,
+        "camilla-gonda": 1,
+        "carlise-kwiatkowski": 4,
+        "da-costa": 2,
+        "delegada-tathiana-guzella": 2,
+        "giorgia-prates-mandata-preta": 3,
+        "guilherme-kilter": 1,
+        "lais-leao": 1,
+        "leonidas-dias": 2,
+        "olimpio-araujo-junior": 1,
+        "professora-angela": 1,
+        "rafaela-lupion": 1,
+        "tico-kuzma": 1,
+        "vanda-de-assis": 2
+      },
+      "diarias_sem_identificacao": 0,
+      "diarias_universo_conciliado": true,
+      "note": "Soma do campo vlPagamento dos empenhos do exercício, conforme fotografia do TCE. Não é valor líquido de estornos nem inclui pagamentos de empenhos de exercícios anteriores. Campo ausente não foi tratado como pagamento; totais institucionais não são custos individuais.",
+      "pagamentos_conciliados": {
+        "00107/2025": "490.00",
+        "00293/2025": "780.00",
+        "00294/2025": "390.00",
+        "00304/2025": "680.00",
+        "00306/2025": "1320.00",
+        "00310/2025": "780.00",
+        "00311/2025": "490.00",
+        "00323/2025": "680.00",
+        "00363/2025": "1320.00",
+        "00503/2025": "780.00",
+        "00668/2025": "1830.00",
+        "0105/2025": "490.00",
+        "0106/2025": "1100.00",
+        "0114/2025": "490.00",
+        "0119/2025": "680.00",
+        "0127/2025": "490.00",
+        "0239/2025": "780.00",
+        "1009/2025": "1420.00",
+        "1137/2025": "840.00",
+        "1327/2025": "390.00",
+        "1504/2025": "390.00",
+        "1505/2025": "2640.00",
+        "1606/2025": "680.00",
+        "1611/2025": "390.00",
+        "1650/2025": "840.00"
+      },
+      "processos_conciliados": [
+        "00107/2025",
+        "00293/2025",
+        "00294/2025",
+        "00304/2025",
+        "00306/2025",
+        "00310/2025",
+        "00311/2025",
+        "00323/2025",
+        "00363/2025",
+        "00503/2025",
+        "00668/2025",
+        "0105/2025",
+        "0106/2025",
+        "0114/2025",
+        "0119/2025",
+        "0127/2025",
+        "0239/2025",
+        "1009/2025",
+        "1137/2025",
+        "1327/2025",
+        "1504/2025",
+        "1505/2025",
+        "1606/2025",
+        "1611/2025",
+        "1650/2025"
+      ],
+      "sha256": "55f48e24434031327dc1281d857b1bbd335b72a4864f880c44bbbb020d1e7ec8",
+      "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+      "totals": {
+        "comissionados": {
+          "empenhos": 24,
+          "label": "Vencimentos dos comissionados (Câmara inteira)",
+          "sem_campo_pagamento": 0,
+          "valor": "42726368.88"
+        },
+        "decimo": {
+          "empenhos": 2,
+          "label": "13º dos vereadores e presidente",
+          "sem_campo_pagamento": 0,
+          "valor": "724498.46"
+        },
+        "diarias": {
+          "empenhos": 26,
+          "label": "Diárias de agentes políticos",
+          "sem_campo_pagamento": 0,
+          "valor": "21350.00"
+        },
+        "hospedagem": {
+          "empenhos": 12,
+          "label": "Hospedagens (Câmara inteira)",
+          "sem_campo_pagamento": 2,
+          "valor": "69825.54"
+        },
+        "passagens": {
+          "empenhos": 15,
+          "label": "Passagens nacionais e internacionais (Câmara inteira)",
+          "sem_campo_pagamento": 3,
+          "valor": "221576.89"
+        },
+        "subsidio": {
+          "empenhos": 12,
+          "label": "Subsídios mensais dos vereadores e presidente",
+          "sem_campo_pagamento": 0,
+          "valor": "8882599.81"
+        }
+      },
+      "year": "2025"
+    }
+  },
+  "servidores_snapshot": {
+    "emitido": "2026-12-08T10:09",
+    "source": "https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores",
+    "arquivo_sha256": "73c85ff8aab03a287b1d3d70a5802d403b08b5384c3e162178e10fd56d5ecd85",
+    "registros": 790,
+    "criterio": "Vínculos ATIVO: assessores de gabinete parlamentar e chefes de gabinete, agrupados pela lotação. Outros cargos e cedidos excluídos da soma. Remuneração conforme campo do cadastro; competência, bruto/líquido e pagamento não especificados.",
+    "gabinetes": [
+      {
+        "id": "alexandre-leprevost",
+        "name": "Alexandre Leprevost",
+        "remuneracao_centavos": 2139856,
+        "assessores": 8,
+        "chefia": 1,
+        "equipe": 9,
+        "equipe_centavos": 11159781,
+        "outros_vinculos": 0
+      },
+      {
+        "id": "amalia-tortato",
+        "name": "Amália Tortato",
+        "remuneracao_centavos": 2139856,
+        "assessores": 8,
+        "chefia": 1,
+        "equipe": 9,
+        "equipe_centavos": 10958468,
+        "outros_vinculos": 0
+      },
+      {
+        "id": "andressa-bianchessi",
+        "name": "Andressa Bianchessi",
+        "remuneracao_centavos": 2139856,
+        "assessores": 7,
+        "chefia": 1,
+        "equipe": 8,
+        "equipe_centavos": 10979751,
+        "outros_vinculos": 0
+      },
+      {
+        "id": "angelo-vanhoni",
+        "name": "Angelo Vanhoni",
+        "remuneracao_centavos": 0,
+        "assessores": 8,
+        "chefia": 1,
+        "equipe": 9,
+        "equipe_centavos": 10920716,
+        "outros_vinculos": 1
+      },
+      {
+        "id": "beto-moraes",
+        "name": "Beto Moraes",
+        "remuneracao_centavos": 2139856,
+        "assessores": 7,
+        "chefia": 1,
+        "equipe": 8,
+        "equipe_centavos": 11145845,
+        "outros_vinculos": 2
+      },
+      {
+        "id": "bruno-rossi",
+        "name": "Bruno Rossi",
+        "remuneracao_centavos": 2139856,
+        "assessores": 6,
+        "chefia": 1,
+        "equipe": 7,
+        "equipe_centavos": 10424622,
+        "outros_vinculos": 1
+      },
+      {
+        "id": "camilla-gonda",
+        "name": "Camilla Gonda",
+        "remuneracao_centavos": 2139856,
+        "assessores": 8,
+        "chefia": 1,
+        "equipe": 9,
+        "equipe_centavos": 11157452,
+        "outros_vinculos": 0
+      },
+      {
+        "id": "carlise-kwiatkowski",
+        "name": "Carlise Kwiatkowski",
+        "remuneracao_centavos": 2139856,
+        "assessores": 8,
+        "chefia": 1,
+        "equipe": 9,
+        "equipe_centavos": 11055452,
+        "outros_vinculos": 2
+      },
+      {
+        "id": "dalton-borba",
+        "name": "Dalton Borba",
+        "remuneracao_centavos": 2139856,
+        "assessores": 5,
+        "chefia": 1,
+        "equipe": 6,
+        "equipe_centavos": 9564390,
+        "outros_vinculos": 0
+      },
+      {
+        "id": "delegada-tathiana-guzella",
+        "name": "Delegada Tathiana Guzella",
+        "remuneracao_centavos": 0,
+        "assessores": 7,
+        "chefia": 1,
+        "equipe": 8,
+        "equipe_centavos": 10649224,
+        "outros_vinculos": 0
+      },
+      {
+        "id": "eder-borges",
+        "name": "Eder Borges",
+        "remuneracao_centavos": 2139856,
+        "assessores": 8,
+        "chefia": 1,
+        "equipe": 9,
+        "equipe_centavos": 11095716,
+        "outros_vinculos": 0
+      },
+      {
+        "id": "fernando-klinger",
+        "name": "Fernando Klinger",
+        "remuneracao_centavos": 2139856,
+        "assessores": 8,
+        "chefia": 1,
+        "equipe": 9,
+        "equipe_centavos": 11235508,
+        "outros_vinculos": 0
+      },
+      {
+        "id": "giorgia-prates-mandata-preta",
+        "name": "Giorgia Prates - Mandata Preta",
+        "remuneracao_centavos": 2139856,
+        "assessores": 7,
+        "chefia": 1,
+        "equipe": 8,
+        "equipe_centavos": 10320752,
+        "outros_vinculos": 0
+      },
+      {
+        "id": "guilherme-kilter",
+        "name": "Guilherme Kilter",
+        "remuneracao_centavos": 2139856,
+        "assessores": 8,
+        "chefia": 1,
+        "equipe": 9,
+        "equipe_centavos": 11121598,
+        "outros_vinculos": 0
+      },
+      {
+        "id": "hernani",
+        "name": "Hernani",
+        "remuneracao_centavos": 2139856,
+        "assessores": 8,
+        "chefia": 1,
+        "equipe": 9,
+        "equipe_centavos": 10080463,
+        "outros_vinculos": 0
+      },
+      {
+        "id": "indiara-barbosa",
+        "name": "Indiara Barbosa",
+        "remuneracao_centavos": 2139856,
+        "assessores": 7,
+        "chefia": 1,
+        "equipe": 8,
+        "equipe_centavos": 9039382,
+        "outros_vinculos": 0
+      },
+      {
+        "id": "jasson-goulart",
+        "name": "Jasson Goulart",
+        "remuneracao_centavos": 1355242,
+        "assessores": 8,
+        "chefia": 1,
+        "equipe": 9,
+        "equipe_centavos": 11049501,
+        "outros_vinculos": 0
+      },
+      {
+        "id": "joao-bettega",
+        "name": "João Bettega",
+        "remuneracao_centavos": 2139856,
+        "assessores": 6,
+        "chefia": 1,
+        "equipe": 7,
+        "equipe_centavos": 9424212,
+        "outros_vinculos": 0
+      },
+      {
+        "id": "lais-leao",
+        "name": "Laís Leão",
+        "remuneracao_centavos": 2139856,
+        "assessores": 8,
+        "chefia": 1,
+        "equipe": 9,
+        "equipe_centavos": 11182215,
+        "outros_vinculos": 0
+      },
+      {
+        "id": "leonidas-dias",
+        "name": "Leonidas Dias",
+        "remuneracao_centavos": 2139856,
+        "assessores": 6,
+        "chefia": 1,
+        "equipe": 7,
+        "equipe_centavos": 10398312,
+        "outros_vinculos": 0
+      },
+      {
+        "id": "luciano-carvalho",
+        "name": "Luciano Carvalho",
+        "remuneracao_centavos": 2139856,
+        "assessores": 8,
+        "chefia": 1,
+        "equipe": 9,
+        "equipe_centavos": 9442596,
+        "outros_vinculos": 0
+      },
+      {
+        "id": "marcos-vieira",
+        "name": "Marcos Vieira",
+        "remuneracao_centavos": 2139856,
+        "assessores": 8,
+        "chefia": 1,
+        "equipe": 9,
+        "equipe_centavos": 11144259,
+        "outros_vinculos": 0
+      },
+      {
+        "id": "matteus-henrique",
+        "name": "Matteus Henrique",
+        "remuneracao_centavos": 2139856,
+        "assessores": 8,
+        "chefia": 1,
+        "equipe": 9,
+        "equipe_centavos": 10981311,
+        "outros_vinculos": 0
+      },
+      {
+        "id": "mauro-bobato",
+        "name": "Mauro Bobato",
+        "remuneracao_centavos": 2139856,
+        "assessores": 8,
+        "chefia": 1,
+        "equipe": 9,
+        "equipe_centavos": 11041960,
+        "outros_vinculos": 0
+      },
+      {
+        "id": "meri-martins",
+        "name": "Meri Martins",
+        "remuneracao_centavos": 2139856,
+        "assessores": 8,
+        "chefia": 1,
+        "equipe": 9,
+        "equipe_centavos": 11144248,
+        "outros_vinculos": 0
+      },
+      {
+        "id": "nori-seto",
+        "name": "Nori Seto",
+        "remuneracao_centavos": 2139856,
+        "assessores": 8,
+        "chefia": 1,
+        "equipe": 9,
+        "equipe_centavos": 10928139,
+        "outros_vinculos": 0
+      },
+      {
+        "id": "olimpio-araujo-junior",
+        "name": "Olimpio Araujo Junior",
+        "remuneracao_centavos": 2139856,
+        "assessores": 6,
+        "chefia": 1,
+        "equipe": 7,
+        "equipe_centavos": 10768414,
+        "outros_vinculos": 0
+      },
+      {
+        "id": "pier-petruzziello",
+        "name": "Pier Petruzziello",
+        "remuneracao_centavos": 2139856,
+        "assessores": 7,
+        "chefia": 1,
+        "equipe": 8,
+        "equipe_centavos": 10964474,
+        "outros_vinculos": 0
+      },
+      {
+        "id": "professor-euler",
+        "name": "Professor Euler",
+        "remuneracao_centavos": 2139856,
+        "assessores": 7,
+        "chefia": 1,
+        "equipe": 8,
+        "equipe_centavos": 10744112,
+        "outros_vinculos": 0
+      },
+      {
+        "id": "professora-angela",
+        "name": "Professora Angela",
+        "remuneracao_centavos": 2139856,
+        "assessores": 7,
+        "chefia": 1,
+        "equipe": 8,
+        "equipe_centavos": 10804719,
+        "outros_vinculos": 0
+      },
+      {
+        "id": "rafaela-lupion",
+        "name": "Rafaela Lupion",
+        "remuneracao_centavos": 2139856,
+        "assessores": 7,
+        "chefia": 1,
+        "equipe": 8,
+        "equipe_centavos": 10865386,
+        "outros_vinculos": 0
+      },
+      {
+        "id": "renan-ceschin",
+        "name": "Renan Ceschin",
+        "remuneracao_centavos": 2139856,
+        "assessores": 6,
+        "chefia": 1,
+        "equipe": 7,
+        "equipe_centavos": 10866992,
+        "outros_vinculos": 0
+      },
+      {
+        "id": "sargento-tania-guerreiro",
+        "name": "Sargento Tânia Guerreiro",
+        "remuneracao_centavos": 2139856,
+        "assessores": 7,
+        "chefia": 1,
+        "equipe": 8,
+        "equipe_centavos": 10059387,
+        "outros_vinculos": 1
+      },
+      {
+        "id": "serginho-do-posto",
+        "name": "Serginho do Posto",
+        "remuneracao_centavos": 2139856,
+        "assessores": 5,
+        "chefia": 1,
+        "equipe": 6,
+        "equipe_centavos": 8881793,
+        "outros_vinculos": 0
+      },
+      {
+        "id": "tiago-zeglin",
+        "name": "Tiago Zeglin",
+        "remuneracao_centavos": 2139856,
+        "assessores": 7,
+        "chefia": 1,
+        "equipe": 8,
+        "equipe_centavos": 10776298,
+        "outros_vinculos": 1
+      },
+      {
+        "id": "tico-kuzma",
+        "name": "Tico Kuzma",
+        "remuneracao_centavos": 2608098,
+        "assessores": 7,
+        "chefia": 1,
+        "equipe": 8,
+        "equipe_centavos": 10986633,
+        "outros_vinculos": 0
+      },
+      {
+        "id": "vanda-de-assis",
+        "name": "Vanda de Assis",
+        "remuneracao_centavos": 2139856,
+        "assessores": 8,
+        "chefia": 1,
+        "equipe": 9,
+        "equipe_centavos": 10689903,
+        "outros_vinculos": 0
+      },
+      {
+        "id": "zezinho-sabara",
+        "name": "Zezinho Sabará",
+        "remuneracao_centavos": 2139856,
+        "assessores": 8,
+        "chefia": 1,
+        "equipe": 9,
+        "equipe_centavos": 11022969,
+        "outros_vinculos": 0
+      }
+    ]
+  },
+  "folhas_mensais": {
+    "2026-12": {
+      "competencia": "2026-12",
+      "source": "https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores",
+      "emitido": "Exportado em: 08/12/2026 10:17",
+      "atualizado": "Última atualização: 07/12/2026 22:00:46.872",
+      "arquivos": {
+        "Vereadores - Remunerações.XLS": "93f50e53fb96a250f1ac55d0504d78137043e78cf2b6c7ccef165205781f8fd9",
+        "Servidores e Estagiários - Remunerações.XLS": "9a933a2d6d45ecaf28a0a1a5ec8b17d1a19224e319698ad5cb7ab3da6cc58620",
+        "Folha de Pagamento.XLS": "189d55c7e5b2c87a111745d61bd65530991f229b3dc3cd8a8266dbc70937ca6e"
+      },
+      "total_bruto": 835295583,
+      "total_liquido": 418331700,
+      "registros": 586,
+      "gabinetes": [
+        {
+          "id": "alexandre-leprevost",
+          "name": "Alexandre Leprevost",
+          "salario_bruto": 534964,
+          "salario_liquido": 467009,
+          "equipe_bruto": 1927146,
+          "equipe_liquido": 1764644,
+          "equipe": 9,
+          "assessoria_bruto": 1927146,
+          "assessoria_liquido": 1764644,
+          "assessoria": 9
+        },
+        {
+          "id": "amalia-tortato",
+          "name": "Amália Tortato",
+          "salario_bruto": 2139856,
+          "salario_liquido": 1089166,
+          "equipe_bruto": 6033579,
+          "equipe_liquido": 3368929,
+          "equipe": 8,
+          "assessoria_bruto": 6033579,
+          "assessoria_liquido": 3368929,
+          "assessoria": 8
+        },
+        {
+          "id": "andressa-bianchessi",
+          "name": "Andressa Bianchessi",
+          "salario_bruto": 2139856,
+          "salario_liquido": 928677,
+          "equipe_bruto": 9185438,
+          "equipe_liquido": 4174104,
+          "equipe": 8,
+          "assessoria_bruto": 9185438,
+          "assessoria_liquido": 4174104,
+          "assessoria": 8
+        },
+        {
+          "id": "angelo-vanhoni",
+          "name": "Angelo Vanhoni",
+          "salario_bruto": null,
+          "salario_liquido": null,
+          "equipe_bruto": 10006028,
+          "equipe_liquido": 4550677,
+          "equipe": 10,
+          "assessoria_bruto": 8104816,
+          "assessoria_liquido": 3771007,
+          "assessoria": 9
+        },
+        {
+          "id": "beto-moraes",
+          "name": "Beto Moraes",
+          "salario_bruto": 2139856,
+          "salario_liquido": 928677,
+          "equipe_bruto": 9725749,
+          "equipe_liquido": 4558381,
+          "equipe": 8,
+          "assessoria_bruto": 9725749,
+          "assessoria_liquido": 4558381,
+          "assessoria": 8
+        },
+        {
+          "id": "bruno-rossi",
+          "name": "Bruno Rossi",
+          "salario_bruto": 2139856,
+          "salario_liquido": 939104,
+          "equipe_bruto": 6468279,
+          "equipe_liquido": 3330635,
+          "equipe": 7,
+          "assessoria_bruto": 5042985,
+          "assessoria_liquido": 2717675,
+          "assessoria": 6
+        },
+        {
+          "id": "camilla-gonda",
+          "name": "Camilla Gonda",
+          "salario_bruto": 2139856,
+          "salario_liquido": 928677,
+          "equipe_bruto": 5268127,
+          "equipe_liquido": 3342233,
+          "equipe": 9,
+          "assessoria_bruto": 5268127,
+          "assessoria_liquido": 3342233,
+          "assessoria": 9
+        },
+        {
+          "id": "carlise-kwiatkowski",
+          "name": "Carlise Kwiatkowski",
+          "salario_bruto": 2139856,
+          "salario_liquido": 928677,
+          "equipe_bruto": 13386920,
+          "equipe_liquido": 8499252,
+          "equipe": 10,
+          "assessoria_bruto": 6519868,
+          "assessoria_liquido": 3570207,
+          "assessoria": 9
+        },
+        {
+          "id": "dalton-borba",
+          "name": "Dalton Borba",
+          "salario_bruto": 891607,
+          "salario_liquido": 670867,
+          "equipe_bruto": 2953754,
+          "equipe_liquido": 2341363,
+          "equipe": 6,
+          "assessoria_bruto": 2953754,
+          "assessoria_liquido": 2341363,
+          "assessoria": 6
+        },
+        {
+          "id": "delegada-tathiana-guzella",
+          "name": "Delegada Tathiana Guzella",
+          "salario_bruto": null,
+          "salario_liquido": null,
+          "equipe_bruto": 9185434,
+          "equipe_liquido": 4390483,
+          "equipe": 8,
+          "assessoria_bruto": 9185434,
+          "assessoria_liquido": 4390483,
+          "assessoria": 8
+        },
+        {
+          "id": "eder-borges",
+          "name": "Eder Borges",
+          "salario_bruto": 2139856,
+          "salario_liquido": 928677,
+          "equipe_bruto": 7510454,
+          "equipe_liquido": 3911978,
+          "equipe": 9,
+          "assessoria_bruto": 7510454,
+          "assessoria_liquido": 3911978,
+          "assessoria": 9
+        },
+        {
+          "id": "fernando-klinger",
+          "name": "Fernando Klinger",
+          "salario_bruto": 2139856,
+          "salario_liquido": 928677,
+          "equipe_bruto": 9779065,
+          "equipe_liquido": 4788240,
+          "equipe": 9,
+          "assessoria_bruto": 9779065,
+          "assessoria_liquido": 4788240,
+          "assessoria": 9
+        },
+        {
+          "id": "giorgia-prates-mandata-preta",
+          "name": "Giorgia Prates - Mandata Preta",
+          "salario_bruto": 2139856,
+          "salario_liquido": 928677,
+          "equipe_bruto": 5925526,
+          "equipe_liquido": 3564752,
+          "equipe": 8,
+          "assessoria_bruto": 5925526,
+          "assessoria_liquido": 3564752,
+          "assessoria": 8
+        },
+        {
+          "id": "guilherme-kilter",
+          "name": "Guilherme Kilter",
+          "salario_bruto": 2139856,
+          "salario_liquido": 928677,
+          "equipe_bruto": 4565723,
+          "equipe_liquido": 2881776,
+          "equipe": 9,
+          "assessoria_bruto": 4565723,
+          "assessoria_liquido": 2881776,
+          "assessoria": 9
+        },
+        {
+          "id": "hernani",
+          "name": "Hernani",
+          "salario_bruto": 2139856,
+          "salario_liquido": 928677,
+          "equipe_bruto": 9113399,
+          "equipe_liquido": 4605690,
+          "equipe": 9,
+          "assessoria_bruto": 9113399,
+          "assessoria_liquido": 4605690,
+          "assessoria": 9
+        },
+        {
+          "id": "indiara-barbosa",
+          "name": "Indiara Barbosa",
+          "salario_bruto": 2139856,
+          "salario_liquido": 933890,
+          "equipe_bruto": 5943530,
+          "equipe_liquido": 2984089,
+          "equipe": 8,
+          "assessoria_bruto": 5943530,
+          "assessoria_liquido": 2984089,
+          "assessoria": 8
+        },
+        {
+          "id": "jasson-goulart",
+          "name": "Jasson Goulart",
+          "salario_bruto": 2139856,
+          "salario_liquido": 928677,
+          "equipe_bruto": 9149436,
+          "equipe_liquido": 4567626,
+          "equipe": 9,
+          "assessoria_bruto": 9149436,
+          "assessoria_liquido": 4567626,
+          "assessoria": 9
+        },
+        {
+          "id": "joao-bettega",
+          "name": "João Bettega",
+          "salario_bruto": 2139856,
+          "salario_liquido": 928677,
+          "equipe_bruto": 7753609,
+          "equipe_liquido": 3687193,
+          "equipe": 7,
+          "assessoria_bruto": 7753609,
+          "assessoria_liquido": 3687193,
+          "assessoria": 7
+        },
+        {
+          "id": "lais-leao",
+          "name": "Laís Leão",
+          "salario_bruto": 2139856,
+          "salario_liquido": 928677,
+          "equipe_bruto": 8951312,
+          "equipe_liquido": 4395877,
+          "equipe": 9,
+          "assessoria_bruto": 8951312,
+          "assessoria_liquido": 4395877,
+          "assessoria": 9
+        },
+        {
+          "id": "leonidas-dias",
+          "name": "Leonidas Dias",
+          "salario_bruto": 2139856,
+          "salario_liquido": 928677,
+          "equipe_bruto": 9131413,
+          "equipe_liquido": 4152985,
+          "equipe": 7,
+          "assessoria_bruto": 9131413,
+          "assessoria_liquido": 4152985,
+          "assessoria": 7
+        },
+        {
+          "id": "luciano-carvalho",
+          "name": "Luciano Carvalho",
+          "salario_bruto": 713285,
+          "salario_liquido": 552889,
+          "equipe_bruto": 2464700,
+          "equipe_liquido": 2208242,
+          "equipe": 9,
+          "assessoria_bruto": 2464700,
+          "assessoria_liquido": 2208242,
+          "assessoria": 9
+        },
+        {
+          "id": "marcos-vieira",
+          "name": "Marcos Vieira",
+          "salario_bruto": 2139856,
+          "salario_liquido": 939104,
+          "equipe_bruto": 8429002,
+          "equipe_liquido": 4022592,
+          "equipe": 8,
+          "assessoria_bruto": 8429002,
+          "assessoria_liquido": 4022592,
+          "assessoria": 8
+        },
+        {
+          "id": "matteus-henrique",
+          "name": "Matteus Henrique",
+          "salario_bruto": 891607,
+          "salario_liquido": 471897,
+          "equipe_bruto": 3367989,
+          "equipe_liquido": 2875914,
+          "equipe": 9,
+          "assessoria_bruto": 3367989,
+          "assessoria_liquido": 2875914,
+          "assessoria": 9
+        },
+        {
+          "id": "mauro-bobato",
+          "name": "Mauro Bobato",
+          "salario_bruto": 1248249,
+          "salario_liquido": 924218,
+          "equipe_bruto": 5619328,
+          "equipe_liquido": 4597595,
+          "equipe": 9,
+          "assessoria_bruto": 5619328,
+          "assessoria_liquido": 4597595,
+          "assessoria": 9
+        },
+        {
+          "id": "meri-martins",
+          "name": "Meri Martins",
+          "salario_bruto": 2139856,
+          "salario_liquido": 928677,
+          "equipe_bruto": 9293510,
+          "equipe_liquido": 4565174,
+          "equipe": 9,
+          "assessoria_bruto": 9293510,
+          "assessoria_liquido": 4565174,
+          "assessoria": 9
+        },
+        {
+          "id": "nori-seto",
+          "name": "Nori Seto",
+          "salario_bruto": 2139856,
+          "salario_liquido": 1067495,
+          "equipe_bruto": 9023370,
+          "equipe_liquido": 4159852,
+          "equipe": 9,
+          "assessoria_bruto": 9023370,
+          "assessoria_liquido": 4159852,
+          "assessoria": 9
+        },
+        {
+          "id": "olimpio-araujo-junior",
+          "name": "Olimpio Araujo Junior",
+          "salario_bruto": 2139856,
+          "salario_liquido": 928677,
+          "equipe_bruto": 9725782,
+          "equipe_liquido": 4448039,
+          "equipe": 7,
+          "assessoria_bruto": 9725782,
+          "assessoria_liquido": 4448039,
+          "assessoria": 7
+        },
+        {
+          "id": "pier-petruzziello",
+          "name": "Pier Petruzziello",
+          "salario_bruto": 2139856,
+          "salario_liquido": 928677,
+          "equipe_bruto": 9745252,
+          "equipe_liquido": 4452357,
+          "equipe": 8,
+          "assessoria_bruto": 9745252,
+          "assessoria_liquido": 4452357,
+          "assessoria": 8
+        },
+        {
+          "id": "professor-euler",
+          "name": "Professor Euler",
+          "salario_bruto": 2139856,
+          "salario_liquido": 1094379,
+          "equipe_bruto": 8591092,
+          "equipe_liquido": 4487549,
+          "equipe": 8,
+          "assessoria_bruto": 8591092,
+          "assessoria_liquido": 4487549,
+          "assessoria": 8
+        },
+        {
+          "id": "professora-angela",
+          "name": "Professora Angela",
+          "salario_bruto": 2139856,
+          "salario_liquido": 820920,
+          "equipe_bruto": 9005314,
+          "equipe_liquido": 4543571,
+          "equipe": 8,
+          "assessoria_bruto": 9005314,
+          "assessoria_liquido": 4543571,
+          "assessoria": 8
+        },
+        {
+          "id": "rafaela-lupion",
+          "name": "Rafaela Lupion",
+          "salario_bruto": 2139856,
+          "salario_liquido": 928677,
+          "equipe_bruto": 9077390,
+          "equipe_liquido": 4284943,
+          "equipe": 8,
+          "assessoria_bruto": 9077390,
+          "assessoria_liquido": 4284943,
+          "assessoria": 8
+        },
+        {
+          "id": "renan-ceschin",
+          "name": "Renan Ceschin",
+          "salario_bruto": 2139856,
+          "salario_liquido": 939104,
+          "equipe_bruto": 9437597,
+          "equipe_liquido": 4359539,
+          "equipe": 7,
+          "assessoria_bruto": 9437597,
+          "assessoria_liquido": 4359539,
+          "assessoria": 7
+        },
+        {
+          "id": "sargento-tania-guerreiro",
+          "name": "Sargento Tânia Guerreiro",
+          "salario_bruto": 2139856,
+          "salario_liquido": 928677,
+          "equipe_bruto": 9698296,
+          "equipe_liquido": 4576070,
+          "equipe": 9,
+          "assessoria_bruto": 9131418,
+          "assessoria_liquido": 4249865,
+          "assessoria": 8
+        },
+        {
+          "id": "serginho-do-posto",
+          "name": "Serginho do Posto",
+          "salario_bruto": 2139856,
+          "salario_liquido": 928677,
+          "equipe_bruto": 7996770,
+          "equipe_liquido": 3639972,
+          "equipe": 6,
+          "assessoria_bruto": 7996770,
+          "assessoria_liquido": 3639972,
+          "assessoria": 6
+        },
+        {
+          "id": "tiago-zeglin",
+          "name": "Tiago Zeglin",
+          "salario_bruto": 2139856,
+          "salario_liquido": 939104,
+          "equipe_bruto": 9617697,
+          "equipe_liquido": 4504715,
+          "equipe": 8,
+          "assessoria_bruto": 9617697,
+          "assessoria_liquido": 4504715,
+          "assessoria": 8
+        },
+        {
+          "id": "tico-kuzma",
+          "name": "Tico Kuzma",
+          "salario_bruto": 2608098,
+          "salario_liquido": 1127680,
+          "equipe_bruto": 9725761,
+          "equipe_liquido": 4516208,
+          "equipe": 8,
+          "assessoria_bruto": 9725761,
+          "assessoria_liquido": 4516208,
+          "assessoria": 8
+        },
+        {
+          "id": "vanda-de-assis",
+          "name": "Vanda de Assis",
+          "salario_bruto": 2139856,
+          "salario_liquido": 928677,
+          "equipe_bruto": 7852656,
+          "equipe_liquido": 3885971,
+          "equipe": 9,
+          "assessoria_bruto": 7852656,
+          "assessoria_liquido": 3885971,
+          "assessoria": 9
+        },
+        {
+          "id": "zezinho-sabara",
+          "name": "Zezinho Sabará",
+          "salario_bruto": 2139856,
+          "salario_liquido": 933890,
+          "equipe_bruto": 9725750,
+          "equipe_liquido": 4641692,
+          "equipe": 9,
+          "assessoria_bruto": 9725750,
+          "assessoria_liquido": 4641692,
+          "assessoria": 9
+        }
+      ],
+      "presidencia_separada": {
+        "registros": 7,
+        "bruto": 10931661,
+        "liquido": 4860221
+      }
+    }
+  },
+  "transferencias": [
+    {
+      "titulo": "Transferências Financeiras Recebidas",
+      "emitido": "Exportado em: 08/12/2026 10:16",
+      "atualizado": "Última atualização: 07/12/2026 20:22:05.929",
+      "arquivo_sha256": "a3eb5ca620b4f3778c2440a166e838e0cdad637a42981fe44df0e5cbabaa3496",
+      "anos": {
+        "2026": 25639222130,
+        "2025": 24941611253,
+        "2024": 19500000000,
+        "2023": 9916667500,
+        "2022": 6405333100,
+        "2021": 2465833400,
+        "2020": 5923877300,
+        "2019": 12788874600,
+        "2018": 14877800000,
+        "2017": 13058100000,
+        "2016": 12045880000,
+        "2015": 13798800000,
+        "2014": 5023478889
+      }
+    },
+    {
+      "titulo": "Transferências Financeiras Concedidas",
+      "emitido": "Exportado em: 08/12/2026 10:16",
+      "atualizado": "Última atualização: 07/12/2026 20:22:05.923",
+      "arquivo_sha256": "675b6e1c3f3ac5906b31ad4b6b59c69b1ab4a84cd4b773ffc084941f95ce7fd6",
+      "anos": {
+        "2026": 4301286728,
+        "2025": 6497137793,
+        "2024": 1955870113
+      }
     }
   ]
 }
