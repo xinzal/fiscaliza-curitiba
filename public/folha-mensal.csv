@@ -1,39 +1,235 @@
 ﻿competencia,id,name,salario_bruto,salario_liquido,equipe_bruto,equipe_liquido,equipe,assessoria_bruto,assessoria_liquido,assessoria,source
-2026-12,alexandre-leprevost,Alexandre Leprevost,534964,467009,1927146,1764644,9,1927146,1764644,9,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,amalia-tortato,Amália Tortato,2139856,1089166,6033579,3368929,8,6033579,3368929,8,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,andressa-bianchessi,Andressa Bianchessi,2139856,928677,9185438,4174104,8,9185438,4174104,8,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,angelo-vanhoni,Angelo Vanhoni,,,10006028,4550677,10,8104816,3771007,9,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,beto-moraes,Beto Moraes,2139856,928677,9725749,4558381,8,9725749,4558381,8,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,bruno-rossi,Bruno Rossi,2139856,939104,6468279,3330635,7,5042985,2717675,6,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,camilla-gonda,Camilla Gonda,2139856,928677,5268127,3342233,9,5268127,3342233,9,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,carlise-kwiatkowski,Carlise Kwiatkowski,2139856,928677,13386920,8499252,10,6519868,3570207,9,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,dalton-borba,Dalton Borba,891607,670867,2953754,2341363,6,2953754,2341363,6,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,delegada-tathiana-guzella,Delegada Tathiana Guzella,,,9185434,4390483,8,9185434,4390483,8,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,eder-borges,Eder Borges,2139856,928677,7510454,3911978,9,7510454,3911978,9,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,fernando-klinger,Fernando Klinger,2139856,928677,9779065,4788240,9,9779065,4788240,9,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,giorgia-prates-mandata-preta,Giorgia Prates - Mandata Preta,2139856,928677,5925526,3564752,8,5925526,3564752,8,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,guilherme-kilter,Guilherme Kilter,2139856,928677,4565723,2881776,9,4565723,2881776,9,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,hernani,Hernani,2139856,928677,9113399,4605690,9,9113399,4605690,9,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,indiara-barbosa,Indiara Barbosa,2139856,933890,5943530,2984089,8,5943530,2984089,8,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,jasson-goulart,Jasson Goulart,2139856,928677,9149436,4567626,9,9149436,4567626,9,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,joao-bettega,João Bettega,2139856,928677,7753609,3687193,7,7753609,3687193,7,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,lais-leao,Laís Leão,2139856,928677,8951312,4395877,9,8951312,4395877,9,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,leonidas-dias,Leonidas Dias,2139856,928677,9131413,4152985,7,9131413,4152985,7,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,luciano-carvalho,Luciano Carvalho,713285,552889,2464700,2208242,9,2464700,2208242,9,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,marcos-vieira,Marcos Vieira,2139856,939104,8429002,4022592,8,8429002,4022592,8,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,matteus-henrique,Matteus Henrique,891607,471897,3367989,2875914,9,3367989,2875914,9,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,mauro-bobato,Mauro Bobato,1248249,924218,5619328,4597595,9,5619328,4597595,9,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,meri-martins,Meri Martins,2139856,928677,9293510,4565174,9,9293510,4565174,9,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,nori-seto,Nori Seto,2139856,1067495,9023370,4159852,9,9023370,4159852,9,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,olimpio-araujo-junior,Olimpio Araujo Junior,2139856,928677,9725782,4448039,7,9725782,4448039,7,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,pier-petruzziello,Pier Petruzziello,2139856,928677,9745252,4452357,8,9745252,4452357,8,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,professor-euler,Professor Euler,2139856,1094379,8591092,4487549,8,8591092,4487549,8,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,professora-angela,Professora Angela,2139856,820920,9005314,4543571,8,9005314,4543571,8,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,rafaela-lupion,Rafaela Lupion,2139856,928677,9077390,4284943,8,9077390,4284943,8,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,renan-ceschin,Renan Ceschin,2139856,939104,9437597,4359539,7,9437597,4359539,7,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,sargento-tania-guerreiro,Sargento Tânia Guerreiro,2139856,928677,9698296,4576070,9,9131418,4249865,8,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,serginho-do-posto,Serginho do Posto,2139856,928677,7996770,3639972,6,7996770,3639972,6,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,tiago-zeglin,Tiago Zeglin,2139856,939104,9617697,4504715,8,9617697,4504715,8,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,tico-kuzma,Tico Kuzma,2608098,1127680,9725761,4516208,8,9725761,4516208,8,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,vanda-de-assis,Vanda de Assis,2139856,928677,7852656,3885971,9,7852656,3885971,9,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
-2026-12,zezinho-sabara,Zezinho Sabará,2139856,933890,9725750,4641692,9,9725750,4641692,9,https://cmcuritiba.eloweb.net/portaltransparencia/1/servidores
+2026-07,amalia-tortato,Amália Tortato,2139856,1570634,11438729,8964132,11,11156529,8681932,9,https://transparencia.betha.cloud/
+2026-07,andressa-bianchessi,Andressa Bianchessi,2139856,1570634,10695702,8322161,10,10407502,8033961,8,https://transparencia.betha.cloud/
+2026-07,angelo-vanhoni,Angelo Vanhoni,,,13212514,10372788,12,10458857,8191899,9,https://transparencia.betha.cloud/
+2026-07,beto-moraes,Beto Moraes,2139856,1570634,10580124,8332345,9,10468124,8220345,8,https://transparencia.betha.cloud/
+2026-07,bruno-rossi,Bruno Rossi,2139856,1581061,16056999,12583094,12,14176451,11078682,8,https://transparencia.betha.cloud/
+2026-07,bruno-secco,Bruno Secco,3388105,1852895,32208627,25996609,8,32208627,25996609,8,https://transparencia.betha.cloud/
+2026-07,camilla-gonda,Camilla Gonda,2139856,1570634,10186186,7944300,10,9908786,7666900,8,https://transparencia.betha.cloud/
+2026-07,carlise-kwiatkowski,Carlise Kwiatkowski,2139856,1570634,17840273,11330690,13,10856569,8511973,9,https://transparencia.betha.cloud/
+2026-07,da-costa,Da Costa,2139856,1717142,10079961,7915124,8,9952361,7787524,7,https://transparencia.betha.cloud/
+2026-07,delegada-tathiana-guzella,Delegada Tathiana Guzella,,,10722762,8270383,11,10452562,8000183,9,https://transparencia.betha.cloud/
+2026-07,eder-borges,Eder Borges,2139856,1570634,9254125,7288075,8,9093525,7127475,7,https://transparencia.betha.cloud/
+2026-07,fernando-klinger,Fernando Klinger,2139856,1570634,11059515,8809490,11,10771315,8521290,9,https://transparencia.betha.cloud/
+2026-07,giorgia-prates-mandata-preta,Giorgia Prates - Mandata Preta,2139856,1570634,10366435,8027360,9,10165002,7825927,8,https://transparencia.betha.cloud/
+2026-07,guilherme-kilter,Guilherme Kilter,2139856,1570634,9977725,7781605,9,9713525,7517405,7,https://transparencia.betha.cloud/
+2026-07,hernani,Hernani,2139856,1570634,10897726,8666510,11,10640726,8409510,9,https://transparencia.betha.cloud/
+2026-07,indiara-barbosa,Indiara Barbosa,2139856,1575847,10029941,7688734,9,9902341,7561134,8,https://transparencia.betha.cloud/
+2026-07,jasson-goulart,Jasson Goulart,2139856,1570634,10807690,8574134,11,10519490,8285934,9,https://transparencia.betha.cloud/
+2026-07,joao-bettega,João Bettega,2139856,1570634,10082108,7873216,10,9803508,7594616,8,https://transparencia.betha.cloud/
+2026-07,joao-da-5-irmaos,João da 5 Irmãos,,,414000,414000,3,0,0,0,https://transparencia.betha.cloud/
+2026-07,lais-leao,Laís Leão,2139856,1570634,12147126,9819232,10,11986526,9658632,9,https://transparencia.betha.cloud/
+2026-07,leonidas-dias,Leonidas Dias,2139856,1570634,9480284,7219182,6,9480284,7219182,6,https://transparencia.betha.cloud/
+2026-07,lorens-nogueira,Lórens Nogueira,2139856,1570634,10513792,8288578,10,10225592,8000378,8,https://transparencia.betha.cloud/
+2026-07,marcos-vieira,Marcos Vieira,2139856,1581061,12475244,10082793,12,12129044,9736593,9,https://transparencia.betha.cloud/
+2026-07,mauro-bobato,Mauro Bobato,2139856,1570634,10551826,8361901,9,10551826,8361901,9,https://transparencia.betha.cloud/
+2026-07,meri-martins,Meri Martins,2139856,1570634,11029876,8764069,12,10714743,8448936,9,https://transparencia.betha.cloud/
+2026-07,nori-seto,Nori Seto,2139856,1581061,10475746,8335310,9,10475746,8335310,9,https://transparencia.betha.cloud/
+2026-07,olimpio-araujo-junior,Olimpio Araujo Junior,2139856,1570634,10827835,8418720,8,10667235,8258120,7,https://transparencia.betha.cloud/
+2026-07,pier-petruzziello,Pier Petruzziello,2139856,1668710,10767554,8397145,10,10505754,8135345,8,https://transparencia.betha.cloud/
+2026-07,professor-euler,Professor Euler,2139856,1575847,10399331,8029233,8,10399331,8029233,8,https://transparencia.betha.cloud/
+2026-07,professora-angela,Professora Angela,2139856,1475193,10507453,8259470,9,10346853,8098870,8,https://transparencia.betha.cloud/
+2026-07,rafaela-lupion,Rafaela Lupion,2139856,1570634,10727719,8408324,11,10407519,8088124,8,https://transparencia.betha.cloud/
+2026-07,renan-ceschin,Renan Ceschin,2139856,1581061,10562907,8198209,8,10413107,8048409,7,https://transparencia.betha.cloud/
+2026-07,sargento-tania-guerreiro,Sargento Tânia Guerreiro,2139856,1570634,11281627,8873224,11,10346881,8022480,8,https://transparencia.betha.cloud/
+2026-07,serginho-do-posto,Serginho do Posto,2139856,1570634,8617230,6652830,7,8507630,6543230,6,https://transparencia.betha.cloud/
+2026-07,tiago-zeglin,Tiago Zeglin,2139856,1581061,10611363,8347996,10,10323163,8059796,8,https://transparencia.betha.cloud/
+2026-07,tico-kuzma,Tico Kuzma,2608098,1910109,15795304,11061381,11,10528766,8234266,8,https://transparencia.betha.cloud/
+2026-07,toninho-da-farmacia,Toninho da Farmácia,2318177,1740552,12155212,9880910,8,12155212,9880910,8,https://transparencia.betha.cloud/
+2026-07,vanda-de-assis,Vanda de Assis,2139856,1570634,10593602,8204755,11,10318602,7929755,9,https://transparencia.betha.cloud/
+2026-07,zezinho-sabara,Zezinho Sabará,2139856,1575847,10673110,8485858,10,10561110,8373858,9,https://transparencia.betha.cloud/
+2026-08,amalia-tortato,Amália Tortato,2139856,1570634,9535205,7405191,10,9251805,7121791,8,https://transparencia.betha.cloud/
+2026-08,andressa-bianchessi,Andressa Bianchessi,2139856,1570634,13085454,10460489,10,12802054,10177089,8,https://transparencia.betha.cloud/
+2026-08,angelo-vanhoni,Angelo Vanhoni,,,12761681,9955407,12,10580119,8313161,9,https://transparencia.betha.cloud/
+2026-08,beto-moraes,Beto Moraes,2139856,1570634,11351087,9023565,10,11225887,8898365,8,https://transparencia.betha.cloud/
+2026-08,bruno-rossi,Bruno Rossi,2139856,1581061,16297964,12860566,12,14424616,11363354,8,https://transparencia.betha.cloud/
+2026-08,camilla-gonda,Camilla Gonda,2139856,1590249,17557077,13864138,11,17308027,13615088,9,https://transparencia.betha.cloud/
+2026-08,carlise-kwiatkowski,Carlise Kwiatkowski,2139856,1570634,21622289,14336925,11,14618187,11497810,8,https://transparencia.betha.cloud/
+2026-08,da-costa,Da Costa,2139856,1717142,19639015,16098547,8,19513815,15973347,7,https://transparencia.betha.cloud/
+2026-08,dalton-borba,Dalton Borba,1997199,1477635,1729053,1329157,1,1729053,1329157,1,https://transparencia.betha.cloud/
+2026-08,delegada-tathiana-guzella,Delegada Tathiana Guzella,,,13057151,10652966,11,12773751,10369566,9,https://transparencia.betha.cloud/
+2026-08,eder-borges,Eder Borges,2139856,1570634,10238994,8085188,9,10080794,7926988,8,https://transparencia.betha.cloud/
+2026-08,fernando-klinger,Fernando Klinger,2139856,1570634,12845799,10168772,11,12562399,9885372,9,https://transparencia.betha.cloud/
+2026-08,giorgia-prates-mandata-preta,Giorgia Prates - Mandata Preta,2139856,1570634,11582590,8937651,11,11324057,8679118,9,https://transparencia.betha.cloud/
+2026-08,guilherme-kilter,Guilherme Kilter,2139856,1570634,14007577,10875962,9,13724177,10592562,7,https://transparencia.betha.cloud/
+2026-08,hernani,Hernani,2139856,1570634,13231305,10732985,12,12982905,10484585,9,https://transparencia.betha.cloud/
+2026-08,indiara-barbosa,Indiara Barbosa,2139856,1575847,10763252,8701742,9,10562785,8501275,7,https://transparencia.betha.cloud/
+2026-08,jasson-goulart,Jasson Goulart,2139856,1570634,10924152,8690596,11,10640752,8407196,9,https://transparencia.betha.cloud/
+2026-08,joao-bettega,João Bettega,2139856,1570634,9315260,7342364,9,9031860,7058964,7,https://transparencia.betha.cloud/
+2026-08,joao-da-5-irmaos,João da 5 Irmãos,,,435600,435600,3,0,0,0,https://transparencia.betha.cloud/
+2026-08,lais-leao,Laís Leão,2139856,1570634,11841897,9501139,11,11565164,9224406,9,https://transparencia.betha.cloud/
+2026-08,leonidas-dias,Leonidas Dias,2139856,1570634,9824721,7533428,6,9824721,7533428,6,https://transparencia.betha.cloud/
+2026-08,lorens-nogueira,Lórens Nogueira,2924470,1516760,22173117,16482341,10,21889717,16198941,8,https://transparencia.betha.cloud/
+2026-08,luciano-carvalho,Luciano Carvalho,71329,65980,526627,516296,4,526627,516296,4,https://transparencia.betha.cloud/
+2026-08,marcos-vieira,Marcos Vieira,2139856,1581061,12463957,10206919,12,12060157,9803119,9,https://transparencia.betha.cloud/
+2026-08,matteus-henrique,Matteus Henrique,1997199,1283503,9480680,7758075,9,9480680,7758075,9,https://transparencia.betha.cloud/
+2026-08,mauro-bobato,Mauro Bobato,2139856,1570634,10538973,8349048,10,10458840,8268915,9,https://transparencia.betha.cloud/
+2026-08,meri-martins,Meri Martins,2139856,1570634,11435424,9143118,12,11026824,8734518,9,https://transparencia.betha.cloud/
+2026-08,nori-seto,Nori Seto,2139856,1581061,11017951,8690347,10,10899418,8571814,9,https://transparencia.betha.cloud/
+2026-08,olimpio-araujo-junior,Olimpio Araujo Junior,2139856,1570634,10476674,8112523,9,10253907,7889756,7,https://transparencia.betha.cloud/
+2026-08,pier-petruzziello,Pier Petruzziello,2139856,1570634,10789154,8418745,10,10505754,8135345,8,https://transparencia.betha.cloud/
+2026-08,professor-euler,Professor Euler,2139856,1575847,11892107,9486595,8,11892107,9486595,8,https://transparencia.betha.cloud/
+2026-08,professora-angela,Professora Angela,2139856,1475201,10505053,8257070,9,10346853,8098870,8,https://transparencia.betha.cloud/
+2026-08,rafaela-lupion,Rafaela Lupion,2139856,1570634,10585252,8265857,10,10407519,8088124,8,https://transparencia.betha.cloud/
+2026-08,renan-ceschin,Renan Ceschin,2139856,1581061,10568917,8204217,8,10413117,8048417,7,https://transparencia.betha.cloud/
+2026-08,sargento-tania-guerreiro,Sargento Tânia Guerreiro,2139856,1570634,13546519,10889104,11,12620173,10046760,8,https://transparencia.betha.cloud/
+2026-08,serginho-do-posto,Serginho do Posto,2139856,1570634,8908381,6935708,7,8783181,6810508,6,https://transparencia.betha.cloud/
+2026-08,tiago-zeglin,Tiago Zeglin,2139856,1581061,10606563,8343196,10,10323163,8059796,8,https://transparencia.betha.cloud/
+2026-08,tico-kuzma,Tico Kuzma,2608098,1910109,17598379,12646976,11,12319841,9807861,8,https://transparencia.betha.cloud/
+2026-08,vanda-de-assis,Vanda de Assis,2139856,1570634,11704203,9239982,11,11420803,8956582,9,https://transparencia.betha.cloud/
+2026-08,zezinho-sabara,Zezinho Sabará,2139856,1575847,13166260,10686530,10,13041060,10561330,9,https://transparencia.betha.cloud/
+2026-09,amalia-tortato,Amália Tortato,2139856,1570634,8200972,6463045,8,7919972,6182045,6,https://transparencia.betha.cloud/
+2026-09,andressa-bianchessi,Andressa Bianchessi,2139856,1570634,10749133,8501575,10,10468133,8220575,8,https://transparencia.betha.cloud/
+2026-09,angelo-vanhoni,Angelo Vanhoni,,,13654111,10412470,13,11474949,8772624,10,https://transparencia.betha.cloud/
+2026-09,beto-moraes,Beto Moraes,2139856,1570634,11143224,8850935,10,11019224,8726935,8,https://transparencia.betha.cloud/
+2026-09,bruno-rossi,Bruno Rossi,2139856,1581061,12002368,9313467,11,10132620,7819855,7,https://transparencia.betha.cloud/
+2026-09,camilla-gonda,Camilla Gonda,2139856,1570634,5844407,4538964,5,5720407,4414964,4,https://transparencia.betha.cloud/
+2026-09,carlise-kwiatkowski,Carlise Kwiatkowski,1426571,1053502,17855391,11396021,9,9618070,7555911,6,https://transparencia.betha.cloud/
+2026-09,da-costa,Da Costa,142657,131958,8216893,5547296,6,8092893,5423296,5,https://transparencia.betha.cloud/
+2026-09,dalton-borba,Dalton Borba,2139856,1575847,7143865,5462665,5,7143865,5462665,5,https://transparencia.betha.cloud/
+2026-09,delegada-tathiana-guzella,Delegada Tathiana Guzella,,,10781464,8771343,11,10500464,8490343,9,https://transparencia.betha.cloud/
+2026-09,eder-borges,Eder Borges,2139856,1570634,11917348,9507547,9,11761548,9351747,8,https://transparencia.betha.cloud/
+2026-09,fernando-klinger,Fernando Klinger,2139856,1570634,11052315,8902459,11,10771315,8621459,9,https://transparencia.betha.cloud/
+2026-09,giorgia-prates-mandata-preta,Giorgia Prates - Mandata Preta,2139856,1570634,17606756,13969414,12,17335756,13698414,10,https://transparencia.betha.cloud/
+2026-09,guilherme-kilter,Guilherme Kilter,2139856,1570634,13114847,9801079,9,12841047,9527279,7,https://transparencia.betha.cloud/
+2026-09,hernani,Hernani,2139856,1570634,10921726,8773365,11,10640726,8492365,9,https://transparencia.betha.cloud/
+2026-09,indiara-barbosa,Indiara Barbosa,2139856,1575847,6349935,5120430,7,5911935,4682430,4,https://transparencia.betha.cloud/
+2026-09,jasson-goulart,Jasson Goulart,570628,483124,13272193,10763938,11,12991193,10482938,9,https://transparencia.betha.cloud/
+2026-09,joao-bettega,João Bettega,2139856,1570634,11528504,8891218,9,11332371,8695085,7,https://transparencia.betha.cloud/
+2026-09,joao-da-5-irmaos,João da 5 Irmãos,,,422400,422400,3,0,0,0,https://transparencia.betha.cloud/
+2026-09,lais-leao,Laís Leão,2139856,1570634,10701713,8449392,10,10420713,8168392,8,https://transparencia.betha.cloud/
+2026-09,leonidas-dias,Leonidas Dias,2139856,1570634,9824722,7573150,6,9824722,7573150,6,https://transparencia.betha.cloud/
+2026-09,luciano-carvalho,Luciano Carvalho,2139856,1570634,5671163,4589342,6,5671163,4589342,6,https://transparencia.betha.cloud/
+2026-09,marcos-vieira,Marcos Vieira,2139856,1581061,11087400,8989410,12,10682400,8584410,9,https://transparencia.betha.cloud/
+2026-09,matteus-henrique,Matteus Henrique,2139856,1386929,11190044,8975096,11,11073311,8858363,10,https://transparencia.betha.cloud/
+2026-09,mauro-bobato,Mauro Bobato,2139856,1570634,10643471,8453546,10,10519471,8329546,9,https://transparencia.betha.cloud/
+2026-09,meri-martins,Meri Martins,1925870,1415494,13085127,10645730,12,12680127,10240730,9,https://transparencia.betha.cloud/
+2026-09,nori-seto,Nori Seto,2139856,1600676,10882759,8730487,10,10758759,8606487,9,https://transparencia.betha.cloud/
+2026-09,olimpio-araujo-junior,Olimpio Araujo Junior,2139856,1570634,12546427,10096521,8,12389427,9939521,7,https://transparencia.betha.cloud/
+2026-09,pier-petruzziello,Pier Petruzziello,2139856,1570634,10993417,8598357,10,10712417,8317357,8,https://transparencia.betha.cloud/
+2026-09,professor-euler,Professor Euler,2139856,1575847,10858798,8648450,8,10858798,8648450,8,https://transparencia.betha.cloud/
+2026-09,professora-angela,Professora Angela,2139856,1475201,12501587,10098660,9,12344587,9941660,8,https://transparencia.betha.cloud/
+2026-09,rafaela-lupion,Rafaela Lupion,2139856,1570634,11771212,9184011,9,11614212,9027011,8,https://transparencia.betha.cloud/
+2026-09,renan-ceschin,Renan Ceschin,2139856,1581061,13106965,10526263,8,12961965,10381263,7,https://transparencia.betha.cloud/
+2026-09,sargento-tania-guerreiro,Sargento Tânia Guerreiro,2139856,1570634,11621413,9062724,12,10627367,8152680,8,https://transparencia.betha.cloud/
+2026-09,serginho-do-posto,Serginho do Posto,2139856,1570634,8631630,6667230,7,8507630,6543230,6,https://transparencia.betha.cloud/
+2026-09,tiago-zeglin,Tiago Zeglin,2139856,1581061,10604163,8340796,10,10323163,8059796,8,https://transparencia.betha.cloud/
+2026-09,tico-kuzma,Tico Kuzma,2608098,1910109,17733759,12941686,11,12457621,10104971,8,https://transparencia.betha.cloud/
+2026-09,vanda-de-assis,Vanda de Assis,2139856,1570634,12366459,9729617,12,12085459,9448617,10,https://transparencia.betha.cloud/
+2026-09,zezinho-sabara,Zezinho Sabará,2139856,1575847,10685110,8613540,10,10561110,8489540,9,https://transparencia.betha.cloud/
+2026-10,alexandre-leprevost,Alexandre Leprevost,1283914,950076,2441852,2057842,3,2441852,2057842,3,https://transparencia.betha.cloud/
+2026-10,amalia-tortato,Amália Tortato,2139856,1570634,9478055,7625678,11,9170306,7317929,9,https://transparencia.betha.cloud/
+2026-10,andressa-bianchessi,Andressa Bianchessi,2139856,1570634,11459742,9047464,10,11151993,8739715,8,https://transparencia.betha.cloud/
+2026-10,angelo-vanhoni,Angelo Vanhoni,,,13520801,10709050,12,11234875,8992271,9,https://transparencia.betha.cloud/
+2026-10,beto-moraes,Beto Moraes,2139856,1570634,10788738,8587789,9,10653258,8452309,8,https://transparencia.betha.cloud/
+2026-10,bruno-rossi,Bruno Rossi,2139856,1581061,13291769,10493121,12,11318237,8917400,8,https://transparencia.betha.cloud/
+2026-10,camilla-gonda,Camilla Gonda,2139856,1570634,10321459,8249411,11,10099844,8027796,9,https://transparencia.betha.cloud/
+2026-10,carlise-kwiatkowski,Carlise Kwiatkowski,1997199,1467207,17289275,10992313,11,10252840,8120865,8,https://transparencia.betha.cloud/
+2026-10,da-costa,Da Costa,1569228,652698,3735346,2969695,2,3629556,2863905,1,https://transparencia.betha.cloud/
+2026-10,dalton-borba,Dalton Borba,2139856,1575847,8614313,6475467,6,8614313,6475467,6,https://transparencia.betha.cloud/
+2026-10,delegada-tathiana-guzella,Delegada Tathiana Guzella,,,11476624,9138913,12,11168875,8831164,10,https://transparencia.betha.cloud/
+2026-10,eder-borges,Eder Borges,2139856,1570634,13703507,10559409,10,13532438,10388340,9,https://transparencia.betha.cloud/
+2026-10,fernando-klinger,Fernando Klinger,2139856,1570634,10978651,8728626,10,10843171,8593146,9,https://transparencia.betha.cloud/
+2026-10,giorgia-prates-mandata-preta,Giorgia Prates - Mandata Preta,2139856,1570634,12122969,9812828,11,11826368,9516227,9,https://transparencia.betha.cloud/
+2026-10,guilherme-kilter,Guilherme Kilter,2139856,1590249,10478894,8459212,11,10173545,8153863,9,https://transparencia.betha.cloud/
+2026-10,hernani,Hernani,2139856,1570634,13842110,10802934,11,13534361,10495185,9,https://transparencia.betha.cloud/
+2026-10,indiara-barbosa,Indiara Barbosa,2139856,1595463,8938441,7221195,9,8630692,6913446,7,https://transparencia.betha.cloud/
+2026-10,jasson-goulart,Jasson Goulart,2139856,1570634,11166389,8937784,11,10858640,8630035,9,https://transparencia.betha.cloud/
+2026-10,joao-bettega,João Bettega,2139856,1629480,9296568,7257337,9,9010988,6971757,7,https://transparencia.betha.cloud/
+2026-10,joao-da-5-irmaos,João da 5 Irmãos,,,480018,480018,3,0,0,0,https://transparencia.betha.cloud/
+2026-10,lais-leao,Laís Leão,2139856,1570634,11073910,8858051,11,10766161,8550302,9,https://transparencia.betha.cloud/
+2026-10,leonidas-dias,Leonidas Dias,2139856,1590249,10010404,7705696,6,10010404,7705696,6,https://transparencia.betha.cloud/
+2026-10,luciano-carvalho,Luciano Carvalho,2139856,1570634,7457296,5984751,9,7321816,5849271,8,https://transparencia.betha.cloud/
+2026-10,marcos-vieira,Marcos Vieira,1997199,1477635,11193885,8995757,12,10754256,8556128,9,https://transparencia.betha.cloud/
+2026-10,matteus-henrique,Matteus Henrique,2139856,1386929,12404728,10062023,15,12114243,9771538,13,https://transparencia.betha.cloud/
+2026-10,mauro-bobato,Mauro Bobato,2139856,1570634,10702550,8512625,10,10651958,8462033,9,https://transparencia.betha.cloud/
+2026-10,meri-martins,Meri Martins,1997199,1467207,11197473,8927590,12,10754244,8484361,9,https://transparencia.betha.cloud/
+2026-10,nori-seto,Nori Seto,2139856,1581061,11363701,9180986,10,11228221,9045506,9,https://transparencia.betha.cloud/
+2026-10,olimpio-araujo-junior,Olimpio Araujo Junior,2139856,1570634,10542695,8186241,8,10370426,8013972,7,https://transparencia.betha.cloud/
+2026-10,pier-petruzziello,Pier Petruzziello,2139856,1668710,10877375,8506194,10,10569626,8198445,8,https://transparencia.betha.cloud/
+2026-10,professor-euler,Professor Euler,2139856,1595463,10429730,8162270,8,10429730,8162270,8,https://transparencia.betha.cloud/
+2026-10,professora-angela,Professora Angela,2139856,1475201,10582994,8335011,9,10410725,8162742,8,https://transparencia.betha.cloud/
+2026-10,rafaela-lupion,Rafaela Lupion,2139856,1570634,11494412,9160697,9,11322143,8988428,8,https://transparencia.betha.cloud/
+2026-10,renan-ceschin,Renan Ceschin,2139856,1581061,10641274,8340250,8,10469005,8167981,7,https://transparencia.betha.cloud/
+2026-10,sargento-tania-guerreiro,Sargento Tânia Guerreiro,2139856,1570634,11538130,9125480,11,10550996,8226595,8,https://transparencia.betha.cloud/
+2026-10,serginho-do-posto,Serginho do Posto,2139856,1570634,8691014,6726614,7,8555534,6591134,6,https://transparencia.betha.cloud/
+2026-10,tiago-zeglin,Tiago Zeglin,2139856,1581061,10694784,8431417,10,10387035,8123668,8,https://transparencia.betha.cloud/
+2026-10,tico-kuzma,Tico Kuzma,2608098,1910109,10900387,8626865,10,10592638,8319116,8,https://transparencia.betha.cloud/
+2026-10,vanda-de-assis,Vanda de Assis,2139856,1570634,10758838,8387029,11,10451089,8079280,9,https://transparencia.betha.cloud/
+2026-10,zezinho-sabara,Zezinho Sabará,2139856,1575847,10768446,8593674,10,10632966,8458194,9,https://transparencia.betha.cloud/
+2026-11,alexandre-leprevost,Alexandre Leprevost,2139856,1570634,11159781,8936167,9,11159781,8936167,9,https://transparencia.betha.cloud/
+2026-11,amalia-tortato,Amália Tortato,2139856,1570634,11263817,8971413,11,10958468,8666064,9,https://transparencia.betha.cloud/
+2026-11,andressa-bianchessi,Andressa Bianchessi,2139856,1570634,13453584,10623745,11,13148235,10318396,9,https://transparencia.betha.cloud/
+2026-11,angelo-vanhoni,Angelo Vanhoni,,,13939365,10918309,12,11569102,9147899,9,https://transparencia.betha.cloud/
+2026-11,beto-moraes,Beto Moraes,2139856,1629480,11280125,8902703,10,11145845,8768423,8,https://transparencia.betha.cloud/
+2026-11,bruno-rossi,Bruno Rossi,2139856,1581061,14254314,11372076,12,12225689,9764121,8,https://transparencia.betha.cloud/
+2026-11,camilla-gonda,Camilla Gonda,2139856,1570634,11462801,9096725,11,11157452,8791376,9,https://transparencia.betha.cloud/
+2026-11,carlise-kwiatkowski,Carlise Kwiatkowski,2139856,1570634,20074021,13166110,13,12743208,10195199,10,https://transparencia.betha.cloud/
+2026-11,dalton-borba,Dalton Borba,2139856,1575847,9564390,7130301,6,9564390,7130301,6,https://transparencia.betha.cloud/
+2026-11,delegada-tathiana-guzella,Delegada Tathiana Guzella,,,11492173,9008061,11,11186824,8702712,9,https://transparencia.betha.cloud/
+2026-11,eder-borges,Eder Borges,2139856,1570634,11265585,8976153,10,11095716,8806284,9,https://transparencia.betha.cloud/
+2026-11,fernando-klinger,Fernando Klinger,2139856,1570634,11369788,8995194,10,11235508,8860914,9,https://transparencia.betha.cloud/
+2026-11,giorgia-prates-mandata-preta,Giorgia Prates - Mandata Preta,2139856,1570634,11747227,9166596,12,11453026,8872395,10,https://transparencia.betha.cloud/
+2026-11,guilherme-kilter,Guilherme Kilter,2139856,1570634,11426947,9057197,11,11121598,8751848,9,https://transparencia.betha.cloud/
+2026-11,hernani,Hernani,2139856,1570634,10343000,8161142,10,10080463,7898605,8,https://transparencia.betha.cloud/
+2026-11,indiara-barbosa,Indiara Barbosa,2139856,1575847,9343531,7279092,9,9039382,6974943,7,https://transparencia.betha.cloud/
+2026-11,jasson-goulart,Jasson Goulart,1355242,1001788,13421483,10584247,12,13116134,10278898,10,https://transparencia.betha.cloud/
+2026-11,joao-bettega,João Bettega,2139856,1570634,9729561,7649869,9,9424212,7344520,7,https://transparencia.betha.cloud/
+2026-11,lais-leao,Laís Leão,2139856,1570634,11487564,9114353,11,11182215,8809004,9,https://transparencia.betha.cloud/
+2026-11,leonidas-dias,Leonidas Dias,2139856,1570634,11101500,8710663,8,10974652,8583815,7,https://transparencia.betha.cloud/
+2026-11,luciano-carvalho,Luciano Carvalho,2139856,1570634,9719634,7784505,10,9442596,7507467,8,https://transparencia.betha.cloud/
+2026-11,marcos-vieira,Marcos Vieira,2139856,1581061,11583888,9258064,12,11144259,8818435,9,https://transparencia.betha.cloud/
+2026-11,matteus-henrique,Matteus Henrique,2139856,1386929,11286660,8976953,11,10981311,8671604,9,https://transparencia.betha.cloud/
+2026-11,mauro-bobato,Mauro Bobato,2139856,1570634,11154060,8816110,10,11041960,8704010,9,https://transparencia.betha.cloud/
+2026-11,meri-martins,Meri Martins,2139856,1570634,11583877,9188726,12,11144248,8749097,9,https://transparencia.betha.cloud/
+2026-11,nori-seto,Nori Seto,2139856,1581061,11494677,9210941,10,11360397,9076661,9,https://transparencia.betha.cloud/
+2026-11,olimpio-araujo-junior,Olimpio Araujo Junior,2139856,1570634,10939483,8451696,8,10768414,8280627,7,https://transparencia.betha.cloud/
+2026-11,pier-petruzziello,Pier Petruzziello,2139856,1570634,11269823,8772470,10,10964474,8467121,8,https://transparencia.betha.cloud/
+2026-11,professor-euler,Professor Euler,2139856,1575847,11250469,8845889,11,10744112,8339532,8,https://transparencia.betha.cloud/
+2026-11,professora-angela,Professora Angela,2139856,1475201,10975788,8609881,9,10804719,8438812,8,https://transparencia.betha.cloud/
+2026-11,rafaela-lupion,Rafaela Lupion,2139856,1570634,11164190,8692001,9,11081513,8609324,8,https://transparencia.betha.cloud/
+2026-11,renan-ceschin,Renan Ceschin,2139856,1581061,11038061,8557043,8,10866992,8385974,7,https://transparencia.betha.cloud/
+2026-11,sargento-tania-guerreiro,Sargento Tânia Guerreiro,2139856,1570634,11706795,9152037,11,10702339,8247448,8,https://transparencia.betha.cloud/
+2026-11,serginho-do-posto,Serginho do Posto,2139856,1570634,9014873,6952045,7,8881793,6818965,6,https://transparencia.betha.cloud/
+2026-11,tiago-zeglin,Tiago Zeglin,2139856,1581061,11068732,8682951,10,10776298,8390517,8,https://transparencia.betha.cloud/
+2026-11,tico-kuzma,Tico Kuzma,2608098,1910109,11191305,8771703,10,10986633,8567031,8,https://transparencia.betha.cloud/
+2026-11,vanda-de-assis,Vanda de Assis,2139856,1570634,13408931,10512527,13,13009679,10113275,10,https://transparencia.betha.cloud/
+2026-11,zezinho-sabara,Zezinho Sabará,2139856,1575847,11157249,8863137,10,11022969,8728857,9,https://transparencia.betha.cloud/
+2026-12,alexandre-leprevost,Alexandre Leprevost,534964,467009,1927146,1764644,9,1927146,1764644,9,https://transparencia.betha.cloud/
+2026-12,amalia-tortato,Amália Tortato,2139856,1089166,6033579,3368929,8,6033579,3368929,8,https://transparencia.betha.cloud/
+2026-12,andressa-bianchessi,Andressa Bianchessi,2139856,928677,9185438,4174104,8,9185438,4174104,8,https://transparencia.betha.cloud/
+2026-12,angelo-vanhoni,Angelo Vanhoni,,,10006028,4550677,10,8104816,3771007,9,https://transparencia.betha.cloud/
+2026-12,beto-moraes,Beto Moraes,2139856,928677,9725749,4558381,8,9725749,4558381,8,https://transparencia.betha.cloud/
+2026-12,bruno-rossi,Bruno Rossi,2139856,939104,6468279,3330635,7,5042985,2717675,6,https://transparencia.betha.cloud/
+2026-12,camilla-gonda,Camilla Gonda,2139856,928677,5268127,3342233,9,5268127,3342233,9,https://transparencia.betha.cloud/
+2026-12,carlise-kwiatkowski,Carlise Kwiatkowski,2139856,928677,13386920,8499252,10,6519868,3570207,9,https://transparencia.betha.cloud/
+2026-12,dalton-borba,Dalton Borba,891607,670867,2953754,2341363,6,2953754,2341363,6,https://transparencia.betha.cloud/
+2026-12,delegada-tathiana-guzella,Delegada Tathiana Guzella,,,9185434,4390483,8,9185434,4390483,8,https://transparencia.betha.cloud/
+2026-12,eder-borges,Eder Borges,2139856,928677,7510454,3911978,9,7510454,3911978,9,https://transparencia.betha.cloud/
+2026-12,fernando-klinger,Fernando Klinger,2139856,928677,9779065,4788240,9,9779065,4788240,9,https://transparencia.betha.cloud/
+2026-12,giorgia-prates-mandata-preta,Giorgia Prates - Mandata Preta,2139856,928677,5925526,3564752,8,5925526,3564752,8,https://transparencia.betha.cloud/
+2026-12,guilherme-kilter,Guilherme Kilter,2139856,928677,4565723,2881776,9,4565723,2881776,9,https://transparencia.betha.cloud/
+2026-12,hernani,Hernani,2139856,928677,9113399,4605690,9,9113399,4605690,9,https://transparencia.betha.cloud/
+2026-12,indiara-barbosa,Indiara Barbosa,2139856,933890,5943530,2984089,8,5943530,2984089,8,https://transparencia.betha.cloud/
+2026-12,jasson-goulart,Jasson Goulart,2139856,928677,9149436,4567626,9,9149436,4567626,9,https://transparencia.betha.cloud/
+2026-12,joao-bettega,João Bettega,2139856,928677,7753609,3687193,7,7753609,3687193,7,https://transparencia.betha.cloud/
+2026-12,lais-leao,Laís Leão,2139856,928677,8951312,4395877,9,8951312,4395877,9,https://transparencia.betha.cloud/
+2026-12,leonidas-dias,Leonidas Dias,2139856,928677,9131413,4152985,7,9131413,4152985,7,https://transparencia.betha.cloud/
+2026-12,luciano-carvalho,Luciano Carvalho,713285,552889,2464700,2208242,9,2464700,2208242,9,https://transparencia.betha.cloud/
+2026-12,marcos-vieira,Marcos Vieira,2139856,939104,8429002,4022592,8,8429002,4022592,8,https://transparencia.betha.cloud/
+2026-12,matteus-henrique,Matteus Henrique,891607,471897,3367989,2875914,9,3367989,2875914,9,https://transparencia.betha.cloud/
+2026-12,mauro-bobato,Mauro Bobato,1248249,924218,5619328,4597595,9,5619328,4597595,9,https://transparencia.betha.cloud/
+2026-12,meri-martins,Meri Martins,2139856,928677,9293510,4565174,9,9293510,4565174,9,https://transparencia.betha.cloud/
+2026-12,nori-seto,Nori Seto,2139856,1067495,9023370,4159852,9,9023370,4159852,9,https://transparencia.betha.cloud/
+2026-12,olimpio-araujo-junior,Olimpio Araujo Junior,2139856,928677,9725782,4448039,7,9725782,4448039,7,https://transparencia.betha.cloud/
+2026-12,pier-petruzziello,Pier Petruzziello,2139856,928677,9745252,4452357,8,9745252,4452357,8,https://transparencia.betha.cloud/
+2026-12,professor-euler,Professor Euler,2139856,1094379,8591092,4487549,8,8591092,4487549,8,https://transparencia.betha.cloud/
+2026-12,professora-angela,Professora Angela,2139856,820920,9005314,4543571,8,9005314,4543571,8,https://transparencia.betha.cloud/
+2026-12,rafaela-lupion,Rafaela Lupion,2139856,928677,9077390,4284943,8,9077390,4284943,8,https://transparencia.betha.cloud/
+2026-12,renan-ceschin,Renan Ceschin,2139856,939104,9437597,4359539,7,9437597,4359539,7,https://transparencia.betha.cloud/
+2026-12,sargento-tania-guerreiro,Sargento Tânia Guerreiro,2139856,928677,9698296,4576070,9,9131418,4249865,8,https://transparencia.betha.cloud/
+2026-12,serginho-do-posto,Serginho do Posto,2139856,928677,7996770,3639972,6,7996770,3639972,6,https://transparencia.betha.cloud/
+2026-12,tiago-zeglin,Tiago Zeglin,2139856,939104,9617697,4504715,8,9617697,4504715,8,https://transparencia.betha.cloud/
+2026-12,tico-kuzma,Tico Kuzma,2608098,1127680,9725761,4516208,8,9725761,4516208,8,https://transparencia.betha.cloud/
+2026-12,vanda-de-assis,Vanda de Assis,2139856,928677,7852656,3885971,9,7852656,3885971,9,https://transparencia.betha.cloud/
+2026-12,zezinho-sabara,Zezinho Sabará,2139856,933890,9725750,4641692,9,9725750,4641692,9,https://transparencia.betha.cloud/
