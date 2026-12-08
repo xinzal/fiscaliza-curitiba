@@ -180,6 +180,8 @@ CIVIL_ALIASES = {
     'OLIMPIO PEREIRA DE ARAUJO JUNIOR': 'olimpio-araujo-junior',
     'PIERPAOLO PETRUZZIELLO': 'pier-petruzziello',
     'RAFAELA MARCHIORATO LUPION MELLO CANTERGIANI': 'rafaela-lupion',
+    # Lotação histórica truncada, registrada no relatório Betha de jan–jun/2025.
+    'RAFAELA MARCHIORATO LUPION MELLO CANTERG': 'rafaela-lupion',
     'RODRIGO MARCIAL LEDRA RIBEIRO': 'rodrigo-marcial',
     'SERGIO RENATO BUENO BALAGUER': 'serginho-do-posto',
     'SIDNEI JOSE TOALDO': 'sidnei-toaldo',

@@ -14,6 +14,19 @@ class Historico(unittest.TestCase):
     def test_two_actual_errors(self):
         for label,pid in [('FERNANDO HENRIQUE FERREIRA KLINGER (FERN','fernando-klinger'),('CARLISE APARECIDA KWIATKOWSKI (CARLISE K','carlise-kwiatkowski')]:
             self.assertEqual(identify_cabinet('GAB. VER. '+label,self.aliases)[0],pid)
+    def test_rafaela_historical_exact_alias(self):
+        label='RAFAELA MARCHIORATO LUPION MELLO CANTERG'
+        self.assertEqual(identify_cabinet('GAB. VER. '+label,self.aliases)[0],'rafaela-lupion')
+        with self.assertRaises(Invalid):identify_cabinet('GAB. VER. '+label+' (FERNANDO KLINGER)',self.aliases)
+        with self.assertRaises(Invalid):identify_cabinet('GAB. VER. '+label[:-1],self.aliases)
+    def test_rafaela_historical_aggregation(self):
+        a,b=self.fixture()
+        row=a[-1]; staff=b[-1]
+        row.update(nomeServidor='RAFAELA MARCHIORATO LUPION MELLO CANTERGIANI',organograma='GAB. VER. RAFAELA MARCHIORATO LUPION MELLO CANTERG')
+        staff['organograma']=row['organograma']
+        g,_=aggregate(a,b,self.people)
+        r=next(x for x in g if x['id']=='rafaela-lupion')
+        self.assertEqual((r['salario_bruto'],r['equipe_bruto'],r['equipe']),(100,200,1))
     def test_civil_name_without_nickname(self):
         self.assertEqual(identify_cabinet('Gabinete do Vereador Fernando Henrique Ferreira Klinger',self.aliases)[0],'fernando-klinger')
     def test_conflicting_full_nickname(self):
