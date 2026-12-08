@@ -244,6 +244,10 @@ def download_public_tce(url,roster,base=None):
                 from tce_finance import archive_payments
                 try:result['validated_payments']=archive_payments(dst,int(m[1]),m[2],base)
                 except (ValueError,UnicodeError,csv.Error,zipfile.BadZipFile) as e:result['payment_error']=type(e).__name__
+                if m[2]=='Despesa':
+                    from tce_camara import scan
+                    try:result['camara_snapshot']=scan(dst,int(m[1]),base)
+                    except (ValueError,UnicodeError,zipfile.BadZipFile) as e:result['camara_error']=type(e).__name__
             return result
     except Exception as e:return {'state':'erro de download','error_type':type(e).__name__}
 
@@ -343,7 +347,12 @@ with sync_playwright() as p:
     browser.close()
 # Links públicos já observados no relatório #4; a busca atual deve confirmar cada um.
 found=report.get('tce_download',{}); found['direct_downloads']={}
-for link in found.get('result_links',[]):
+links=found.get('result_links',[])
+paths={l.get('path') for l in links}
+for year in (2025,2026):
+    path=f'/Arquivos/{year}/{year}_410690_Despesa.zip'
+    if path not in paths:links.append({'path':path})
+for link in links:
     path=link.get('path','')
     if re.fullmatch(r'/Arquivos/(2025|2026)/\1_410690_(Diarias|Despesa|Relacionamentos)\.zip',path):
         print('TCE: baixando exportacao publica',path,flush=True)

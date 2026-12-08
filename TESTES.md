@@ -28,3 +28,11 @@ Executados localmente: `python -m unittest discover -s tests -v` (11/11), `pytho
 
 ## 0.14
 39 testes unitários aprovados: 30 herdados, seis novos de pagamentos TCE (arquivos sintéticos) e três de requerimentos (replay do relatório real #4 e casos controlados). YAML interpretado e scripts compilados. Build: 44 perfis, 299 registros. O ambiente não resolveu o domínio pit.tce.pr.gov.br e a tentativa de obter o arquivo direto via ferramenta de download não foi bem-sucedida; não houve teste ao vivo desta revisão. Nenhuma nova informação financeira real incorporada. Aprovação, presença física, votos integrais, gastos totais e IDP não estão completos.
+
+
+Revisão TCE: 64 testes unittest aprovados; testes de navegador local, comparação, CSV, 38 ativos, 44 perfis e larguras 360 a 1920 px passaram. Teste de integração com o arquivo original Despesa de 2025: 1168 empenhos da Câmara lidos; 26 de agentes políticos; 25 processos conciliados; R$ 21.160,00 líquidos. Não houve acesso à rede a partir do ambiente local, e não foi executado o workflow no GitHub.
+
+- Importação real dos três XLS de dezembro de 2026: 586 registros reconciliados por nome e valores brutos/líquidos; totais conferem com os relatórios. Teste de cobertura, totais e integração estática acrescentado. 72 testes unitários locais. Não validado no GitHub nem download automático das folhas.
+
+## Betha
+77 testes locais aprovados. A captura de novembro contém 20 de 36 registros e os totalizadores de R$ 767.184,44 bruto e R$ 561.661,48 líquido; o teste verifica que essa página parcial não pode ser publicada como folha completa. Paginação adicional simulada e rejeição de duplicatas e somas divergentes. A API remota não foi alcançada por falha DNS; sem garantia de execução no GitHub.

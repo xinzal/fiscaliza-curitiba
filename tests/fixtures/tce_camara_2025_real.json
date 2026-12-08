@@ -1,0 +1,122 @@
+{
+  "2025": {
+    "camara_empenhos": 1168,
+    "collected": "2026-12-07",
+    "diarias_empenhos": 26,
+    "diarias_por_perfil": {
+      "andressa-bianchessi": 1,
+      "bruno-rossi": 3,
+      "camilla-gonda": 1,
+      "carlise-kwiatkowski": 4,
+      "da-costa": 2,
+      "delegada-tathiana-guzella": 2,
+      "giorgia-prates-mandata-preta": 3,
+      "guilherme-kilter": 1,
+      "lais-leao": 1,
+      "leonidas-dias": 2,
+      "olimpio-araujo-junior": 1,
+      "professora-angela": 1,
+      "rafaela-lupion": 1,
+      "tico-kuzma": 1,
+      "vanda-de-assis": 2
+    },
+    "diarias_sem_identificacao": 0,
+    "diarias_universo_conciliado": true,
+    "note": "Soma do campo vlPagamento dos empenhos do exercício, conforme fotografia do TCE. Não é valor líquido de estornos nem inclui pagamentos de empenhos de exercícios anteriores. Campo ausente não foi tratado como pagamento; totais institucionais não são custos individuais.",
+    "pagamentos_conciliados": {
+      "00107/2025": "490.00",
+      "00293/2025": "780.00",
+      "00294/2025": "390.00",
+      "00304/2025": "680.00",
+      "00306/2025": "1320.00",
+      "00310/2025": "780.00",
+      "00311/2025": "490.00",
+      "00323/2025": "680.00",
+      "00363/2025": "1320.00",
+      "00503/2025": "780.00",
+      "00668/2025": "1830.00",
+      "0105/2025": "490.00",
+      "0106/2025": "1100.00",
+      "0114/2025": "490.00",
+      "0119/2025": "680.00",
+      "0127/2025": "490.00",
+      "0239/2025": "780.00",
+      "1009/2025": "1420.00",
+      "1137/2025": "840.00",
+      "1327/2025": "390.00",
+      "1504/2025": "390.00",
+      "1505/2025": "2640.00",
+      "1606/2025": "680.00",
+      "1611/2025": "390.00",
+      "1650/2025": "840.00"
+    },
+    "processos_conciliados": [
+      "00107/2025",
+      "00293/2025",
+      "00294/2025",
+      "00304/2025",
+      "00306/2025",
+      "00310/2025",
+      "00311/2025",
+      "00323/2025",
+      "00363/2025",
+      "00503/2025",
+      "00668/2025",
+      "0105/2025",
+      "0106/2025",
+      "0114/2025",
+      "0119/2025",
+      "0127/2025",
+      "0239/2025",
+      "1009/2025",
+      "1137/2025",
+      "1327/2025",
+      "1504/2025",
+      "1505/2025",
+      "1606/2025",
+      "1611/2025",
+      "1650/2025"
+    ],
+    "sha256": "55f48e24434031327dc1281d857b1bbd335b72a4864f880c44bbbb020d1e7ec8",
+    "source": "https://pit.tce.pr.gov.br/Arquivos/2025/2025_410690_Despesa.zip",
+    "totals": {
+      "comissionados": {
+        "empenhos": 24,
+        "label": "Vencimentos dos comissionados (Câmara inteira)",
+        "sem_campo_pagamento": 0,
+        "valor": "42726368.88"
+      },
+      "decimo": {
+        "empenhos": 2,
+        "label": "13º dos vereadores e presidente",
+        "sem_campo_pagamento": 0,
+        "valor": "724498.46"
+      },
+      "diarias": {
+        "empenhos": 26,
+        "label": "Diárias de agentes políticos",
+        "sem_campo_pagamento": 0,
+        "valor": "21350.00"
+      },
+      "hospedagem": {
+        "empenhos": 12,
+        "label": "Hospedagens (Câmara inteira)",
+        "sem_campo_pagamento": 2,
+        "valor": "69825.54"
+      },
+      "passagens": {
+        "empenhos": 15,
+        "label": "Passagens nacionais e internacionais (Câmara inteira)",
+        "sem_campo_pagamento": 3,
+        "valor": "221576.89"
+      },
+      "subsidio": {
+        "empenhos": 12,
+        "label": "Subsídios mensais dos vereadores e presidente",
+        "sem_campo_pagamento": 0,
+        "valor": "8882599.81"
+      }
+    },
+    "year": "2025"
+  }
+}

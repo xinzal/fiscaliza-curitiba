@@ -310,7 +310,19 @@ def main():
     diag=ROOT/'reports/diagnostico.json'
     if diag.exists():
         from tce_finance import candidates_from_report
-        extracted=candidates_from_report(json.loads(diag.read_text()),d)
+        diagnostic=json.loads(diag.read_text())
+        extracted=candidates_from_report(diagnostic,d)
+        from tce_camara import from_report
+        _, snapshots=from_report(diagnostic,d)
+        snapshot_path=ROOT/'data/tce_camara.json'
+        if args.apply and snapshots:
+            previous=json.loads(snapshot_path.read_text()) if snapshot_path.exists() else {}
+            # A falha de download não apaga a fotografia anterior; uma nova fotografia válida substitui a anterior.
+            for year, snap in snapshots.items():
+                old_snap=previous.get(year,{})
+                snap['collected']=old_snap.get('collected',DAY()) if old_snap.get('sha256')==snap['sha256'] else DAY()
+                previous[year]=snap
+            snapshot_path.write_text(json.dumps(previous,ensure_ascii=False,indent=2,sort_keys=True)+'\n')
         candidates.extend(extracted)
         report['tce_pagamentos']={'state':'consultado','tables':0,'candidates':len(extracted)}
     candidates=merge_candidates(candidates)

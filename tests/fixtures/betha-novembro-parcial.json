@@ -1,0 +1,324 @@
+{
+  "page": {
+    "totalHits": 36,
+    "hits": [
+      {
+        "id": "row-0",
+        "sourceAsMap": {
+          "cargoAtual": "VEREADOR",
+          "situacao": "Trabalhando",
+          "valorRemuneracaoLiquida": 15706.34,
+          "matriculaServidor": "0",
+          "dataAdmissao": "2026-10-13",
+          "organograma": "GAB. VER. ALEXANDRE LEPREVOST",
+          "nomeServidor": "Parlamentar 0",
+          "valorRemuneracaoBruta": 21398.56
+        }
+      },
+      {
+        "id": "row-1",
+        "sourceAsMap": {
+          "cargoAtual": "VEREADOR",
+          "situacao": "Trabalhando",
+          "valorRemuneracaoLiquida": 15706.34,
+          "matriculaServidor": "1",
+          "dataAdmissao": "2026-05-20",
+          "organograma": "GAB. VER. CARLOS MAURO BOBATO (MAURO BOBATO)",
+          "nomeServidor": "Parlamentar 1",
+          "valorRemuneracaoBruta": 21398.56
+        }
+      },
+      {
+        "id": "row-2",
+        "sourceAsMap": {
+          "cargoAtual": "VEREADOR",
+          "situacao": "Trabalhando",
+          "valorRemuneracaoLiquida": 13869.29,
+          "matriculaServidor": "2",
+          "dataAdmissao": "2026-08-03",
+          "organograma": "GAB. VER. MATTEUS HENRIQUE DE OLIVEIRA (MATTEUS HENRIQUE)",
+          "nomeServidor": "Parlamentar 2",
+          "valorRemuneracaoBruta": 21398.56
+        }
+      },
+      {
+        "id": "row-3",
+        "sourceAsMap": {
+          "cargoAtual": "VEREADOR",
+          "situacao": "Trabalhando",
+          "valorRemuneracaoLiquida": 15758.47,
+          "matriculaServidor": "3",
+          "dataAdmissao": "2026-08-03",
+          "organograma": "GAB. VER. DALTON JOSÉ BORBA (DALTON BORBA)",
+          "nomeServidor": "Parlamentar 3",
+          "valorRemuneracaoBruta": 21398.56
+        }
+      },
+      {
+        "id": "row-4",
+        "sourceAsMap": {
+          "cargoAtual": "VEREADOR",
+          "situacao": "Trabalhando",
+          "valorRemuneracaoLiquida": 15706.34,
+          "matriculaServidor": "4",
+          "dataAdmissao": "2026-08-31",
+          "organograma": "GAB. VER. LUCIANO CRUZ CARVALHO (LUCIANO CARVALHO)",
+          "nomeServidor": "Parlamentar 4",
+          "valorRemuneracaoBruta": 21398.56
+        }
+      },
+      {
+        "id": "row-5",
+        "sourceAsMap": {
+          "cargoAtual": "VEREADOR",
+          "situacao": "Trabalhando",
+          "valorRemuneracaoLiquida": 15706.34,
+          "matriculaServidor": "5",
+          "dataAdmissao": "2025-01-01",
+          "organograma": "GAB. VER. CARLISE APARECIDA KWIATKOWSKI (CARLISE KWIATKOWSKI)",
+          "nomeServidor": "Parlamentar 5",
+          "valorRemuneracaoBruta": 21398.56
+        }
+      },
+      {
+        "id": "row-6",
+        "sourceAsMap": {
+          "cargoAtual": "VEREADOR",
+          "situacao": "Trabalhando",
+          "valorRemuneracaoLiquida": 15706.34,
+          "matriculaServidor": "6",
+          "dataAdmissao": "2025-01-01",
+          "organograma": "GAB. VER. ANTONIA VANDECIA DE ASSIS (VANDA DE ASSIS)",
+          "nomeServidor": "Parlamentar 6",
+          "valorRemuneracaoBruta": 21398.56
+        }
+      },
+      {
+        "id": "row-7",
+        "sourceAsMap": {
+          "cargoAtual": "VEREADOR",
+          "situacao": "Trabalhando",
+          "valorRemuneracaoLiquida": 15706.34,
+          "matriculaServidor": "7",
+          "dataAdmissao": "2025-01-08",
+          "organograma": "GAB. VER. TANIA MARA ABRÃO GUERREIRO (SARGENTO TANIA GUERREIRO)",
+          "nomeServidor": "Parlamentar 7",
+          "valorRemuneracaoBruta": 21398.56
+        }
+      },
+      {
+        "id": "row-8",
+        "sourceAsMap": {
+          "cargoAtual": "VEREADOR",
+          "situacao": "Trabalhando",
+          "valorRemuneracaoLiquida": 15758.47,
+          "matriculaServidor": "8",
+          "dataAdmissao": "2011-01-11",
+          "organograma": "GAB. VER. JOSÉ ORTIZ LINS (ZEZINHO DO SABARA)",
+          "nomeServidor": "Parlamentar 8",
+          "valorRemuneracaoBruta": 21398.56
+        }
+      },
+      {
+        "id": "row-9",
+        "sourceAsMap": {
+          "cargoAtual": "VEREADOR",
+          "situacao": "Trabalhando",
+          "valorRemuneracaoLiquida": 15706.34,
+          "matriculaServidor": "9",
+          "dataAdmissao": "2005-01-01",
+          "organograma": "GAB. VER. SÉRGIO RENATO BUENO BALAGUER (SERGINHO DO POSTO)",
+          "nomeServidor": "Parlamentar 9",
+          "valorRemuneracaoBruta": 21398.56
+        }
+      },
+      {
+        "id": "row-10",
+        "sourceAsMap": {
+          "cargoAtual": "VEREADOR",
+          "situacao": "Trabalhando",
+          "valorRemuneracaoLiquida": 15706.34,
+          "matriculaServidor": "10",
+          "dataAdmissao": "2013-01-01",
+          "organograma": "GAB. VER. PIERPAOLO PETRUZZIELLO (PIER PETRUZZIELLO)",
+          "nomeServidor": "Parlamentar 10",
+          "valorRemuneracaoBruta": 21398.56
+        }
+      },
+      {
+        "id": "row-11",
+        "sourceAsMap": {
+          "cargoAtual": "VEREADOR",
+          "situacao": "Trabalhando",
+          "valorRemuneracaoLiquida": 15758.47,
+          "matriculaServidor": "11",
+          "dataAdmissao": "2017-01-01",
+          "organograma": "GAB. VER. EULER DE FREITAS SILVA JUNIOR (PROFESSOR EULER)",
+          "nomeServidor": "Parlamentar 11",
+          "valorRemuneracaoBruta": 21398.56
+        }
+      },
+      {
+        "id": "row-12",
+        "sourceAsMap": {
+          "cargoAtual": "VEREADOR",
+          "situacao": "Trabalhando",
+          "valorRemuneracaoLiquida": 15810.61,
+          "matriculaServidor": "12",
+          "dataAdmissao": "2017-01-01",
+          "organograma": "GAB. VER. MARCOS ANTONIO VIEIRA (MARCOS VIEIRA)",
+          "nomeServidor": "Parlamentar 12",
+          "valorRemuneracaoBruta": 21398.56
+        }
+      },
+      {
+        "id": "row-13",
+        "sourceAsMap": {
+          "cargoAtual": "PRESIDENTE DA CÂMARA MUNICIPAL",
+          "situacao": "Trabalhando",
+          "valorRemuneracaoLiquida": 19101.09,
+          "matriculaServidor": "13",
+          "dataAdmissao": "2009-01-01",
+          "organograma": "GABINETE DA PRESIDÊNCIA",
+          "nomeServidor": "Parlamentar 13",
+          "valorRemuneracaoBruta": 26080.98
+        }
+      },
+      {
+        "id": "row-14",
+        "sourceAsMap": {
+          "cargoAtual": "VEREADOR",
+          "situacao": "Trabalhando",
+          "valorRemuneracaoLiquida": 16294.8,
+          "matriculaServidor": "14",
+          "dataAdmissao": "2005-01-01",
+          "organograma": "GAB. VER. GILBERTO PIRES DOS SANTOS (BETO MORAES)",
+          "nomeServidor": "Parlamentar 14",
+          "valorRemuneracaoBruta": 21398.56
+        }
+      },
+      {
+        "id": "row-15",
+        "sourceAsMap": {
+          "cargoAtual": "VEREADOR",
+          "situacao": "Trabalhando",
+          "valorRemuneracaoLiquida": 15810.61,
+          "matriculaServidor": "15",
+          "dataAdmissao": "2025-01-01",
+          "organograma": "GAB. VER. TIAGO ZEGLIN",
+          "nomeServidor": "Parlamentar 15",
+          "valorRemuneracaoBruta": 21398.56
+        }
+      },
+      {
+        "id": "row-16",
+        "sourceAsMap": {
+          "cargoAtual": "VEREADOR",
+          "situacao": "Trabalhando",
+          "valorRemuneracaoLiquida": 15706.34,
+          "matriculaServidor": "16",
+          "dataAdmissao": "2025-01-01",
+          "organograma": "GAB. VER. OLIMPIO PEREIRA DE ARAUJO JUNIOR (OLIMPIO ARAUJO JUNIOR)",
+          "nomeServidor": "Parlamentar 16",
+          "valorRemuneracaoBruta": 21398.56
+        }
+      },
+      {
+        "id": "row-17",
+        "sourceAsMap": {
+          "cargoAtual": "VEREADOR",
+          "situacao": "Trabalhando",
+          "valorRemuneracaoLiquida": 15706.34,
+          "matriculaServidor": "17",
+          "dataAdmissao": "2021-01-01",
+          "organograma": "GAB. VER. LEONIDAS NERY DIAS (LEONIDAS DIAS)",
+          "nomeServidor": "Parlamentar 17",
+          "valorRemuneracaoBruta": 21398.56
+        }
+      },
+      {
+        "id": "row-18",
+        "sourceAsMap": {
+          "cargoAtual": "VEREADOR",
+          "situacao": "Trabalhando",
+          "valorRemuneracaoLiquida": 15810.61,
+          "matriculaServidor": "18",
+          "dataAdmissao": "2021-01-01",
+          "organograma": "GAB. VER. NORIYASSU KAWAHARA SETO TAKEGUMA (NORI SETO)",
+          "nomeServidor": "Parlamentar 18",
+          "valorRemuneracaoBruta": 21398.56
+        }
+      },
+      {
+        "id": "row-19",
+        "sourceAsMap": {
+          "cargoAtual": "VEREADOR",
+          "situacao": "Trabalhando",
+          "valorRemuneracaoLiquida": 15706.34,
+          "matriculaServidor": "19",
+          "dataAdmissao": "2021-01-01",
+          "organograma": "GAB. VER. MARIA AMÁLIA BARROS TORTATO (AMÁLIA TORTATO)",
+          "nomeServidor": "Parlamentar 19",
+          "valorRemuneracaoBruta": 21398.56
+        }
+      }
+    ]
+  },
+  "totals": [
+    {
+      "campo": "tipoMatricula",
+      "tipo": "String",
+      "titulo": "Tipo de matricula",
+      "descricao": "Indicação de qual categoria o servidor público está classificado. As principais categorias de servidores podem ser exemplificadas como: Funcionário, Estagiário, Autônomo, Aposentado e Pensionista",
+      "totalizar": "CONTAGEM",
+      "itens": [
+        {
+          "tipo": "Long",
+          "titulo": "Funcionário",
+          "valor": 36
+        }
+      ],
+      "ordem": 8
+    },
+    {
+      "campo": "situacao",
+      "tipo": "String",
+      "titulo": "Situação",
+      "descricao": "Descrição referente a situação do servidor perante seu vínculo com o ente público. Ex: Trabalhando, Rescindido, Acidente/Doença, Licença e Cendência.IMPORTANTE: Para APOSENTADO e PENSIONISTA enviar INATIVO.OBS: Afastamento por faltas enviar Trabalhando",
+      "totalizar": "CONTAGEM",
+      "itens": [
+        {
+          "tipo": "Long",
+          "titulo": "Trabalhando",
+          "valor": 35
+        },
+        {
+          "tipo": "Long",
+          "titulo": "Licença",
+          "valor": 1
+        }
+      ],
+      "ordem": 66
+    },
+    {
+      "campo": "valorRemuneracaoBruta",
+      "format": "currency",
+      "tipo": "BigDecimal",
+      "titulo": "Remuneração bruta R$",
+      "descricao": "Valor referente a remuneração bruta recebida pelo servidor na competência atual. IMPORTANTE: O campo de remuneração bruta aceita valores negativos. Quando esta situação ocorrer deverá ser enviado o sinal negativo '-' antes do valor. Ex: -1054,22",
+      "totalizar": "SOMA",
+      "valor": 767184.4400000001,
+      "ordem": 77
+    },
+    {
+      "campo": "valorRemuneracaoLiquida",
+      "format": "currency",
+      "tipo": "BigDecimal",
+      "titulo": "Remuneração líquida R$",
+      "descricao": "Valor referente a remuneração líquida recebida pelo servidor na competência atual. IMPORTANTE: O campo de remuneração líquida aceita valores negativos. Quando esta situação ocorrer deverá ser enviado o sinal negativo '-' antes do valor. Ex: -1054,22",
+      "totalizar": "SOMA",
+      "valor": 561661.48,
+      "ordem": 78
+    }
+  ]
+}

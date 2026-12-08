@@ -48,3 +48,12 @@ Subsídios legais de 2026 confirmados no Ato da Mesa nº 1/2026 (R$ 21.398,56; p
 - Validação automatizada de requerimentos e aprovações com identificação inequívoca do gráfico.
 - Relatório de cobertura por indicador integrado ao workflow principal.
 - Sem novos valores financeiros reais confirmados. Mantidas as limitações de cobertura e do IDP.
+
+- Cadastro de servidores: 38 gabinetes, 314 vínculos e remuneração cadastral; tabela e CSV separados do gasto efetivo.
+
+- Folha oficial de dezembro de 2026: 36 registros parlamentares, 38 equipes nominais, 315 vínculos. Relatórios detalhados conciliados com a folha geral. Transferências institucionais por exercício sem somar a exportação duplicada. Importador reutilizável, painel e CSV mensais, integração nos perfis existentes.
+
+## Folha Betha automática
+- Consulta mensal paginada a partir de janeiro de 2025, validação por totalizadores e integração ao workflow diário.
+- 77 testes locais, incluindo resposta real parcial do HAR com identificadores substituídos.
+- Acesso remoto e estrutura efetiva da consulta de servidores ainda não validados.

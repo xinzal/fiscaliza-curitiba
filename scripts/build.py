@@ -92,6 +92,26 @@ def assemble(root=ROOT):
             r['value']=number(str(r['value']),r['field']);used.add(k)
             if k in records and records[k]['value']>r['value']:raise ValueError('Registro reduziria valor anterior')
             records[k]=r
+    snapshot=root/'data/tce_camara.json'
+    if snapshot.exists():
+        from tce_camara import reconciled_records
+        d['tce_camara']=json.loads(snapshot.read_text())
+        for yr, snap in d['tce_camara'].items():
+            if yr not in {'2025','2026'} or snap['year']!=yr or snap['source']!=f'https://pit.tce.pr.gov.br/Arquivos/{yr}/{yr}_410690_Despesa.zip':raise ValueError('Fotografia TCE inválida')
+            for r in reconciled_records(snap,d):
+                k=(r['id'],r['field'],r['period'])
+                r['collected']=snap.get('collected','2026-12-07')
+                records[k]=r
+    snapshot=root/'data/servidores_snapshot.json'
+    if snapshot.exists():
+        from servidores_view import load
+        d['servidores_snapshot']=load(snapshot)
+    folha=root/'data/folhas_mensais.json'
+    if folha.exists():
+        from folha_view import load as load_folha
+        d['folhas_mensais']=load_folha(folha)
+    tr=root/'data/transferencias.json'
+    if tr.exists(): d['transferencias']=json.loads(tr.read_text())
     d['records']=list(records.values())
     status=root/'data/source_status.json'
     if status.exists(): d['source_status'].update(json.loads(status.read_text()))
@@ -99,7 +119,20 @@ def assemble(root=ROOT):
 
 def build(root=ROOT):
     d=assemble(root); template=(root/'template.html').read_text(); encoded=json.dumps(d,ensure_ascii=False).replace('<','\\u003c'); page,n=re.subn(r'(<script id="data" type="application/json">).*?(</script>)',lambda m:m[1]+encoded+m[2],template,count=1,flags=re.S); assert n==1
-    public=root/'public'; public.mkdir(exist_ok=True); (public/'index.html').write_text(page); (public/'dados.json').write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n'); (public/'404.html').write_text('<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Página não encontrada</title><h1>Página não encontrada</h1><a href="/">Voltar ao Fiscaliza Curitiba</a>')
+    public=root/'public'; public.mkdir(exist_ok=True)
+    if d.get('servidores_snapshot'):
+        from servidores_view import panel
+        page=page.replace('<!--GABINETES_SNAPSHOT-->',panel(d['servidores_snapshot'],d['people']))
+        with (public/'gabinetes.csv').open('w',encoding='utf-8-sig',newline='') as f:
+            fields=['id','name','remuneracao_centavos','assessores','chefia','equipe','equipe_centavos','outros_vinculos','emitido','source']
+            writer=csv.DictWriter(f,fieldnames=fields);writer.writeheader();writer.writerows({**r,'emitido':d['servidores_snapshot']['emitido'],'source':d['servidores_snapshot']['source']} for r in d['servidores_snapshot']['gabinetes'])
+    if d.get('folhas_mensais'):
+        from folha_view import panel as folha_panel
+        page=page.replace('<!--FOLHA_MENSAL-->',folha_panel(d['folhas_mensais'],d['people'],d.get('transferencias',[])))
+        with (public/'folha-mensal.csv').open('w',encoding='utf-8-sig',newline='') as f:
+            fields=['competencia','id','name','salario_bruto','salario_liquido','equipe_bruto','equipe_liquido','equipe','assessoria_bruto','assessoria_liquido','assessoria','source']
+            w=csv.DictWriter(f,fieldnames=fields);w.writeheader();w.writerows({**r,'competencia':k,'source':s['source']} for k,s in sorted(d['folhas_mensais'].items()) for r in s['gabinetes'])
+    (public/'index.html').write_text(page); (public/'dados.json').write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n'); (public/'404.html').write_text('<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Página não encontrada</title><h1>Página não encontrada</h1><a href="/">Voltar ao Fiscaliza Curitiba</a>')
     (public/'robots.txt').write_text('User-agent: *\nAllow: /\n')
     with (public/'diarias-auditadas.csv').open('w',encoding='utf-8-sig',newline='') as f:
         w=csv.DictWriter(f,fieldnames=list(d['diarias_auditadas'][0]));w.writeheader();w.writerows(d['diarias_auditadas'])
@@ -111,6 +144,15 @@ def build(root=ROOT):
         def esc(v): return html.escape(str(v),quote=True)
         def lnk(url,label='Fonte oficial'): return f'<a href="{esc(url)}" rel="noopener noreferrer">{esc(label)} ↗</a>'
         stats=[]; freq=[]; evidence=[]; votes=[]
+        snapshot=d.get('servidores_snapshot',{}); sr=next((r for r in snapshot.get('gabinetes',[]) if r['id']==p['id']),None)
+        if sr:
+            from servidores_view import profile_text
+            stats.append(f'<li><b>Remuneração e equipe no cadastro de servidores</b><br>{esc(profile_text(snapshot,sr))} · {lnk(snapshot["source"])} · <a href="../../index.html#gabinetes">Comparar gabinetes</a></li>')
+        for month,s in sorted(d.get('folhas_mensais',{}).items(),reverse=True):
+            row=next((r for r in s['gabinetes'] if r['id']==p['id']),None)
+            if row:
+                from folha_view import profile_text as folha_text
+                stats.append(f'<li><b>Folha mensal oficial</b><br>{esc(folha_text(s,row))} · {lnk(s["source"])} · <a href="../../index.html#folha-mensal">Comparar folha mensal</a></li>')
         for r in d['records']:
             if r['id']==p['id']: stats.append(f'<li><b>{esc(labels[r["field"]])} · {esc(r["period"])}</b><br>{esc(r["value"])} ({esc(r["coverage"])})<br><small>{esc(r["criterion"])} · {lnk(r["source"])}</small></li>')
         for k,label in [('city','Requerimentos à Prefeitura'),('other','Requerimentos a outros órgãos')]:
@@ -124,7 +166,10 @@ def build(root=ROOT):
             if e['id']==p['id']:
                 item=f'<li><small>{esc(e["period"])} · {esc(e["code"])}</small><br><b>{esc(e["title"])}</b><br>{esc(e["result"])}<br>{lnk(e["source"])}</li>'
                 (votes if e['kind']=='vote' else evidence).append(item)
-        trips=[f'<li><b>Processo {esc(x["processo"])}</b> · {esc(x["inicio"])} a {esc(x["fim"])}<br>Período: {esc(x["periodo"])} · Empenho: {esc(x["empenho"])} · Boletim: {esc(x["boletim"])}<br>{lnk(x["fonte"])} · Valor pago não extraído</li>' for x in d['diarias_auditadas'] if x['vereador_id']==p['id']]
+        def trip_payment(x):
+            v=d.get('tce_camara',{}).get(x['periodo'][:4],{}).get('pagamentos_conciliados',{}).get(x['processo'])
+            return 'Valor conciliado: R$ '+str(v).replace('.',',') if v is not None else 'Valor pago não extraído'
+        trips=[f'<li><b>Processo {esc(x["processo"])}</b> · {esc(x["inicio"])} a {esc(x["fim"])}<br>Período: {esc(x["periodo"])} · Empenho: {esc(x["empenho"])} · Boletim: {esc(x["boletim"])}<br>{lnk(x["fonte"])} · {esc(trip_payment(x))}</li>' for x in d['diarias_auditadas'] if x['vereador_id']==p['id']]
         if not trips: trips=['<li>Nenhum processo identificado nos anexos de 2025 e 2026-S1. Não significa R$ 0.</li>']
         def section(title,items,opened=False):
             return f'<details {"open" if opened else ""}><summary>{esc(title)}</summary><ul>{"".join(items) or "<li>Não há registros incorporados. Não equivale a zero.</li>"}</ul></details>'
