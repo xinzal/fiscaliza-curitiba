@@ -1,9 +1,9 @@
-"""Consulta pública Betha (sem cookies, tokens ou CAPTCHA). Publica somente meses conciliados."""
+"""Consulta pública Betha (autorização anônima oficial, sem conta ou CAPTCHA). Publica somente meses conciliados."""
 import argparse, base64, hashlib, json, re, time
 from datetime import date
 from pathlib import Path
-from urllib.request import Request,urlopen
-from urllib.parse import urlencode
+from urllib.request import Request,build_opener,HTTPRedirectHandler
+from urllib.parse import urlencode,urlsplit,parse_qs
 from urllib.error import HTTPError,URLError
 from importar_folha import cents
 from importar_servidores import norm
@@ -16,13 +16,72 @@ COUNCIL=360083; STAFF=360084
 FIELDS=('valorRemuneracaoBruta','valorRemuneracaoLiquida')
 class Invalid(ValueError):pass
 
-def request(path,body=None,params=None):
-    url=API+path+('?' + urlencode(params) if params else '')
-    req=Request(url,data=None if body is None else json.dumps(body).encode(),headers={'app-context':CONTEXT,'Accept':'application/json','Content-Type':'application/json','Origin':SOURCE.rstrip('/'),'Referer':SOURCE,'User-Agent':'Fiscaliza-Curitiba/1.0 (public transparency data)'})
-    time.sleep(.25)
-    with urlopen(req,timeout=25) as r:
-        if 'application/json' not in r.headers.get('Content-Type',''):raise Invalid('Resposta não JSON')
-        return json.loads(r.read(12_000_000),parse_float=float)
+# Fluxo OAuth público observado no próprio portal: solicita uma autorização
+# anônima NOVA. Nunca importa o HAR, sessões ou credenciais de terceiros.
+AUTH_URL='https://plataforma-oauth.betha.cloud/auth/oauth2/authorize'
+CALLBACK=SOURCE+'auth-callback.html'
+AUTH_PARAMS={'response_type':'token','client_id':'91a97459-f1d8-4b29-b5fa-2e51d1692623','redirect_uri':CALLBACK,'scope':'transparencia.public','bth_ignore_origin':'true','access_mode':'anonymous'}
+class NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self,req,fp,code,msg,headers,newurl):return None
+
+
+def parse_anonymous_callback(location):
+    u=urlsplit(location)
+    if (u.scheme,u.netloc,u.path,u.query)!=('https','transparencia.betha.cloud','/auth-callback.html',''):
+        raise Invalid('Autorização anônima não concluída no callback oficial')
+    q=parse_qs(u.fragment,keep_blank_values=True)
+    def one(k):
+        vals=q.get(k,[])
+        if len(vals)!=1 or not vals[0]:raise Invalid('Resposta de autorização anônima incompleta')
+        return vals[0]
+    if 'error' in q or one('token_type').lower()!='bearer' or 'transparencia.public' not in re.split(r'[ ,]+',one('scope')):
+        raise Invalid('Escopo público não autorizado')
+    try: ttl=int(one('expires_in'))
+    except ValueError:raise Invalid('Validade da autorização inválida') from None
+    token=one('access_token')
+    if not 30<ttl<=86400 or len(token)>20000 or not re.fullmatch(r'[A-Za-z0-9._~+/-]+=*',token):
+        raise Invalid('Formato da autorização inválido')
+    return token,ttl
+
+
+def new_anonymous_token(opener=None):
+    opener=opener or build_opener(NoRedirect())
+    req=Request(AUTH_URL+'?'+urlencode(AUTH_PARAMS),headers={'Accept':'text/html','User-Agent':'Fiscaliza-Curitiba/1.0 (public transparency data)'})
+    try:
+        with opener.open(req,timeout=25):
+            raise Invalid('Portal não emitiu autorização anônima; consulta interrompida')
+    except HTTPError as e:
+        try:
+            if e.code not in (302,303):raise Invalid('Autorização anônima recusada: HTTP '+str(e.code)) from None
+            return parse_anonymous_callback(e.headers.get('Location',''))
+        finally:e.close()
+    except (URLError,TimeoutError):raise Invalid('Falha de conexão na autorização anônima') from None
+
+
+class PublicClient:
+    def __init__(self,opener=None,authorize=new_anonymous_token,clock=time.monotonic):
+        self.opener=opener or build_opener(NoRedirect());self.authorize=authorize;self.clock=clock
+        self.token=None;self.expiry=0
+    def __call__(self,path,body=None,params=None):
+        # Somente consultas públicas conhecidas; nunca encaminha o bearer para outro host.
+        if not re.fullmatch(r'portal|menu|busca-textual/(?:360083|360084)(?:/totalizadores)?|data-hora-atualizacao-consulta/(?:360083|360084)',path):
+            raise Invalid('Rota fora da lista de consultas públicas')
+        if self.token is None or self.clock()>=self.expiry:
+            self.token,ttl=self.authorize(self.opener);self.expiry=self.clock()+ttl-20
+        url=API+path+('?' + urlencode(params) if params else '')
+        req=Request(url,data=None if body is None else json.dumps(body).encode(),headers={'Authorization':'Bearer '+self.token,'app-context':CONTEXT,'Accept':'application/json','Content-Type':'application/json','Origin':SOURCE.rstrip('/'),'Referer':SOURCE,'User-Agent':'Fiscaliza-Curitiba/1.0 (public transparency data)'})
+        time.sleep(.25)
+        try:
+            with self.opener.open(req,timeout=25) as r:
+                if 'application/json' not in r.headers.get('Content-Type',''):raise Invalid('Resposta não JSON: '+path)
+                return json.loads(r.read(12_000_000),parse_float=float)
+        except HTTPError as e:
+            code=e.code;e.close()
+            # Sem reautenticar repetidamente, contornar uma recusa ou seguir redirecionamentos.
+            raise HTTPError(API+path,code,'Consulta pública recusada em '+path,{},None) from None
+        except (URLError,TimeoutError):raise URLError('Falha de conexão na consulta pública '+path) from None
+
+request=PublicClient()
 
 def validate_rows(rows,total,totals):
     if not isinstance(total,int) or total<=0 or len(rows)!=total:raise Invalid('Paginação incompleta ou consulta sem registros')
@@ -107,9 +166,10 @@ def main():
     months=args.month or [f'{y}-{m:02}' for y in range(2025,today.year+1) for m in range(1,13) if (y,m)<=(today.year,today.month)]
     # Novas competências primeiro; revisita a última e a penúltima, preservando o XLS conciliado em caso de erro.
     latest=sorted(months)[-2:]; months=([x for x in sorted(months,reverse=True) if x not in d]+[x for x in reversed(latest) if x in d])[:args.limit_months]
-    report={'source':SOURCE,'months':{},'changed':0}
+    report={'source':SOURCE,'authentication':'OAuth anônimo oficial; credencial efêmera não registrada','months':{},'changed':0}
     try:
         report['frequencia_consulta_localizada']=verify_portal()
+        report['portal_validado']=True
         for k in months:
             try:
                 s=month_record(k[5:]+'/'+k[:4],people)
