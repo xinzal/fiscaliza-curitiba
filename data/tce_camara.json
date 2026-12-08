@@ -118,5 +118,71 @@
       }
     },
     "year": "2025"
+  },
+  "2026": {
+    "camara_empenhos": 1053,
+    "collected": "2026-12-08",
+    "diarias_empenhos": 4,
+    "diarias_por_perfil": {
+      "andressa-bianchessi": 1,
+      "lais-leao": 2,
+      "tico-kuzma": 1
+    },
+    "diarias_sem_identificacao": 0,
+    "diarias_universo_conciliado": false,
+    "note": "Soma do campo vlPagamento dos empenhos do exercício, conforme fotografia do TCE. Não é valor líquido de estornos nem inclui pagamentos de empenhos de exercícios anteriores. Campo ausente não foi tratado como pagamento; totais institucionais não são custos individuais.",
+    "pagamentos_conciliados": {
+      "191/2026": "680.00",
+      "34/2026": "1260.00",
+      "343/2026": "4980.00",
+      "425/2026": "610.00"
+    },
+    "processos_conciliados": [
+      "191/2026",
+      "34/2026",
+      "343/2026",
+      "425/2026"
+    ],
+    "sha256": "e9301f0843b1613128b9a44d8308d10d52120951e25b5662afc6f3806f1433d2",
+    "source": "https://pit.tce.pr.gov.br/Arquivos/2026/2026_410690_Despesa.zip",
+    "totals": {
+      "comissionados": {
+        "empenhos": 35,
+        "label": "Vencimentos dos comissionados (Câmara inteira)",
+        "sem_campo_pagamento": 0,
+        "valor": "42657892.09"
+      },
+      "decimo": {
+        "empenhos": 8,
+        "label": "13º dos vereadores e presidente",
+        "sem_campo_pagamento": 0,
+        "valor": "271383.28"
+      },
+      "diarias": {
+        "empenhos": 4,
+        "label": "Diárias de agentes políticos",
+        "sem_campo_pagamento": 0,
+        "valor": "6130.00"
+      },
+      "hospedagem": {
+        "empenhos": 5,
+        "label": "Hospedagens (Câmara inteira)",
+        "sem_campo_pagamento": 0,
+        "valor": "123078.38"
+      },
+      "passagens": {
+        "empenhos": 9,
+        "label": "Passagens nacionais e internacionais (Câmara inteira)",
+        "sem_campo_pagamento": 1,
+        "valor": "139018.71"
+      },
+      "subsidio": {
+        "empenhos": 19,
+        "label": "Subsídios mensais dos vereadores e presidente",
+        "sem_campo_pagamento": 0,
+        "valor": "8428399.69"
+      }
+    },
+    "year": "2026"
   }
 }

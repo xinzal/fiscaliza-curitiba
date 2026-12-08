@@ -148,5 +148,35 @@
     "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 1505/2025. Não representa todo o gasto anual.",
     "collected": "2026-12-07",
     "coverage": "parcial"
+  },
+  {
+    "id": "lais-leao",
+    "field": "travel",
+    "period": "2026-S1",
+    "value": 1870.0,
+    "source": "https://pit.tce.pr.gov.br/Arquivos/2026/2026_410690_Despesa.zip",
+    "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 34/2026, 425/2026. Não representa todo o gasto anual.",
+    "collected": "2026-12-08",
+    "coverage": "parcial"
+  },
+  {
+    "id": "andressa-bianchessi",
+    "field": "travel",
+    "period": "2026-S1",
+    "value": 680.0,
+    "source": "https://pit.tce.pr.gov.br/Arquivos/2026/2026_410690_Despesa.zip",
+    "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 191/2026. Não representa todo o gasto anual.",
+    "collected": "2026-12-08",
+    "coverage": "parcial"
+  },
+  {
+    "id": "tico-kuzma",
+    "field": "travel",
+    "period": "2026-S1",
+    "value": 4980.0,
+    "source": "https://pit.tce.pr.gov.br/Arquivos/2026/2026_410690_Despesa.zip",
+    "criterion": "Mínimo documental: pagamentos identificados no TCE-PR por entidade, beneficiário, exercício, empenho e data. Processos auditados: 343/2026. Não representa todo o gasto anual.",
+    "collected": "2026-12-08",
+    "coverage": "parcial"
   }
 ]
