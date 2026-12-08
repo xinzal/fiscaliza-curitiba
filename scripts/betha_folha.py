@@ -86,13 +86,21 @@ request=PublicClient()
 def validate_rows(rows,total,totals):
     if not isinstance(total,int) or total<=0 or len(rows)!=total:raise Invalid('Paginação incompleta ou consulta sem registros')
     ids=set(); mats=set(); result=[]
+    missing_ids=missing_mats=duplicate_ids=duplicate_mats=0
     for h in rows:
-        r=h['sourceAsMap']; key=h['id']; mat=str(r['matriculaServidor']).strip()
-        if not key or not mat or key in ids or mat in mats:raise Invalid('Identificador ou matrícula repetido')
-        ids.add(key);mats.add(mat)
+        r=h['sourceAsMap']; key=h.get('id'); raw_mat=r.get('matriculaServidor')
+        mat=str(raw_mat).strip() if raw_mat is not None else ''
+        if not isinstance(key,str) or not key.strip():missing_ids+=1
+        elif key in ids:duplicate_ids+=1
+        else:ids.add(key)
+        if not mat:missing_mats+=1
+        elif mat in mats:duplicate_mats+=1
+        else:mats.add(mat)
         for field in ('cargoAtual','organograma','nomeServidor'):
-            if not isinstance(r.get(field),str) or not r[field].strip():raise Invalid('Campo de lotação/cargo/nome ausente')
+            if not isinstance(r.get(field),str) or not r[field].strip():raise Invalid('Campo de lotação/cargo/nome ausente: '+field)
         result.append(r)
+    if missing_ids or missing_mats or duplicate_ids or duplicate_mats:
+        raise Invalid(f'Identidade inválida: {len(rows)} linhas; IDs repetidos={duplicate_ids}, matrículas repetidas={duplicate_mats}, IDs ausentes={missing_ids}, matrículas ausentes={missing_mats}')
     for f in FIELDS:
         t=[v for v in totals if v.get('campo')==f and v.get('totalizar')=='SOMA']
         if len(t)!=1 or sum(cents(r[f]) for r in result)!=cents(t[0]['valor']):raise Invalid('Totalizador divergente: '+f)
@@ -100,15 +108,29 @@ def validate_rows(rows,total,totals):
 
 def fetch(cid,month,get=request):
     body={'competencia':[month]}; path=f'busca-textual/{cid}'; allrows=[]; total=None
-    # Ordenação observada no HAR; repetição, mudança de total ou inconsistência impede publicação.
-    while total is None or len(allrows)<total:
-        q=get(path,body,{'sortBy':'null','sortDirection':'null','offset':len(allrows),'limit':20,'hiperlink':'false'})
+    # A aplicação oficial também solicita lotes grandes a essa rota. Uma única
+    # resposta evita sobreposição entre páginas quando todos têm a mesma competência.
+    # Se o serviço limitar o lote, a paginação usa uma chave de matrícula explícita.
+    def page(offset,limit,sort, direction):
+        q=get(path,body,{'sortBy':sort,'sortDirection':direction,'offset':offset,'limit':limit,'hiperlink':'false'})
         n=q['totalHits']; hits=q['hits']
-        if not isinstance(n,int) or not 0<n<=5000 or (total is not None and total!=n) or not 0<len(hits)<=20:raise Invalid('Contagem de páginas inválida')
-        total=n;allrows.extend(hits)
-        if len(allrows)>total:raise Invalid('Páginas excedem total')
+        if type(n) is not int or not 0<n<=5000 or not isinstance(hits,list) or not 0<len(hits)<=limit or len(hits)>n:
+            raise Invalid(f'Consulta {cid}: contagem de páginas inválida')
+        return n,hits
+    total,allrows=page(0,1000,'null','null')
+    mode='lote único'
+    if len(allrows)<total:
+        mode='paginação por matrícula'
+        # Reinicia desde zero; nunca mistura respostas com ordenação diferente.
+        n,allrows=page(0,100,'matriculaServidor','ASC')
+        if n!=total:raise Invalid(f'Consulta {cid}: total mudou ao ordenar')
+        while len(allrows)<total:
+            n,hits=page(len(allrows),100,'matriculaServidor','ASC')
+            if n!=total or len(allrows)+len(hits)>total:raise Invalid(f'Consulta {cid}: total instável')
+            allrows.extend(hits)
     totals=get(path+'/totalizadores',body)
-    rows=validate_rows(allrows,total,totals)
+    try:rows=validate_rows(allrows,total,totals)
+    except Invalid as e:raise Invalid(f'Consulta {cid} ({mode}): {e}') from None
     digest=hashlib.sha256(json.dumps(sorted(allrows,key=lambda h:str(h["id"])),sort_keys=True,ensure_ascii=False).encode()).hexdigest()
     return rows,digest
 
