@@ -3,14 +3,14 @@
     "competencia": "2026-12",
     "source": "https://transparencia.betha.cloud/",
     "emitido": "Consulta pública por API",
-    "atualizado": "Atualizações das consultas: 2026-12-07T22:00:46.872 / 2026-12-07T22:00:46.872",
+    "atualizado": "Atualizações das consultas: 2026-12-08T22:14:46.725 / 2026-12-08T22:14:46.725",
     "arquivos": {
       "360083": "aaba3811b7fbfdbad5cdf3fd467e3dedc769dab20be055dc7d7b3a19a43f1fa8",
-      "360084": "b3770f5299ca6e530e563810266eb194765aacee74bfededed8d47d9261930b8"
+      "360084": "afdaebedbc3935d101d754d03eb9a782beaa110425dc7c6ebd6964049a663c2a"
     },
-    "total_bruto": 835295583,
-    "total_liquido": 418331700,
-    "registros": 586,
+    "total_bruto": 836047287,
+    "total_liquido": 418801516,
+    "registros": 594,
     "gabinetes": [
       {
         "id": "alexandre-leprevost",
@@ -481,7 +481,7 @@
     "competencia": "2026-11",
     "source": "https://transparencia.betha.cloud/",
     "emitido": "Consulta pública por API",
-    "atualizado": "Atualizações das consultas: 2026-12-07T22:00:46.872 / 2026-12-07T22:00:46.872",
+    "atualizado": "Atualizações das consultas: 2026-12-08T22:14:46.725 / 2026-12-08T22:14:46.725",
     "arquivos": {
       "360083": "08dd60d9e8c5c0595b4c64fe14593c1a449854f92ea84b6778b220db5f955762",
       "360084": "f15e4303aecf0bb8eb254d3048d6eb97b47637fcfa5e4f295994e7ddbcfbe7b1"
