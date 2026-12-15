@@ -12596,8 +12596,8 @@
       "year": "2025"
     },
     "2026": {
-      "camara_empenhos": 1053,
-      "collected": "2026-12-08",
+      "camara_empenhos": 1148,
+      "collected": "2026-12-15",
       "diarias_empenhos": 4,
       "diarias_por_perfil": {
         "andressa-bianchessi": 1,
@@ -12619,14 +12619,14 @@
         "343/2026",
         "425/2026"
       ],
-      "sha256": "e9301f0843b1613128b9a44d8308d10d52120951e25b5662afc6f3806f1433d2",
+      "sha256": "5a5904338dda1ce3abdc22089d1b0ec8d17f83b9aa6adfc6a3624cf39e091be2",
       "source": "https://pit.tce.pr.gov.br/Arquivos/2026/2026_410690_Despesa.zip",
       "totals": {
         "comissionados": {
-          "empenhos": 35,
+          "empenhos": 38,
           "label": "Vencimentos dos comissionados (Câmara inteira)",
           "sem_campo_pagamento": 0,
-          "valor": "42657892.09"
+          "valor": "46738024.47"
         },
         "decimo": {
           "empenhos": 8,
@@ -12641,22 +12641,22 @@
           "valor": "6130.00"
         },
         "hospedagem": {
-          "empenhos": 5,
+          "empenhos": 6,
           "label": "Hospedagens (Câmara inteira)",
           "sem_campo_pagamento": 0,
-          "valor": "123078.38"
+          "valor": "130848.16"
         },
         "passagens": {
-          "empenhos": 9,
+          "empenhos": 10,
           "label": "Passagens nacionais e internacionais (Câmara inteira)",
           "sem_campo_pagamento": 1,
-          "valor": "139018.71"
+          "valor": "154186.00"
         },
         "subsidio": {
-          "empenhos": 19,
+          "empenhos": 20,
           "label": "Subsídios mensais dos vereadores e presidente",
           "sem_campo_pagamento": 0,
-          "valor": "8428399.69"
+          "valor": "9193444.27"
         }
       },
       "year": "2026"
@@ -13056,13 +13056,13 @@
       "competencia": "2026-12",
       "source": "https://transparencia.betha.cloud/",
       "emitido": "Consulta pública por API",
-      "atualizado": "Atualizações das consultas: 2026-12-13T22:59:36.789 / 2026-12-13T22:59:36.789",
+      "atualizado": "Atualizações das consultas: 2026-12-14T22:45:52.236 / 2026-12-14T22:45:52.236",
       "arquivos": {
-        "360083": "5461af09a5202b1a834a931d674766887e143066dc10edef5f20de4ceb6000a6",
-        "360084": "5ac9042ed1b3295eab717dab7a4a2c91599ed33d6f78307e91641552d9c4dc49"
+        "360083": "ecc06918943a3b1618fdc8d85721388e7e8063ab42256cd01af1fa68e2048718",
+        "360084": "854c9b1c558b5c872688128390aafe7cade5e5df125e93472b209d0273d04ad5"
       },
-      "total_bruto": 1880680381,
-      "total_liquido": 1168551733,
+      "total_bruto": 1878540525,
+      "total_liquido": 1166981099,
       "registros": 597,
       "gabinetes": [
         {
@@ -13224,8 +13224,8 @@
         {
           "id": "guilherme-kilter",
           "name": "Guilherme Kilter",
-          "salario_bruto": 4279712,
-          "salario_liquido": 2499311,
+          "salario_bruto": 2139856,
+          "salario_liquido": 928677,
           "equipe_bruto": 15990748,
           "equipe_liquido": 11935511,
           "equipe": 9,
@@ -13534,7 +13534,7 @@
       "competencia": "2026-11",
       "source": "https://transparencia.betha.cloud/",
       "emitido": "Consulta pública por API",
-      "atualizado": "Atualizações das consultas: 2026-12-13T22:59:36.789 / 2026-12-13T22:59:36.789",
+      "atualizado": "Atualizações das consultas: 2026-12-14T22:45:52.236 / 2026-12-14T22:45:52.236",
       "arquivos": {
         "360083": "08dd60d9e8c5c0595b4c64fe14593c1a449854f92ea84b6778b220db5f955762",
         "360084": "f15e4303aecf0bb8eb254d3048d6eb97b47637fcfa5e4f295994e7ddbcfbe7b1"
