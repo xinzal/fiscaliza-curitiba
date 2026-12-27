@@ -121,7 +121,7 @@
   },
   "2026": {
     "camara_empenhos": 1148,
-    "collected": "2026-12-15",
+    "collected": "2026-12-27",
     "diarias_empenhos": 4,
     "diarias_por_perfil": {
       "andressa-bianchessi": 1,
@@ -143,7 +143,7 @@
       "343/2026",
       "425/2026"
     ],
-    "sha256": "5a5904338dda1ce3abdc22089d1b0ec8d17f83b9aa6adfc6a3624cf39e091be2",
+    "sha256": "d2d73ba8ceb2bd6c360736d8ce6589a30c8da25299bbb54ed775b83b9db2f6d2",
     "source": "https://pit.tce.pr.gov.br/Arquivos/2026/2026_410690_Despesa.zip",
     "totals": {
       "comissionados": {
